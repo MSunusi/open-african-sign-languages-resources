@@ -1,0 +1,72 @@
+
+# ==============================
+# Operating System Files
+# ==============================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ==============================
+# Jupyter Notebook
+# ==============================
+.ipynb_checkpoints/
+
+# ==============================
+# IDE and Editors
+# ==============================
+.vscode/
+.idea/
+
+# ==============================
+# Environment Variables and Secrets
+# ==============================
+.env
+.env.*
+!.env.example
+
+# ==============================
+# Logs and Temporary Files
+# ==============================
+*.log
+*.tmp
+*.temp
+temp/
+tmp/
+.cache/
+
+# ==============================
+# Research Videos and Large Files
+# ==============================
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.zip
+*.rar
+*.7z
+
+# ==============================
+# Dataset Storage
+# ==============================
+raw_data/
+processed_data/
+downloads/
+
+# ==============================
+# Model Checkpoints
+# ==============================
+*.pt
+*.pth
+*.onnx
+*.ckpt
+*.safetensors
