@@ -12,6 +12,8 @@ _Last checked: 2 December 2026_
 | [KNUST Department of Computer Science](#knust-department-of-computer-science) | Ghana | Datasets, recognition, translation |
 | [SASL Project, University of the Western Cape](#sasl-project-university-of-the-western-cape) | South Africa | Recognition, avatars, translation |
 | [University of Cape Town, Department of Electrical Engineering](#university-of-cape-town-department-of-electrical-engineering) | South Africa | Translation, glove-based data |
+| [Department of South African Sign Language and Deaf Studies, University of the Free State](#department-of-south-african-sign-language-and-deaf-studies-university-of-the-free-state) | South Africa | SASL linguistics, education, synthetic data |
+| [SADiLaR](#sadilar) | South Africa | SASL digital resources and support |
 | [AI4KSL, Maseno University](#ai4ksl-maseno-university) | Kenya | Datasets, translation, sign production |
 | [Nelson Mandela African Institution of Science and Technology](#nelson-mandela-african-institution-of-science-and-technology) | Tanzania | Recognition |
 | [Arusha Technical College: TSL-Open](#arusha-technical-college-tsl-open) | Tanzania | Open dataset (in progress) |
@@ -48,6 +50,19 @@ _Last checked: 2 December 2026_
 - **Where:** Cape Town, South Africa
 - **Focus:** Vision-based neural translation from SASL to English, using a parallel SASL–English corpus, and earlier glove-based SASL data.
 - **Outputs in this repo:** [South Africa papers](../papers/south-africa.md), [South Africa datasets](../datasets/south-africa.md)
+
+### Department of South African Sign Language and Deaf Studies, University of the Free State
+
+- **Where:** Bloemfontein, South Africa
+- **Focus:** SASL linguistics, Deaf education and language diversity. Runs the biennial Language Diversity in Educational Settings Workshop (LDESW) and a biennial international symposium on place names, and is the source of the synthetic SASL place-names dataset.
+- **Outputs in this repo:** [South Africa datasets](../datasets/south-africa.md), [Opportunities](../opportunities/opportunities.md)
+- **Website:** https://www.ufs.ac.za/humanities/departments-and-divisions/south-african-sign-language-home/deaf-awareness/workshops-and-symposia
+
+### SADiLaR
+
+- **Where:** South African Centre for Digital Language Resources, South Africa
+- **Focus:** National centre that supports digital resources for South African Sign Language. Hosts a SASL resource hub and in 2026 held a SASL dissemination event with Stellenbosch University.
+- **Website:** https://sadilar.org/en/south-african-sign-language-sasl/
 
 ### AI4KSL, Maseno University
 
