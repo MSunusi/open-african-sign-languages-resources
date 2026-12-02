@@ -8,6 +8,10 @@ African sign languages are represented across diverse linguistic and cultural co
 
 **Open African Sign Language Resources** aims to improve the discoverability and accessibility of these resources through a central, community-maintained repository.
 
+<!-- stats:start -->
+**44 datasets** and **99 papers** covering **19 countries** plus regional and pan-African work.
+<!-- stats:end -->
+
 ## What You Can Find Here
 
 - Research papers and academic publications
@@ -23,7 +27,7 @@ African sign languages are represented across diverse linguistic and cultural co
 | Section | Contents |
 |---------|----------|
 | [Datasets](datasets/README.md) | Sign-language datasets, corpora and lexicons, organised by country |
-| [Papers](papers/) | Surveys, recognition, translation, datasets and benchmarks, linguistics and annotation |
+| [Papers](papers/README.md) | Research papers and theses, organised by country and by topic (recognition, translation, datasets, linguistics, surveys, production) |
 | [Tools](tools/) | Computer-vision tools, annotation tools and benchmarks |
 | [Research groups](research-groups/research-labs.md) | Labs and initiatives working on African sign languages |
 | [Opportunities](opportunities/opportunities.md) | Funding, fellowships, workshops and calls |
@@ -41,6 +45,18 @@ You can contribute by:
 - Correcting existing information.
 
 Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting contributions.
+
+## How This Repository Is Organised
+
+Datasets and papers are stored as data in [`data/`](data/) (`countries.csv`, `datasets.csv`, `papers.csv`). The Markdown pages in `datasets/` and `papers/` are generated from these files by [`scripts/build.py`](scripts/build.py), so every country page and topic list stays consistent.
+
+```
+data/        CSV source files (edit these)
+datasets/    generated dataset pages, one per country
+papers/      generated paper pages, one per country and one per topic
+scripts/     build script (Python standard library only)
+templates/   field guides for new entries
+```
 
 ## Scope
 
