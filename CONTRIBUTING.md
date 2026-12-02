@@ -24,9 +24,20 @@ We welcome contributions from researchers, students, developers, linguists, Deaf
 
 ## How to Contribute
 
-1. Fork this repository.
-2. Create a new branch.
-3. Add or update the relevant Markdown file.
-4. Submit a pull request describing your contribution.
+### Papers and datasets
+
+Papers and datasets live in CSV files under [`data/`](data/). The pages in `papers/` and `datasets/` are generated from them, so **edit the CSV, not the Markdown**.
+
+1. Fork this repository and create a new branch.
+2. Add a row to [`data/papers.csv`](data/papers.csv) or [`data/datasets.csv`](data/datasets.csv). The fields are explained in [`templates/paper-template.md`](templates/paper-template.md) and [`templates/dataset-template.md`](templates/dataset-template.md).
+3. If the country is new, add it to [`data/countries.csv`](data/countries.csv) first.
+4. Run `python scripts/build.py` from the repository root to regenerate the pages (Python 3, no extra packages).
+5. Commit both the CSV change and the regenerated Markdown, and open a pull request.
+
+If you cannot run Python, open a pull request with only the CSV change, or open an issue with the details, and a maintainer will regenerate the pages.
+
+### Tools, research groups and opportunities
+
+Edit the relevant Markdown file in `tools/`, `research-groups/` or `opportunities/` directly, then open a pull request.
 
 Thank you for helping improve access to African sign-language research!
