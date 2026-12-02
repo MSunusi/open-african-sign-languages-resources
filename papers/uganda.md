@@ -10,7 +10,7 @@
 Topics: `Recognition` · `Translation` · `Dataset` · `Linguistics` · `Survey` · `Production`
 
 - **Real time translation from Ugandan sign language to speech** **[Thesis]**  
-  Nakuwanda, B. H., Luwaga, M., Sozzi, H., & Egesa, A. (2024). *Undergraduate dissertation, Makerere University*. [Link](https://dissertations.mak.ac.ug/handle/20.500.12281/19438) `Translation`
+  B. H. Nakuwanda, M. Luwaga, H. Sozzi and A. Egesa (2024). *Undergraduate dissertation, Makerere University*. [Link](https://dissertations.mak.ac.ug/handle/20.500.12281/19438) `Translation`
 
 ---
 

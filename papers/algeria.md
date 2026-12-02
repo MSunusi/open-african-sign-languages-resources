@@ -10,17 +10,17 @@
 Topics: `Recognition` · `Translation` · `Dataset` · `Linguistics` · `Survey` · `Production`
 
 - **VDzSL: A synthetic video dataset for Algerian sign language using 3D avatars**  
-  Authors: see source (2026). *Data in Brief 65*. [Link](https://doi.org/10.1016/j.dib.2026.112551) `Dataset`
-- **Using Deep Learning to Translate Algerian Sign Language to Spoken and Written Words**  
-  Benarous, A., Benarous, L., Bitam, S., & Mellouk, A. (2025). *Springer (book chapter)*. [Link](https://doi.org/10.1007/978-3-031-82150-9_7) `Translation`
-- **Real Time System Based Deep Learning for Recognizing Algerian Sign Language**  
-  Authors: see source (2024). *International Journal of Computing and Digital Systems 15(1)*. [Link](https://dx.doi.org/10.12785/ijcds/150152) `Recognition`
-- **Alabib-65: A Realistic Dataset for Algerian Sign Language Recognition**  
-  Khellas, K., & Seghir, R. (2023). *Journal article*. [Find on Google Scholar](https://scholar.google.com/scholar?q=%22Alabib-65%3A+A+Realistic+Dataset+for+Algerian+Sign+Language+Recognition%22) `Dataset` `Recognition`
-- **ALGSL89: An Algerian Sign Language Dataset**  
-  Kheldoun, A., Kouar, I., & Kouar, E. B. (2023). *IJMISCS 7(2)*. [Link](https://doi.org/10.33461/uybisbbd.1339892) `Dataset` `Recognition`
+  Younes Ouargani and Noussaima El Khattabi (2026). *Data in Brief*. [Link](https://doi.org/10.1016/j.dib.2026.112551) `Dataset`
 - **Empowering Deaf Community in Healthcare Communication: 1D-CNN-Based Algerian Sign Language Recognition System**  
-  Bellil, L., et al.. [Find on Google Scholar](https://scholar.google.com/scholar?q=%22Empowering+Deaf+Community+in+Healthcare+Communication%3A+1D-CNN-Based+Algerian+Sign+Language+Recognition+System%22) `Recognition`
+  Lyna Bellil, Maissoun Ghouzlen Ghiri and Abdennour Boulesnane (2024). *International Conference on Pattern Analysis and Intelligent Systems*. [Link](https://doi.org/10.1109/pais62114.2024.10541233) `Recognition`
+- **Real Time System Based Deep Learning for Recognizing Algerian Sign Language**  
+  K. Ahmed, Kouar Imene and Kouar El Bachir (2024). *International Journal of Computing and Digital Systems*. [Link](https://doi.org/10.12785/ijcds/150152) `Recognition`
+- **Using Deep Learning to Translate Algerian Sign Language to Spoken and Written Words**  
+  Benarous Abderrazak, L. Benarous, S. Bitam and A. Mellouk (2024). *ISPR*. [Link](https://doi.org/10.1007/978-3-031-82150-9_7) `Translation`
+- **Alabib-65: A Realistic Dataset for Algerian Sign Language Recognition**  
+  Kenza Khellas and Rachid Seghir (2023). *ACM Trans. Asian Low Resour. Lang. Inf. Process.*. [Link](https://doi.org/10.1145/3596909) `Dataset` `Recognition`
+- **ALGSL89: An Algerian Sign Language Dataset**  
+  A. Kheldoun, Imene Kouar and El Bachir Kouar (2023). *Uluslararası Yönetim Bilişim Sistemleri ve Bilgisayar Bilimleri Dergisi*. [Link](https://doi.org/10.33461/uybisbbd.1339892) `Dataset` `Recognition`
 
 ---
 

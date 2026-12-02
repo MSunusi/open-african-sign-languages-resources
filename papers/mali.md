@@ -10,7 +10,7 @@
 Topics: `Recognition` · `Translation` · `Dataset` · `Linguistics` · `Survey` · `Production`
 
 - **Documenting an Endangered Sign Language: Constructing a Corpus of Langue des Signes Malienne (CLaSiMa)**  
-  Nyst, V. (2008). *LREC 2008 Workshop on the Representation and Processing of Sign Languages*. [Link](https://www.sign-lang.uni-hamburg.de/lrec/pub/08033.html) `Linguistics` `Dataset`
+  V. Nyst (2008). *LREC 2008 Workshop on the Representation and Processing of Sign Languages*. [Link](https://www.sign-lang.uni-hamburg.de/lrec/pub/08033.html) `Linguistics` `Dataset`
 
 ---
 

@@ -11,7 +11,7 @@ Research papers and theses on African sign languages, organised by country and b
 | [Nigeria](nigeria.md) | Nigerian Sign Language (NSL), Hausa Sign Language (HSL) | 9 |
 | [Ghana](ghana.md) | Ghanaian Sign Language (GSL), Adamorobe Sign Language (AdaSL) | 9 |
 | [Kenya](kenya.md) | Kenyan Sign Language (KSL) | 7 |
-| [South Africa](south-africa.md) | South African Sign Language (SASL) | 16 |
+| [South Africa](south-africa.md) | South African Sign Language (SASL) | 15 |
 | [Ethiopia](ethiopia.md) | Ethiopian Sign Language (EthSL) | 13 |
 | [Egypt](egypt.md) | Egyptian Sign Language (ESL / EASL) | 7 |
 | [Morocco](morocco.md) | Moroccan Sign Language (MoSL / MSL / LSM) | 5 |
@@ -31,13 +31,13 @@ Research papers and theses on African sign languages, organised by country and b
 
 | Topic | Papers |
 |-------|-------:|
-| [Sign Language Recognition](sign-language-recognition.md) | 66 |
+| [Sign Language Recognition](sign-language-recognition.md) | 65 |
 | [Sign Language Translation](sign-language-translation.md) | 17 |
 | [Datasets and Benchmarks](datasets-and-benchmarks.md) | 27 |
 | [Linguistics, Documentation and Annotation](linguistics-and-annotation.md) | 14 |
 | [Surveys and Reviews](surveys-and-reviews.md) | 6 |
 | [Sign Language Production and Avatars](sign-language-production.md) | 3 |
 
-**Total:** 99 papers across 18 country and regional pages. A paper can appear under more than one topic.
+**Total:** 98 papers across 18 country and regional pages. A paper can appear under more than one topic.
 
 To add a paper, see [CONTRIBUTING.md](../CONTRIBUTING.md).

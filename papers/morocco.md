@@ -10,15 +10,15 @@
 Topics: `Recognition` · `Translation` · `Dataset` · `Linguistics` · `Survey` · `Production`
 
 - **A dataset for Moroccan sign language recognition and translation**  
-  Ben Zaid, F., Benaddy, M., Boukdir, A., & El Meslouhi, O. (2025). *Data in Brief*. [Link](https://doi.org/10.1016/j.dib.2025.112395) `Dataset`
+  B. Fatima, Benaddy Mohamed, Boukdir Abdelbasset and EL Meslouhi Othmane (2025). *Data in Brief*. [Link](https://doi.org/10.1016/j.dib.2025.112395) `Dataset`
 - **Moroccan Sign Language Recognition with a Sensory Glove Using Artificial Neural Networks**  
-  El Khoukhi, H., Belatik, A., El Manaa, I., Sabri, M. A., Abouch, Y., & Aarab, A. (2025). *Digital 5(4)*. [Link](https://doi.org/10.3390/digital5040053) `Recognition`
+  H. El Khoukhi, A. Belatik, I. El Manaa, M. A. Sabri, Y. Abouch and A. Aarab (2025). *Digital 5(4)*. [Link](https://doi.org/10.3390/digital5040053) `Recognition`
 - **A Moroccan Sign Language Recognition Algorithm Using a Convolution Neural Network**  
-  Herbaz, N., El Idrissi, H., & Badri, A. (2022). *Journal of ICT Standardization 10(3)*. [Link](https://doi.org/10.13052/jicts2245-800X.1033) `Recognition`
-- **Isolated video-based Arabic sign language recognition using convolutional and recursive neural networks**  
-  Boukdir, A., Benaddy, M., et al. (2021). *Arabian Journal for Science and Engineering*. [Link](https://doi.org/10.1007/s13369-021-06167-5) `Recognition`
+  Nourdine Herbaz, H. El Idrissi and A. Badri (2022). *Journal of ICT Standardization*. [Link](https://doi.org/10.13052/jicts2245-800x.1033) `Recognition`
 - **Moroccan sign language recognition based on machine learning**  
-  Sabri, M. A., Cherrate, M., et al.. [Find on Google Scholar](https://scholar.google.com/scholar?q=%22Moroccan+sign+language+recognition+based+on+machine+learning%22) `Recognition`
+  S. Abdelouahed, Cherrate Meryem, Yahyaouy Ali and Aarab Abdellah (2022). *International Symposium on Computer Vision*. [Link](https://doi.org/10.1109/iscv54655.2022.9806116) `Recognition`
+- **Isolated Video-Based Arabic Sign Language Recognition Using Convolutional and Recursive Neural Networks**  
+  Abdelbasset Boukdir, Mohamed Benaddy, Ayoub Ellahyani, O. El Meslouhi and Mustapha Kardouchi (2021). *The Arabian journal for science and engineering*. [Link](https://doi.org/10.1007/s13369-021-06167-5) `Recognition`
 
 ---
 

@@ -7,86 +7,86 @@
 ## Nigeria
 
 - **Sign-to-Speech Model for Sign Language Understanding: A Case Study of Nigerian Sign Language**  
-  Kolawole, S., Osakuade, O., Saxena, N., & Olorisade, B. K. (2022). *IJCAI 2022*. [Link](https://doi.org/10.24963/ijcai.2022/855) `Recognition` `Dataset`
+  Steven Kolawole, Opeyemi Osakuade, Nayan Saxena and B. Olorisade (2022). *International Joint Conference on Artificial Intelligence*. [Link](https://doi.org/10.24963/ijcai.2022/855) `Recognition` `Dataset`
 
 ## Ghana
 
+- **A Domain-Specific Ghanaian Sign Language Dataset for Healthcare Communication With Baseline Benchmarks**  
+  Rectta Adetor, Emmanuel Ahene, Christian Idan Frowne, Nana Amissah Amoah, Richard Adade, Kwabena Owusu-Agyemang, Rose-Mary Owusuaa Mensah Gyening, J. O. Agyemang, Betty Agyei Kponyo, E. Acheampong and J. J. Kponyo (2026). *IEEE Access*. [Link](https://doi.org/10.1109/access.2026.3732480) `Dataset` `Recognition`
 - **A large scale multimodal dataset for healthcare domain Ghanaian sign language translation and retrieval based synthesis**  
-  Ahene, E., Frowne, C. I., Adetor, R., Amoah, N. A., Adade, R., et al. (2026). *Scientific Reports*. [Link](https://doi.org/10.1038/s41598-026-43478-9) `Dataset` `Translation`
-- **A Domain-Specific Ghanaian Sign Language Dataset for Healthcare Communication with Baseline Benchmarks**  
-  Adetor, R., Ahene, E., Frowne, C. I., Amoah, N. A., Adade, R., Owusu-Agyemang, K., Gyening, R.-M. O. M., et al.. *IEEE Access*. [Find on Google Scholar](https://scholar.google.com/scholar?q=%22A+Domain-Specific+Ghanaian+Sign+Language+Dataset+for+Healthcare+Communication+with+Baseline+Benchmarks%22) `Dataset` `Recognition`
+  Emmanuel Ahene, Christian Idan Frowne, Rectta Adetor, Nana Amissah Amoah, Richard Adade, Kwabena Owusu-Agyemang, Rose-Mary Owusuaa Mensah Gyening, J. O. Agyemang, Betty Agyei Kponyo, E. Acheampong and J. J. Kponyo (2026). *Scientific Reports*. [Link](https://doi.org/10.1038/s41598-026-43478-9) `Dataset` `Translation`
 
 ## Kenya
 
 - **Kenyan sign language word-based pose dataset**  
-  Maina, E., Wanzare, L., Obuhuma, J., Ayere, M., Kang'ahi, M., & Okutoyi, J. (2025). *Data in Brief*. [Link](https://doi.org/10.1016/j.dib.2025.111502) `Dataset`
+  E. Maina, L. Wanzare, J. Obuhuma, M. Ayere, M. Kang'ahi and J. Okutoyi (2025). *Data in Brief*. [Link](https://doi.org/10.1016/j.dib.2025.111502) `Dataset`
 - **Kenyan Sign Language (KSL) Dataset: Using Artificial Intelligence (AI) in Bridging Communication Barrier among the Deaf Learners**  
-  Wanzare, L., Okutoyi, J., Kang'ahi, M., & Ayere, M. (2023). *MIRG-ICAIR 2023 (arXiv:2410.18295)*. [Link](https://arxiv.org/abs/2410.18295) `Dataset` `Translation`
+  L. Wanzare, J. Okutoyi, M. Kang’ahi and M. Ayere (2023). *2023 Proceedings of the International Conference on Artificial Intelligence and Robotics (MIRG-ICAIR)*. [Link](https://doi.org/10.52968/15069208) `Dataset` `Translation`
 - **Towards Kenyan Sign Language Hand Gesture Recognition Dataset**  
-  Nyaga, C. N., & Wario, R. D.. [Find on Google Scholar](https://scholar.google.com/scholar?q=%22Towards+Kenyan+Sign+Language+Hand+Gesture+Recognition+Dataset%22) `Dataset` `Recognition`
+  C. Nyaga and R. Wario (2023). *Artificial Intelligence and Social Computing*. [Link](https://doi.org/10.54941/ahfe1003281) `Dataset` `Recognition`
 
 ## South Africa
 
 - **Moving Past Random Splits: Audited Evaluation and Parameter-Efficient Methods for Low-Resource South African Sign Language Recognition**  
-  Authors: see source (2026). *NeurIPS 2026*. [Link](https://neurips.cc/virtual/2026/163809) `Recognition` `Dataset`
-- **Vision-Based Automatic Translation for South African Sign Language (SASL)** **[Thesis]**  
-  Setshekgamollo, M. (2024). *MSc thesis, University of Cape Town*. [Link](http://hdl.handle.net/11427/41343) `Translation` `Dataset`
+  Khanyisa Mokgolobotho (2026). *NeurIPS 2026*. [Link](https://neurips.cc/virtual/2026/163809) `Recognition` `Dataset`
 - **Vision Based Automatic Translation for South African Sign Language**  
-  Setshekgamollo, M., Tsoeu, M., & Verrinder, R. (2023). *IEEE AFRICON 2023*. [Link](https://doi.org/10.1109/AFRICON55910.2023.10293328) `Translation` `Dataset`
+  M. Setshekgamollo, M. Tsoeu and R. Verrinder (2023). *IEEE AFRICON 2023*. [Link](https://doi.org/10.1109/AFRICON55910.2023.10293328) `Translation` `Dataset`
+- **Vision Based Automatic Translation for South African Sign Language** **[Thesis]**  
+  Mokgadi Setshekgamollo, M. Tsoeu and Robyn Verrinder (2023). *2023 IEEE AFRICON*. [Link](https://doi.org/10.1109/africon55910.2023.10293328) `Translation` `Dataset`
 - **South African sign language dataset development and translation: a glove-based approach** **[Thesis]**  
-  McInnes, B. (2014). *MSc thesis, University of Cape Town*. [Link](https://open.uct.ac.za/items/f0e547a8-8104-4366-899b-8b20256e3551) `Dataset` `Recognition`
+  B. McInnes (2014). *MSc thesis, University of Cape Town*. [Link](https://open.uct.ac.za/items/f0e547a8-8104-4366-899b-8b20256e3551) `Dataset` `Recognition`
 
 ## Ethiopia
 
 - **Continuous Ethiopian Sign Language Recognition: Video and Skeleton-Based Models with Cross-Lingual Transfer**  
-  Authors: see source (2026). *NeurIPS 2026*. [Link](https://neurips.cc/virtual/2026/180757) `Recognition` `Dataset`
+  Damaris Stephanie Ndjebayi, Mihret Bekele, Anteneh Yehalem Tegegne, Yohannes A. Ejigu and Tamiru Alemnew (2026). *NeurIPS 2026*. [Link](https://neurips.cc/virtual/2026/180757) `Recognition` `Dataset`
 
 ## Egypt
 
 - **Dataset Generation for Egyptian Arabic Sign Language**  
-  Ibrahim, M., Ghantous, M., & Sharaf, N. (2025). *ICAART 2025*. [Link](https://www.scitepress.org/PublishedPapers/2025/133801) `Dataset` `Survey`
-- **Egyptian Sign Language Recognition Using CNN and LSTM**  
-  Elhagry, A., & Elrayes, R. G. (2021). *arXiv:2107.13647*. [Link](https://arxiv.org/abs/2107.13647) `Recognition` `Dataset`
+  M. Ibrahim, M. Ghantous and N. Sharaf (2025). *ICAART 2025*. [Link](https://www.scitepress.org/PublishedPapers/2025/133801) `Dataset` `Survey`
 - **From Gestures to Audio: A Dataset Building Approach for Egyptian Sign Language Translation to Arabic Speech**  
-  Ismail, Y., Tarek, A., Zakaria, O., Taha, S., Masoud, S., Sobh, K., Salah, A. T., & Khoriba, G.. *Conference paper, Nile University*. [Link](https://nu.edu.eg/publications/gestures-audio-dataset-building-approach-egyptian-sign-language-translation-arabic) `Dataset` `Translation`
+  Youssef Ismail, A. Tarek, Omar Zakaria, Salma Taha, Suhaila A. Masoud, Kareem Sobh, Ahmed Tamer Salah and Ghada Khoriba (2023). *Internet, Multimedia Systems and Applications*. [Link](https://doi.org/10.1109/imsa58542.2023.10217562) `Dataset` `Translation`
+- **Egyptian Sign Language Recognition Using CNN and LSTM**  
+  Ahmed Elhagry and Rawan Gla (2021). *arXiv.org*. [Link](https://arxiv.org/abs/2107.13647) `Recognition` `Dataset`
 
 ## Morocco
 
 - **A dataset for Moroccan sign language recognition and translation**  
-  Ben Zaid, F., Benaddy, M., Boukdir, A., & El Meslouhi, O. (2025). *Data in Brief*. [Link](https://doi.org/10.1016/j.dib.2025.112395) `Dataset`
+  B. Fatima, Benaddy Mohamed, Boukdir Abdelbasset and EL Meslouhi Othmane (2025). *Data in Brief*. [Link](https://doi.org/10.1016/j.dib.2025.112395) `Dataset`
 
 ## Algeria
 
 - **VDzSL: A synthetic video dataset for Algerian sign language using 3D avatars**  
-  Authors: see source (2026). *Data in Brief 65*. [Link](https://doi.org/10.1016/j.dib.2026.112551) `Dataset`
+  Younes Ouargani and Noussaima El Khattabi (2026). *Data in Brief*. [Link](https://doi.org/10.1016/j.dib.2026.112551) `Dataset`
 - **Alabib-65: A Realistic Dataset for Algerian Sign Language Recognition**  
-  Khellas, K., & Seghir, R. (2023). *Journal article*. [Find on Google Scholar](https://scholar.google.com/scholar?q=%22Alabib-65%3A+A+Realistic+Dataset+for+Algerian+Sign+Language+Recognition%22) `Dataset` `Recognition`
+  Kenza Khellas and Rachid Seghir (2023). *ACM Trans. Asian Low Resour. Lang. Inf. Process.*. [Link](https://doi.org/10.1145/3596909) `Dataset` `Recognition`
 - **ALGSL89: An Algerian Sign Language Dataset**  
-  Kheldoun, A., Kouar, I., & Kouar, E. B. (2023). *IJMISCS 7(2)*. [Link](https://doi.org/10.33461/uybisbbd.1339892) `Dataset` `Recognition`
+  A. Kheldoun, Imene Kouar and El Bachir Kouar (2023). *Uluslararası Yönetim Bilişim Sistemleri ve Bilgisayar Bilimleri Dergisi*. [Link](https://doi.org/10.33461/uybisbbd.1339892) `Dataset` `Recognition`
 
 ## Tunisia
 
-- **TuniSL2025: A High-Quality Benchmark Dataset for Tunisian Sign Language Alphabet and Word Recognition**  
-  Mnassri, H., et al. (2025). [Find on Google Scholar](https://scholar.google.com/scholar?q=%22TuniSL2025%3A+A+High-Quality+Benchmark+Dataset+for+Tunisian+Sign+Language+Alphabet+and+Word+Recognition%22) `Dataset` `Recognition`
-- **Tunisian Sign Language Recognition System of Static Two-Handed Asymmetrical Signs using Deep Transfer Learning**  
-  Daknou, E., Hermessi, H., & Tabbane, N. (2024). *Nafath 27*. [Link](https://doi.org/10.54455/mcn2702) `Recognition` `Dataset`
-- **TunSLR-25: A New Static Tunisian Sign Language Recognition System**  
-  Aloui, S., Wang, Y., & Zhou, F. (2024). *CGI 2024, LNCS 15338*. [Link](https://doi.org/10.1007/978-3-031-81806-6_9) `Recognition` `Dataset`
 - **Artificial Intelligence use in Sign Recognition: a dataset in Tunisian Sign Language**  
-  Fourati, H., & Saidane, L. A.. [Find on Google Scholar](https://scholar.google.com/scholar?q=%22Artificial+Intelligence+use+in+Sign+Recognition%3A+a+dataset+in+Tunisian+Sign+Language%22) `Dataset`
+  Hend Fourati and L. Saidane (2025). *International Conference on Wireless Communications and Mobile Computing*. [Link](https://doi.org/10.1109/iwcmc65282.2025.11059445) `Dataset`
+- **TuniSL2025: A High-Quality Benchmark Dataset for Tunisian Sign Language Alphabet and Word Recognition**  
+  Mnassri Hamza, Riadh Bchir and T. Ladhari (2025). *2025 IEEE International Conference on Advances in Data-Driven Analytics And Intelligent Systems (ADACIS)*. [Link](https://doi.org/10.1109/adacis65663.2025.11436399) `Dataset` `Recognition`
+- **Tunisian Sign Language Recognition System of Static Two-Handed Asymmetrical Signs using Deep Transfer Learning**  
+  Emna Daknou, Haithem Hermessi and N. Tabbane (2024). *Nafath*. [Link](https://doi.org/10.54455/mcn2702) `Recognition` `Dataset`
+- **TunSLR-25: A New Static Tunisian Sign Language Recognition System**  
+  S. Aloui, Yu Wang and Fanfan Zhou (2024). *Computer Graphics International Conference*. [Link](https://doi.org/10.1007/978-3-031-81806-6_9) `Recognition` `Dataset`
 
 ## Mali
 
 - **Documenting an Endangered Sign Language: Constructing a Corpus of Langue des Signes Malienne (CLaSiMa)**  
-  Nyst, V. (2008). *LREC 2008 Workshop on the Representation and Processing of Sign Languages*. [Link](https://www.sign-lang.uni-hamburg.de/lrec/pub/08033.html) `Linguistics` `Dataset`
+  V. Nyst (2008). *LREC 2008 Workshop on the Representation and Processing of Sign Languages*. [Link](https://www.sign-lang.uni-hamburg.de/lrec/pub/08033.html) `Linguistics` `Dataset`
 
 ## Regional & Pan-African
 
 - **AfriSign: African sign languages machine translation**  
-  Takyi, K., Gyening, R.-M. O. M., Gueuwou, S. M., Nyarko, M. S., Adade, R., Borkor, R. N., Boadu-Acheampong, S. I., & Tabari, L. (2025). *Discover Artificial Intelligence 5*. [Link](https://doi.org/10.1007/s44163-025-00227-7) `Translation` `Dataset`
+  K. Takyi, R.-M. O. M. Gyening, S. M. Gueuwou, M. S. Nyarko, R. Adade, R. N. Borkor, S. I. Boadu-Acheampong and L. Tabari (2025). *Discover Artificial Intelligence 5*. [Link](https://doi.org/10.1007/s44163-025-00227-7) `Translation` `Dataset`
 - **CASL-W60: A word-level dataset for central African sign language recognition**  
-  Mwaka, L., Njayou, Y., Hasan, M., & Hasan, M. K. (2025). *Data in Brief 61*. [Link](https://doi.org/10.1016/j.dib.2025.111790) `Dataset` `Recognition`
+  Mwaka Lucky, Njayou Youssouf, Hasan Mahmud and Md. Kamrul Hasan (2025). *Data in Brief*. [Link](https://doi.org/10.1016/j.dib.2025.111790) `Dataset` `Recognition`
 - **AfriSign: Machine Translation for African Sign Languages**  
-  Gueuwou, S., Takyi, K., Müller, M., Nyarko, M. S., Adade, R., & Gyening, R.-M. O. M. (2023). *AfricaNLP Workshop @ ICLR 2023*. [Link](https://mlanthology.org/iclrw/2023/gueuwou2023iclrw-afrisign) `Translation` `Dataset`
+  Shester Gueuwou, Kate Takyi, Mathias Müller, M. Nyarko, Richard Adade and Rose-Mary Owusuaa Mensah Gyening (2023). *AfricaNLP*. [Link](https://mlanthology.org/iclrw/2023/gueuwou2023iclrw-afrisign) `Translation` `Dataset`
 - **JWSign: A Highly Multilingual Corpus of Bible Translations for more Diversity in Sign Language Processing**  
-  Gueuwou, S., et al. (2023). *arXiv:2311.10174*. [Link](https://arxiv.org/abs/2311.10174) `Translation` `Dataset`
+  S. Gueuwou et al. (2023). *arXiv:2311.10174*. [Link](https://arxiv.org/abs/2311.10174) `Translation` `Dataset`

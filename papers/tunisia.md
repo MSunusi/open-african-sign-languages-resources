@@ -9,22 +9,22 @@
 
 Topics: `Recognition` · `Translation` · `Dataset` · `Linguistics` · `Survey` · `Production`
 
-- **TuniSL2025: A High-Quality Benchmark Dataset for Tunisian Sign Language Alphabet and Word Recognition**  
-  Mnassri, H., et al. (2025). [Find on Google Scholar](https://scholar.google.com/scholar?q=%22TuniSL2025%3A+A+High-Quality+Benchmark+Dataset+for+Tunisian+Sign+Language+Alphabet+and+Word+Recognition%22) `Dataset` `Recognition`
-- **Tunisian Sign Language Recognition System of Static Two-Handed Asymmetrical Signs using Deep Transfer Learning**  
-  Daknou, E., Hermessi, H., & Tabbane, N. (2024). *Nafath 27*. [Link](https://doi.org/10.54455/mcn2702) `Recognition` `Dataset`
-- **TunSLR-25: A New Static Tunisian Sign Language Recognition System**  
-  Aloui, S., Wang, Y., & Zhou, F. (2024). *CGI 2024, LNCS 15338*. [Link](https://doi.org/10.1007/978-3-031-81806-6_9) `Recognition` `Dataset`
-- **Genetic relatedness of Tunisian sign language and French sign language**  
-  Nefaa, A. (2023). *Frontiers in Communication*. [Find on Google Scholar](https://scholar.google.com/scholar?q=%22Genetic+relatedness+of+Tunisian+sign+language+and+French+sign+language%22) `Linguistics`
-- **Deep Learning Shape Trajectories for Isolated Word Sign Language Recognition**  
-  Fakhfakh, S., & Ben Jemaa, Y. (2022). *International Arab Journal of Information Technology 19(4)*. [Link](https://doi.org/10.34028/iajit/19/4/10) `Recognition`
 - **Artificial Intelligence use in Sign Recognition: a dataset in Tunisian Sign Language**  
-  Fourati, H., & Saidane, L. A.. [Find on Google Scholar](https://scholar.google.com/scholar?q=%22Artificial+Intelligence+use+in+Sign+Recognition%3A+a+dataset+in+Tunisian+Sign+Language%22) `Dataset`
-- **Towards Bidirectional Conversion between Arabic Sign Language and Speech/Text**  
-  Ben Hamouda, S., Gabsi, W., & Zalila, B.. *CEUR Workshop Proceedings Vol-3642*. [Link](https://ceur-ws.org/Vol-3642/paper18.pdf) `Translation` `Production`
+  Hend Fourati and L. Saidane (2025). *International Conference on Wireless Communications and Mobile Computing*. [Link](https://doi.org/10.1109/iwcmc65282.2025.11059445) `Dataset`
+- **TuniSL2025: A High-Quality Benchmark Dataset for Tunisian Sign Language Alphabet and Word Recognition**  
+  Mnassri Hamza, Riadh Bchir and T. Ladhari (2025). *2025 IEEE International Conference on Advances in Data-Driven Analytics And Intelligent Systems (ADACIS)*. [Link](https://doi.org/10.1109/adacis65663.2025.11436399) `Dataset` `Recognition`
 - **Tunisian Sign Language Recognition and Translation Using Deep Learning**  
-  El Askri, M., Basly, H., Bchir, R., Zayene, M. A., & Sayadi, F. E.. *Springer (conference paper)*. [Find on Google Scholar](https://scholar.google.com/scholar?q=%22Tunisian+Sign+Language+Recognition+and+Translation+Using+Deep+Learning%22) `Recognition` `Translation`
+  Marah El Askri, Hend Basly, Riadh Bchir, Mohamed Amine Zayene and Fatma Sayadi (2024). *ISPR*. [Link](https://doi.org/10.1007/978-3-031-82156-1_3) `Recognition` `Translation`
+- **Tunisian Sign Language Recognition System of Static Two-Handed Asymmetrical Signs using Deep Transfer Learning**  
+  Emna Daknou, Haithem Hermessi and N. Tabbane (2024). *Nafath*. [Link](https://doi.org/10.54455/mcn2702) `Recognition` `Dataset`
+- **TunSLR-25: A New Static Tunisian Sign Language Recognition System**  
+  S. Aloui, Yu Wang and Fanfan Zhou (2024). *Computer Graphics International Conference*. [Link](https://doi.org/10.1007/978-3-031-81806-6_9) `Recognition` `Dataset`
+- **Genetic relatedness of Tunisian sign language and French sign language**  
+  A. Nefaa (2023). *Frontiers in Communication*. [Find on Google Scholar](https://scholar.google.com/scholar?q=%22Genetic+relatedness+of+Tunisian+sign+language+and+French+sign+language%22) `Linguistics`
+- **Deep Learning Shape Trajectories for Isolated Word Sign Language Recognition**  
+  Sana Fakhfakh and Y. Ben Jemaa (2022). *The International Arab journal of information technology*. [Link](https://doi.org/10.34028/iajit/19/4/10) `Recognition`
+- **Towards Bidirectional Conversion between Arabic Sign Language and Speech/Text**  
+  S. Ben Hamouda, W. Gabsi and B. Zalila. *CEUR Workshop Proceedings Vol-3642*. [Link](https://ceur-ws.org/Vol-3642/paper18.pdf) `Translation` `Production`
 
 ---
 

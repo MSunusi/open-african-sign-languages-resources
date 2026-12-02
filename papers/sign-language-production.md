@@ -7,14 +7,14 @@
 ## Kenya
 
 - **Leveraging Artificial Intelligence for Kenyan Sign Language Production to Support Deaf Learners**  
-  Ayere, M., et al. (2024). *ICERI 2024*. [Link](https://doi.org/10.21125/iceri.2024.0636) `Production`
+  M. Ayere et al. (2024). *ICERI 2024*. [Link](https://doi.org/10.21125/iceri.2024.0636) `Production`
 
 ## South Africa
 
 - **Avatar animation from SignWriting notation** **[Thesis]**  
-  Authors: see source. *Thesis, University of the Western Cape*. [Link](https://etd.uwc.ac.za/handle/11394/4322) `Production`
+  Kenzo Abrahams (2015). *MSc thesis, University of the Western Cape*. [Link](https://etd.uwc.ac.za/handle/11394/4322) `Production`
 
 ## Tunisia
 
 - **Towards Bidirectional Conversion between Arabic Sign Language and Speech/Text**  
-  Ben Hamouda, S., Gabsi, W., & Zalila, B.. *CEUR Workshop Proceedings Vol-3642*. [Link](https://ceur-ws.org/Vol-3642/paper18.pdf) `Translation` `Production`
+  S. Ben Hamouda, W. Gabsi and B. Zalila. *CEUR Workshop Proceedings Vol-3642*. [Link](https://ceur-ws.org/Vol-3642/paper18.pdf) `Translation` `Production`

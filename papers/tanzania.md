@@ -10,13 +10,13 @@
 Topics: `Recognition` · `Translation` · `Dataset` · `Linguistics` · `Survey` · `Production`
 
 - **Lightweight AI-Driven Real-Time Swahili Sign Language Recognition: A Way to Empower Hearing-Impaired Individuals**  
-  Leonard, S., & Shagina, J. (2026). *Indonesian Journal of Computer Science 15(4)*. [Link](https://doi.org/10.33022/ijcs.v15i4.5204) `Recognition`
+  Stanley Leonard and Joseph Shagina (2026). *Indonesian Journal of Computer Science*. [Link](https://doi.org/10.33022/ijcs.v15i4.5204) `Recognition`
 - **Efficient spatio-temporal modeling for sign language recognition using CNN and RNN architectures**  
-  Myagila, K., Nyambo, D. G., & Dida, M. A. (2025). *Frontiers in Artificial Intelligence 8*. [Link](https://doi.org/10.3389/frai.2025.1630743) `Recognition`
+  Kasian Myagila, D. Nyambo and M. Dida (2025). *Frontiers Artif. Intell.*. [Link](https://doi.org/10.3389/frai.2025.1630743) `Recognition`
 - **Two stream GRU model with ELU activation function for sign language recognition**  
-  Myagila, K., Nyambo, D., & Dida, M. (2025). *Elsevier (journal article)*. [Link](https://dspace.nm-aist.ac.tz/handle/123456789/3318) `Recognition`
+  K. Myagila, D. Nyambo and M. Dida (2025). *Elsevier (journal article)*. [Link](https://dspace.nm-aist.ac.tz/handle/123456789/3318) `Recognition`
 - **A Comparative Study on Performance of SVM and CNN in Tanzania Sign Language Translation Using Image Recognition**  
-  Myagila, K., & Kilavo, H. (2022). *Applied Artificial Intelligence 36(1)*. [Link](https://doi.org/10.1080/08839514.2021.2005297) `Recognition`
+  Kasian Myagila and Hassan Kilavo (2022). *Applied Artificial Intelligence*. [Link](https://doi.org/10.1080/08839514.2021.2005297) `Recognition`
 
 ---
 

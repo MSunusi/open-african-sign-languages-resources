@@ -9,32 +9,32 @@
 
 Topics: `Recognition` · `Translation` · `Dataset` · `Linguistics` · `Survey` · `Production`
 
+- **Amharic static alphabet sign language recognition based on hybrid feature extraction approach**  
+  Ayele, Mequanent Erkie, Bitew, Mekuanint Agegnehu, Hailu, Wubie Engdew, Geremew and Mebratu Sintie (2026). *Engineering Applications of Artificial Intelligence*. [Link](https://doi.org/10.1016/j.engappai.2026.114300) `Recognition`
 - **Continuous Ethiopian Sign Language Recognition: Video and Skeleton-Based Models with Cross-Lingual Transfer**  
-  Authors: see source (2026). *NeurIPS 2026*. [Link](https://neurips.cc/virtual/2026/180757) `Recognition` `Dataset`
-- **Derived Amharic alphabet sign language recognition using machine learning methods**  
-  Salau, A. O., Tamiru, N. K., & Abeje, B. T. (2024). *Heliyon*. [Link](https://doi.org/10.1016/j.heliyon.2024.e38265) `Recognition`
-- **End-to-End Continuous Ethiopia Sign Language Recognition**  
-  Authors: see source (2024). *HAL preprint hal-04812102*. [Link](https://hal.science/hal-04812102) `Recognition`
-- **Ethiopian sign language recognition using deep convolutional neural network**  
-  Abeje, B. T., Salau, A. O., Mengistu, A. D., & Tamiru, N. K. (2022). *Multimedia Tools and Applications 81*. [Link](https://doi.org/10.1007/s11042-022-12768-5) `Recognition`
-- **Recognition of Amharic sign language with Amharic alphabet signs using ANN and SVM**  
-  Tamiru, N. K., Tekeba, M., & Salau, A. O. (2022). *The Visual Computer 38(5)*. [Link](https://doi.org/10.1007/s00371-021-02099-1) `Recognition`
-- **Amharic Sign Language Recognition based on Amharic Alphabet Signs** **[Thesis]**  
-  Tamiru, N. K. (2018). *MSc thesis, Addis Ababa University*. [Link](https://etd.aau.edu.et/items/5cb95c84-68bb-4b39-83fd-c7b9fbbc58eb) `Recognition`
-- **Video-Based Finger Spelling Recognition for Ethiopian Sign Language Using Center of Mass and Finite State of Automata**  
-  Gebretinsae, E. (2017). *Contemporary Issues Summit, Harvard*. [Find on Google Scholar](https://scholar.google.com/scholar?q=%22Video-Based+Finger+Spelling+Recognition+for+Ethiopian+Sign+Language+Using+Center+of+Mass+and+Finite+State+of+Automata%22) `Recognition`
-- **Ethiopian sign language recognition using Artificial Neural Network**  
-  Admasu, Y. F., & Raimond, K. (2010). *ISDA 2010, IEEE*. [Find on Google Scholar](https://scholar.google.com/scholar?q=%22Ethiopian+sign+language+recognition+using+Artificial+Neural+Network%22) `Recognition`
-- **The Mechanics of Fingerspelling: Analyzing Ethiopian Sign Language**  
-  Duarte, K. (2010). *Sign Language Studies 11(1)*. [Find on Google Scholar](https://scholar.google.com/scholar?q=%22The+Mechanics+of+Fingerspelling%3A+Analyzing+Ethiopian+Sign+Language%22) `Linguistics`
+  Damaris Stephanie Ndjebayi, Mihret Bekele, Anteneh Yehalem Tegegne, Yohannes A. Ejigu and Tamiru Alemnew (2026). *NeurIPS 2026*. [Link](https://neurips.cc/virtual/2026/180757) `Recognition` `Dataset`
 - **A deep learning framework for Ethiopian sign language recognition using skeleton-based representation**  
-  Gonfa, D. K., Meshesha, M., Girmaw, D. W., & W/Maryam, K.. *Scientific Reports*. [Find on Google Scholar](https://scholar.google.com/scholar?q=%22A+deep+learning+framework+for+Ethiopian+sign+language+recognition+using+skeleton-based+representation%22) `Recognition`
+  Deme Kuma Gonfa, M. Meshesha, Dagne Walle Girmaw and Kidane W/Maryam (2025). *Scientific Reports*. [Link](https://doi.org/10.1038/s41598-025-19937-0) `Recognition`
+- **End-To-End Continuous Ethiopian Sign Language Recognition**  
+  Tegegne, Anteneh Yehalem, Meshesha, Million, Belay, Birhanu Hailu, Ejigu, Yohannes Ayana, Tadesse, Surafel Amsalu, Chekol and Adane Kassie (2025). *2025 International Conference on Information and Communication Technology for Development for Africa (ICT4DA)*. [Link](https://doi.org/10.1109/ict4da67218.2025.11282725) `Recognition`
+- **Derived Amharic alphabet sign language recognition using machine learning methods**  
+  Salau, Ayodeji Olalekan, Tamiru, Nigus Kefyalew, Abeje and Bekalu Tadele (2024). *Heliyon*. [Link](https://doi.org/10.1016/j.heliyon.2024.e38265) `Recognition`
 - **A Generic Approach towards Amharic Sign Language Recognition**  
-  Yigzaw, N., Meshesha, M., & Diriba, C.. [Find on Google Scholar](https://scholar.google.com/scholar?q=%22A+Generic+Approach+towards+Amharic+Sign+Language+Recognition%22) `Recognition`
-- **Amharic Static Alphabet Sign Language Recognition Based on Hybrid Feature Extraction Approach**  
-  Ayele, M. E., Bitew, M. A., Hailu, W. E., & Geremew, M. S.. [Find on Google Scholar](https://scholar.google.com/scholar?q=%22Amharic+Static+Alphabet+Sign+Language+Recognition+Based+on+Hybrid+Feature+Extraction+Approach%22) `Recognition`
+  Netsanet Yigzaw, M. Meshesha and Chala Diriba (2022). *Adv. Hum. Comput. Interact.*. [Link](https://doi.org/10.1155/2022/1112169) `Recognition`
+- **Ethiopian sign language recognition using deep convolutional neural network**  
+  Bekalu Tadele Abeje, A. Salau, A. Mengistu and Nigus Kefyalew Tamiru (2022). *Multimedia tools and applications*. [Link](https://doi.org/10.1007/s11042-022-12768-5) `Recognition`
 - **Developing Amharic Sign Language Recognition Model for Amharic Characters Using Deep Learning Approach**  
-  Feyera, I., & Seid, H.. *Preprint*. [Find on Google Scholar](https://scholar.google.com/scholar?q=%22Developing+Amharic+Sign+Language+Recognition+Model+for+Amharic+Characters+Using+Deep+Learning+Approach%22) `Recognition`
+  Isayas Feyera and H. Seid (2021). *Preprint*. [Link](https://doi.org/10.21203/rs.3.rs-236824/v1) `Recognition`
+- **Recognition of Amharic sign language with Amharic alphabet signs using ANN and SVM**  
+  Nigus Kefyalew Tamiru, Menore Tekeba and Ayodeji Olalekan Salau (2021). *The Visual Computer*. [Link](https://doi.org/10.1007/s00371-021-02099-1) `Recognition`
+- **Amharic Sign Language Recognition based on Amharic Alphabet Signs** **[Thesis]**  
+  Kefyalew Nigus (2018). *MSc thesis, Addis Ababa University*. [Link](https://etd.aau.edu.et/items/5cb95c84-68bb-4b39-83fd-c7b9fbbc58eb) `Recognition`
+- **Video-Based Finger Spelling Recognition for Ethiopian Sign Language Using Center of Mass and Finite State of Automata**  
+  Eyob Gebretinsae (2017). *Contemporary Issues Summit*. [Link](https://www.semanticscholar.org/paper/91df2534eec2b04c102951ac9a9ea4d1992a837e) `Recognition`
+- **Ethiopian sign language recognition using Artificial Neural Network**  
+  Y. F. Admasu and K. Raimond (2010). *ISDA 2010, IEEE*. [Find on Google Scholar](https://scholar.google.com/scholar?q=%22Ethiopian+sign+language+recognition+using+Artificial+Neural+Network%22) `Recognition`
+- **The Mechanics of Fingerspelling: Analyzing Ethiopian Sign Language**  
+  K. Duarte (2010). *Sign Language Studies 11(1)*. [Find on Google Scholar](https://scholar.google.com/scholar?q=%22The+Mechanics+of+Fingerspelling%3A+Analyzing+Ethiopian+Sign+Language%22) `Linguistics`
 
 ---
 

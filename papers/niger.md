@@ -10,7 +10,7 @@
 Topics: `Recognition` · `Translation` · `Dataset` · `Linguistics` · `Survey` · `Production`
 
 - **Development of a System for the Recognition of Isolated Signs in Text of the Niger Sign Language (LSNi) Based on Neural Networks**  
-  Moussa Idi, B., Kadri, C., Bouwey Alley, I., et al.. [Find on Google Scholar](https://scholar.google.com/scholar?q=%22Development+of+a+System+for+the+Recognition+of+Isolated+Signs+in+Text+of+the+Niger+Sign+Language+%28LSNi%29+Based+on+Neural+Networks%22) `Recognition`
+  B. M. Idi, Chaibou Kadri, Ibrahim Alley, Y. Ganda and H. Naroua (2026). *Journal of Computer and Communications*. [Link](https://doi.org/10.4236/jcc.2026.149001) `Recognition`
 
 ---
 

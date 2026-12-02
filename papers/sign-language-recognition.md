@@ -7,173 +7,171 @@
 ## Nigeria
 
 - **An Intelligent Support System for Speech and Hearing-Impaired Persons Using Deep Learning for Nigerian Sign Language**  
-  Okorie, E. O., Blamah, N. V., & Bibu, G. D. (2025). *Current Trends in Mass Communication (SSRN)*. [Link](https://doi.org/10.2139/ssrn.5088026) `Recognition`
-- **Real-Time Sign Language Fingerspelling Recognition using Convolutional Neural Network**  
-  Oguntimilehin, A., & Balogun, K. (2024). *International Arab Journal of Information Technology 21(1)*. [Link](https://doi.org/10.34028/iajit/21/1/14) `Recognition`
+  Okorie Emmanuel O, N. Blamah and Gideon Dadik Bibu (2025). *Current Trends in Mass Communication*. [Link](https://doi.org/10.33140/ctmc.04.03.02) `Recognition`
+- **Real-time sign language fingerspelling recognition using convolutional neural network**  
+  A. Oguntimilehin and Kolade Balogun (2024). *The International Arab journal of information technology*. [Link](https://doi.org/10.34028/iajit/21/1/14) `Recognition`
 - **Towards Automated Interpretation of Selected Nigerian Sign Language Using Multiclass Classification**  
-  Okposo, P. O., Oyebode, K., & Ukaoha, K. C. (2024). *IEEE NIGERCON 2024*. [Find on Google Scholar](https://scholar.google.com/scholar?q=%22Towards+Automated+Interpretation+of+Selected+Nigerian+Sign+Language+Using+Multiclass+Classification%22) `Recognition`
+  P. Okposo, K. Oyebode and K. Ukaoha (2024). *2024 IEEE 5th International Conference on Electro-Computing Technologies for Humanity (NIGERCON)*. [Link](https://doi.org/10.1109/nigercon62786.2024.10927325) `Recognition`
 - **Sign-to-Speech Model for Sign Language Understanding: A Case Study of Nigerian Sign Language**  
-  Kolawole, S., Osakuade, O., Saxena, N., & Olorisade, B. K. (2022). *IJCAI 2022*. [Link](https://doi.org/10.24963/ijcai.2022/855) `Recognition` `Dataset`
+  Steven Kolawole, Opeyemi Osakuade, Nayan Saxena and B. Olorisade (2022). *International Joint Conference on Artificial Intelligence*. [Link](https://doi.org/10.24963/ijcai.2022/855) `Recognition` `Dataset`
 - **Development of A Computer Aided Real-Time Interpretation System for Indigenous Sign Language in Nigeria Using Convolutional Neural Network**  
-  Olabanji, A. O., & Ponnle, A. A. (2021). *European Journal of Electrical Engineering and Computer Science 5(3)*. [Link](https://doi.org/10.24018/ejece.2021.5.3.332) `Recognition`
+  A. O. Olabanji and A. A. Ponnle (2021). *European Journal of Electrical Engineering and Computer Science*. [Link](https://doi.org/10.24018/ejece.2021.5.3.332) `Recognition`
 - **Bridging Communication Gap Among People with Hearing Impairment: An Application of Image Processing and Artificial Neural Network**  
-  Ogunsanwo, G. O., Goga, N., Awodele, O., & Okolie, S. (2018). *International Journal of Information and Communication Sciences 3(1)*. [Link](https://doi.org/10.11648/j.ijics.20180301.12) `Recognition`
+  Ogunsanwo Gbenga Oyewole, G. Nicholas, A. Oludele and Okolie Samuel (2018). *International Journal of Information and Communication Sciences 3(1)*. [Link](https://doi.org/10.11648/j.ijics.20180301.12) `Recognition`
 - **Intelligent Sign Language Recognition Using Image Processing Techniques: A Case of Hausa Sign Language**  
-  Hassan, S. T., Abolarinwa, J. A., Alenoghena, C. O., Bala, S. A., David, M., & Enenche, P. (2018). *ATBU Journal of Science, Technology & Education 6(2)*. [Find on Google Scholar](https://scholar.google.com/scholar?q=%22Intelligent+Sign+Language+Recognition+Using+Image+Processing+Techniques%3A+A+Case+of+Hausa+Sign+Language%22) `Recognition`
-- **Intelligent Sign Language Recognition Using Enhanced Fourier Descriptor: A Case of Hausa Sign Language**  
-  Hassan, S. T., Abolarinwa, J. A., Alenoghena, C. O., Bala, S. A., David, M., & Farzaminia, A. (2017). *IEEE I2CACIS 2017*. [Link](https://pure.hud.ac.uk/en/publications/intelligent-sign-language-recognition-using-enhanced-fourier-desc/) `Recognition`
+  S. Hassan, J. Abolarinwa, C. Alenoghena, S. Bala, M. David and P. Enenche (2018). *ATBU Journal of Science, Technology and Education*. [Link](https://www.semanticscholar.org/paper/fe1ffaa0f69a04a72898ab13cd300d1e1dece73e) `Recognition`
+- **Intelligent sign language recognition using enhanced fourier descriptor: A case of Hausa sign language**  
+  S. Hassan, J. Abolarinwa, C. Alenoghena, S. Bala, M. David and Ali Farzaminia (2017). *2017 IEEE 2nd International Conference on Automatic Control and Intelligent Systems (I2CACIS)*. [Link](https://doi.org/10.1109/i2cacis.2017.8239041) `Recognition`
 
 ## Ghana
 
+- **A Domain-Specific Ghanaian Sign Language Dataset for Healthcare Communication With Baseline Benchmarks**  
+  Rectta Adetor, Emmanuel Ahene, Christian Idan Frowne, Nana Amissah Amoah, Richard Adade, Kwabena Owusu-Agyemang, Rose-Mary Owusuaa Mensah Gyening, J. O. Agyemang, Betty Agyei Kponyo, E. Acheampong and J. J. Kponyo (2026). *IEEE Access*. [Link](https://doi.org/10.1109/access.2026.3732480) `Dataset` `Recognition`
+- **Attention-Based LSTM for Sign Language Recognition Leveraging Spatial-Temporal Keypoint**  
+  Linus Tabari, Kate Takyi and Rose-Mary Owusuaa Mensah Gyening (2026). *Computing&AI Connect*. [Link](https://doi.org/10.69709/caic.2026.130891) `Recognition`
 - **Sign and Search: Sign Search Functionality for Sign Language Lexica**  
-  Fragkiadakis, M., & van der Putten, P. (2021). *arXiv:2107.13637*. [Link](https://arxiv.org/abs/2107.13637) `Recognition` `Linguistics`
+  Manolis Fragkiadakis, Peter van der Putten (2021). *arXiv:2107.13637*. [Link](https://doi.org/10.48550/arXiv.2107.13637) `Recognition` `Linguistics`
 - **Ghanaian Sign Language Recognition Using Deep Learning**  
-  Odartey, L. K., Huang, Y., Asantewaa, E. E., et al. (2019). *ACM conference proceedings*. [Link](https://doi.org/10.1145/3357777.3357784) `Recognition`
-- **A Domain-Specific Ghanaian Sign Language Dataset for Healthcare Communication with Baseline Benchmarks**  
-  Adetor, R., Ahene, E., Frowne, C. I., Amoah, N. A., Adade, R., Owusu-Agyemang, K., Gyening, R.-M. O. M., et al.. *IEEE Access*. [Find on Google Scholar](https://scholar.google.com/scholar?q=%22A+Domain-Specific+Ghanaian+Sign+Language+Dataset+for+Healthcare+Communication+with+Baseline+Benchmarks%22) `Dataset` `Recognition`
-- **Attention-Based LSTM for Sign Language Recognition Leveraging Spatiotemporal Keypoints**  
-  Tabari, L., Takyi, K., & Gyening, R.-M. O. M.. [Find on Google Scholar](https://scholar.google.com/scholar?q=%22Attention-Based+LSTM+for+Sign+Language+Recognition+Leveraging+Spatiotemporal+Keypoints%22) `Recognition`
+  L. K. Odartey, Yo-Ping Huang, Effah E. Asantewaa and P. R. Agbedanu (2019). *Proceedings of the 2019 the International Conference on Pattern Recognition and Artificial Intelligence  - PRAI '19*. [Link](https://doi.org/10.1145/3357777.3357784) `Recognition`
 
 ## Kenya
 
 - **A Model for Sign Language Recognition for Kenyan Sign Language** **[Thesis]**  
-  Wanjala, G. K. (2023). *MSc thesis, Strathmore University*. [Link](https://su-plus.strathmore.edu/items/25ac2163-1372-4d43-8a52-4024616eb029) `Recognition`
+  G. K. Wanjala (2023). *MSc thesis, Strathmore University*. [Link](https://su-plus.strathmore.edu/items/25ac2163-1372-4d43-8a52-4024616eb029) `Recognition`
 - **Towards Kenyan Sign Language Hand Gesture Recognition Dataset**  
-  Nyaga, C. N., & Wario, R. D.. [Find on Google Scholar](https://scholar.google.com/scholar?q=%22Towards+Kenyan+Sign+Language+Hand+Gesture+Recognition+Dataset%22) `Dataset` `Recognition`
+  C. Nyaga and R. Wario (2023). *Artificial Intelligence and Social Computing*. [Link](https://doi.org/10.54941/ahfe1003281) `Dataset` `Recognition`
 
 ## South Africa
 
 - **Moving Past Random Splits: Audited Evaluation and Parameter-Efficient Methods for Low-Resource South African Sign Language Recognition**  
-  Authors: see source (2026). *NeurIPS 2026*. [Link](https://neurips.cc/virtual/2026/163809) `Recognition` `Dataset`
+  Khanyisa Mokgolobotho (2026). *NeurIPS 2026*. [Link](https://neurips.cc/virtual/2026/163809) `Recognition` `Dataset`
 - **Real-time South African sign language interpretation using computer vision methods**  
-  Moodley, T. (2026). *University of Johannesburg*. [Link](https://hdl.handle.net/10210/519917) `Recognition`
+  T. Moodley (2026). *University of Johannesburg*. [Link](https://hdl.handle.net/10210/519917) `Recognition`
 - **Ubuntu Signs: A Tool for Real-time Translation of South African Sign Language**  
-  Authors: see source (2026). *ACIST 2026*. [Link](https://digitalcommons.kennesaw.edu/acist/2026/presentations/6) `Recognition` `Translation`
+  Simone Beets and Hasita Rama (2026). *ACIST 2026 (Nelson Mandela University)*. [Link](https://digitalcommons.kennesaw.edu/acist/2026/presentations/6) `Recognition` `Translation`
 - **Evaluating the Impact of Deep Learning Model Architecture on Sign Language Recognition Accuracy in Low-Resource Context**  
-  Gorgina, T., Muzambi, A., & Chimbo, B. (2025). *Indonesian Journal of Computer Science 14(1)*. [Link](https://doi.org/10.33022/ijcs.v14i1.4493) `Recognition`
+  T. Moape, Absolom Muzambi and B. Chimbo (2025). *Indonesian Journal of Computer Science*. [Link](https://doi.org/10.33022/ijcs.v14i1.4493) `Recognition`
 - **Convolutional Neural Network Approach for South African Sign Language Recognition and Translation**  
-  Moape, T. G., Muzambi, A., & Chimbo, B. (2024). *ICTAS 2024*. [Link](https://doi.org/10.1109/ictas59620.2024.10507130) `Recognition` `Translation`
+  T. Moape, Absolom Muzambi and B. Chimbo (2024). *Conference on Information Communications Technology and Society*. [Link](https://doi.org/10.1109/ictas59620.2024.10507130) `Recognition` `Translation`
 - **Application of Artificial Neural Network on South African Sign Language Recognition System**  
-  Ndlovu, W., & Alatise, M. (2022). *icABCD 2022*. [Link](https://doi.org/10.1109/icabcd54961.2022.9856317) `Recognition`
+  Ndlovu, Wonder and Alatise, Mary (2022). *2022 International Conference on Artificial Intelligence, Big Data, Computing and Data Communication Systems (icABCD)*. [Link](https://doi.org/10.1109/icabcd54961.2022.9856317) `Recognition`
 - **Automated Sign Language Alphabet Detection**  
-  van der Merwe, A., Ngomseu Mambou, E., & Swart, T. G. (2021). *IEEE AFRICON 2021*. [Link](https://doi.org/10.1109/AFRICON51333.2021.9570931) `Recognition`
-- **Hand Gesture Recognition of Hand Shapes in Varied Orientations using Deep Learning**  
-  Jacobs, K., Ghaziasgar, M., et al. (2016). *SAICSIT 2016*. [Find on Google Scholar](https://scholar.google.com/scholar?q=%22Hand+Gesture+Recognition+of+Hand+Shapes+in+Varied+Orientations+using+Deep+Learning%22) `Recognition`
-- **A mobile application for South African Sign Language (SASL) recognition**  
-  Authors: see source (2015). *IEEE AFRICON 2015*. [Link](https://doi.org/10.1109/afrcon.2015.7331951) `Recognition`
-- **South African sign language dataset development and translation: a glove-based approach** **[Thesis]**  
-  McInnes, B. (2014). *MSc thesis, University of Cape Town*. [Link](https://open.uct.ac.za/items/f0e547a8-8104-4366-899b-8b20256e3551) `Dataset` `Recognition`
-- **A comparison of machine learning techniques for hand shape recognition** **[Thesis]**  
-  Authors: see source. *MSc thesis, University of the Western Cape*. [Link](https://etd.uwc.ac.za/handle/11394/4388) `Recognition`
-- **An integrated sign language recognition system** **[Thesis]**  
-  Authors: see source. *Thesis, University of the Western Cape*. [Link](https://etd.uwc.ac.za/handle/11394/3584) `Recognition`
+  A. van der Merwe, E. Ngomseu Mambou and T. G. Swart (2021). *IEEE AFRICON 2021*. [Link](https://doi.org/10.1109/AFRICON51333.2021.9570931) `Recognition`
 - **South African Sign Language Hand Shape and Orientation Recognition on Mobile Devices Using Deep Learning** **[Thesis]**  
-  Authors: see source. *MSc thesis, University of the Western Cape*. [Link](https://etd.uwc.ac.za/handle/11394/5647) `Recognition`
+  Kurt Jacobs (2017). *MSc thesis, University of the Western Cape*. [Link](https://etd.uwc.ac.za/handle/11394/5647) `Recognition`
+- **Hand Gesture Recognition of Hand Shapes in Varied Orientations using Deep Learning**  
+  Kurt Jacobs, Mehrdad Ghasiazgar, I. Venter and Reg Dodds (2016). *Research Conference of the South African Institute of Computer Scientists and Information Technologists*. [Link](https://doi.org/10.1145/2987491.2987524) `Recognition`
+- **A mobile application for South African Sign Language (SASL) recognition**  
+  Michael Seymour and Mohohlo Tsoeu (2015). *IEEE AFRICON 2015*. [Link](https://doi.org/10.1109/afrcon.2015.7331951) `Recognition`
+- **An integrated sign language recognition system** **[Thesis]**  
+  Warren Nel (2014). *Doctoral thesis, University of the Western Cape*. [Link](https://etd.uwc.ac.za/handle/11394/3584) `Recognition`
+- **South African sign language dataset development and translation: a glove-based approach** **[Thesis]**  
+  B. McInnes (2014). *MSc thesis, University of Cape Town*. [Link](https://open.uct.ac.za/items/f0e547a8-8104-4366-899b-8b20256e3551) `Dataset` `Recognition`
 
 ## Ethiopia
 
+- **Amharic static alphabet sign language recognition based on hybrid feature extraction approach**  
+  Ayele, Mequanent Erkie, Bitew, Mekuanint Agegnehu, Hailu, Wubie Engdew, Geremew and Mebratu Sintie (2026). *Engineering Applications of Artificial Intelligence*. [Link](https://doi.org/10.1016/j.engappai.2026.114300) `Recognition`
 - **Continuous Ethiopian Sign Language Recognition: Video and Skeleton-Based Models with Cross-Lingual Transfer**  
-  Authors: see source (2026). *NeurIPS 2026*. [Link](https://neurips.cc/virtual/2026/180757) `Recognition` `Dataset`
-- **Derived Amharic alphabet sign language recognition using machine learning methods**  
-  Salau, A. O., Tamiru, N. K., & Abeje, B. T. (2024). *Heliyon*. [Link](https://doi.org/10.1016/j.heliyon.2024.e38265) `Recognition`
-- **End-to-End Continuous Ethiopia Sign Language Recognition**  
-  Authors: see source (2024). *HAL preprint hal-04812102*. [Link](https://hal.science/hal-04812102) `Recognition`
-- **Ethiopian sign language recognition using deep convolutional neural network**  
-  Abeje, B. T., Salau, A. O., Mengistu, A. D., & Tamiru, N. K. (2022). *Multimedia Tools and Applications 81*. [Link](https://doi.org/10.1007/s11042-022-12768-5) `Recognition`
-- **Recognition of Amharic sign language with Amharic alphabet signs using ANN and SVM**  
-  Tamiru, N. K., Tekeba, M., & Salau, A. O. (2022). *The Visual Computer 38(5)*. [Link](https://doi.org/10.1007/s00371-021-02099-1) `Recognition`
-- **Amharic Sign Language Recognition based on Amharic Alphabet Signs** **[Thesis]**  
-  Tamiru, N. K. (2018). *MSc thesis, Addis Ababa University*. [Link](https://etd.aau.edu.et/items/5cb95c84-68bb-4b39-83fd-c7b9fbbc58eb) `Recognition`
-- **Video-Based Finger Spelling Recognition for Ethiopian Sign Language Using Center of Mass and Finite State of Automata**  
-  Gebretinsae, E. (2017). *Contemporary Issues Summit, Harvard*. [Find on Google Scholar](https://scholar.google.com/scholar?q=%22Video-Based+Finger+Spelling+Recognition+for+Ethiopian+Sign+Language+Using+Center+of+Mass+and+Finite+State+of+Automata%22) `Recognition`
-- **Ethiopian sign language recognition using Artificial Neural Network**  
-  Admasu, Y. F., & Raimond, K. (2010). *ISDA 2010, IEEE*. [Find on Google Scholar](https://scholar.google.com/scholar?q=%22Ethiopian+sign+language+recognition+using+Artificial+Neural+Network%22) `Recognition`
+  Damaris Stephanie Ndjebayi, Mihret Bekele, Anteneh Yehalem Tegegne, Yohannes A. Ejigu and Tamiru Alemnew (2026). *NeurIPS 2026*. [Link](https://neurips.cc/virtual/2026/180757) `Recognition` `Dataset`
 - **A deep learning framework for Ethiopian sign language recognition using skeleton-based representation**  
-  Gonfa, D. K., Meshesha, M., Girmaw, D. W., & W/Maryam, K.. *Scientific Reports*. [Find on Google Scholar](https://scholar.google.com/scholar?q=%22A+deep+learning+framework+for+Ethiopian+sign+language+recognition+using+skeleton-based+representation%22) `Recognition`
+  Deme Kuma Gonfa, M. Meshesha, Dagne Walle Girmaw and Kidane W/Maryam (2025). *Scientific Reports*. [Link](https://doi.org/10.1038/s41598-025-19937-0) `Recognition`
+- **End-To-End Continuous Ethiopian Sign Language Recognition**  
+  Tegegne, Anteneh Yehalem, Meshesha, Million, Belay, Birhanu Hailu, Ejigu, Yohannes Ayana, Tadesse, Surafel Amsalu, Chekol and Adane Kassie (2025). *2025 International Conference on Information and Communication Technology for Development for Africa (ICT4DA)*. [Link](https://doi.org/10.1109/ict4da67218.2025.11282725) `Recognition`
+- **Derived Amharic alphabet sign language recognition using machine learning methods**  
+  Salau, Ayodeji Olalekan, Tamiru, Nigus Kefyalew, Abeje and Bekalu Tadele (2024). *Heliyon*. [Link](https://doi.org/10.1016/j.heliyon.2024.e38265) `Recognition`
 - **A Generic Approach towards Amharic Sign Language Recognition**  
-  Yigzaw, N., Meshesha, M., & Diriba, C.. [Find on Google Scholar](https://scholar.google.com/scholar?q=%22A+Generic+Approach+towards+Amharic+Sign+Language+Recognition%22) `Recognition`
-- **Amharic Static Alphabet Sign Language Recognition Based on Hybrid Feature Extraction Approach**  
-  Ayele, M. E., Bitew, M. A., Hailu, W. E., & Geremew, M. S.. [Find on Google Scholar](https://scholar.google.com/scholar?q=%22Amharic+Static+Alphabet+Sign+Language+Recognition+Based+on+Hybrid+Feature+Extraction+Approach%22) `Recognition`
+  Netsanet Yigzaw, M. Meshesha and Chala Diriba (2022). *Adv. Hum. Comput. Interact.*. [Link](https://doi.org/10.1155/2022/1112169) `Recognition`
+- **Ethiopian sign language recognition using deep convolutional neural network**  
+  Bekalu Tadele Abeje, A. Salau, A. Mengistu and Nigus Kefyalew Tamiru (2022). *Multimedia tools and applications*. [Link](https://doi.org/10.1007/s11042-022-12768-5) `Recognition`
 - **Developing Amharic Sign Language Recognition Model for Amharic Characters Using Deep Learning Approach**  
-  Feyera, I., & Seid, H.. *Preprint*. [Find on Google Scholar](https://scholar.google.com/scholar?q=%22Developing+Amharic+Sign+Language+Recognition+Model+for+Amharic+Characters+Using+Deep+Learning+Approach%22) `Recognition`
+  Isayas Feyera and H. Seid (2021). *Preprint*. [Link](https://doi.org/10.21203/rs.3.rs-236824/v1) `Recognition`
+- **Recognition of Amharic sign language with Amharic alphabet signs using ANN and SVM**  
+  Nigus Kefyalew Tamiru, Menore Tekeba and Ayodeji Olalekan Salau (2021). *The Visual Computer*. [Link](https://doi.org/10.1007/s00371-021-02099-1) `Recognition`
+- **Amharic Sign Language Recognition based on Amharic Alphabet Signs** **[Thesis]**  
+  Kefyalew Nigus (2018). *MSc thesis, Addis Ababa University*. [Link](https://etd.aau.edu.et/items/5cb95c84-68bb-4b39-83fd-c7b9fbbc58eb) `Recognition`
+- **Video-Based Finger Spelling Recognition for Ethiopian Sign Language Using Center of Mass and Finite State of Automata**  
+  Eyob Gebretinsae (2017). *Contemporary Issues Summit*. [Link](https://www.semanticscholar.org/paper/91df2534eec2b04c102951ac9a9ea4d1992a837e) `Recognition`
+- **Ethiopian sign language recognition using Artificial Neural Network**  
+  Y. F. Admasu and K. Raimond (2010). *ISDA 2010, IEEE*. [Find on Google Scholar](https://scholar.google.com/scholar?q=%22Ethiopian+sign+language+recognition+using+Artificial+Neural+Network%22) `Recognition`
 
 ## Egypt
 
-- **Real-Time Egyptian Sign Language Gesture Recognition: A Comparative Deep Learning Approach**  
-  Osama, F., et al. (2026). *IICC 2026*. [Find on Google Scholar](https://scholar.google.com/scholar?q=%22Real-Time+Egyptian+Sign+Language+Gesture+Recognition%3A+A+Comparative+Deep+Learning+Approach%22) `Recognition`
-- **Efficient Deep Learning Algorithm for Egyptian Sign Language Recognition**  
-  Abdelrazik, M. A., & Zekry, A. (2023). *FRUCT 33*. [Link](https://www.fruct.org/publications/volume-33/fruct33/files/Abd.pdf) `Recognition`
-- **Egyptian Sign Language Recognition Using CNN and LSTM**  
-  Elhagry, A., & Elrayes, R. G. (2021). *arXiv:2107.13647*. [Link](https://arxiv.org/abs/2107.13647) `Recognition` `Dataset`
-- **ESLDL: An Integrated Deep Learning Model for Egyptian Sign Language Recognition**  
-  Aly, S. A. E., & Hassanin, A. (2021). *NILES 2021, IEEE*. [Link](https://doi.org/10.1109/NILES53778.2021.9600492) `Recognition`
 - **A Vision-Based Deep Learning Framework for Egyptian Sign Language Recognition Using CNN and VGG-16**  
-  El-megharbel, F. G., et al.. [Find on Google Scholar](https://scholar.google.com/scholar?q=%22A+Vision-Based+Deep+Learning+Framework+for+Egyptian+Sign+Language+Recognition+Using+CNN+and+VGG-16%22) `Recognition`
+  Fatma G. El-Megharbel, Mennatalla T. Elgamal, Mazen Ebrahim and Tamer M. Nassef (2026). *2026 International Conference on Artificial Intelligence, Systems, and Emerging Technologies (ICAISET)*. [Link](https://doi.org/10.1109/icaiset66439.2026.11541833) `Recognition`
+- **Real-Time Egyptian Sign Language Gesture Recognition: A Comparative Deep Learning Approach**  
+  F. Osama, Fathy Osama, Rana Mohsen, S. Atef, Sama Mostafa and Eman F. Sawires (2026). *2026 ICEENG International Conference for Innovations in Intelligent Computing and Cybersecurity (IICC)*. [Link](https://doi.org/10.1109/iicc69623.2026.11582727) `Recognition`
+- **Efficient Deep Learning Algorithm for Egyptian Sign Language Recognition**  
+  Mostafa A. Abdelrazik, A. Zekry and Wael A. Mohamed (2023). *Conference of the Open Innovations Association*. [Link](https://doi.org/10.23919/fruct58615.2023.10142991) `Recognition`
+- **Egyptian Sign Language Recognition Using CNN and LSTM**  
+  Ahmed Elhagry and Rawan Gla (2021). *arXiv.org*. [Link](https://arxiv.org/abs/2107.13647) `Recognition` `Dataset`
+- **ESLDL: An Integrated Deep Learning Model for Egyptian Sign Language Recognition**  
+  Soha Ahmed Ehssan Aly, Aya Hassanin and Saddam Bekhet (2021). *Novel Intelligent and Leading Emerging Sciences Conference*. [Link](https://doi.org/10.1109/niles53778.2021.9600492) `Recognition`
 
 ## Morocco
 
 - **Moroccan Sign Language Recognition with a Sensory Glove Using Artificial Neural Networks**  
-  El Khoukhi, H., Belatik, A., El Manaa, I., Sabri, M. A., Abouch, Y., & Aarab, A. (2025). *Digital 5(4)*. [Link](https://doi.org/10.3390/digital5040053) `Recognition`
+  H. El Khoukhi, A. Belatik, I. El Manaa, M. A. Sabri, Y. Abouch and A. Aarab (2025). *Digital 5(4)*. [Link](https://doi.org/10.3390/digital5040053) `Recognition`
 - **A Moroccan Sign Language Recognition Algorithm Using a Convolution Neural Network**  
-  Herbaz, N., El Idrissi, H., & Badri, A. (2022). *Journal of ICT Standardization 10(3)*. [Link](https://doi.org/10.13052/jicts2245-800X.1033) `Recognition`
-- **Isolated video-based Arabic sign language recognition using convolutional and recursive neural networks**  
-  Boukdir, A., Benaddy, M., et al. (2021). *Arabian Journal for Science and Engineering*. [Link](https://doi.org/10.1007/s13369-021-06167-5) `Recognition`
+  Nourdine Herbaz, H. El Idrissi and A. Badri (2022). *Journal of ICT Standardization*. [Link](https://doi.org/10.13052/jicts2245-800x.1033) `Recognition`
 - **Moroccan sign language recognition based on machine learning**  
-  Sabri, M. A., Cherrate, M., et al.. [Find on Google Scholar](https://scholar.google.com/scholar?q=%22Moroccan+sign+language+recognition+based+on+machine+learning%22) `Recognition`
+  S. Abdelouahed, Cherrate Meryem, Yahyaouy Ali and Aarab Abdellah (2022). *International Symposium on Computer Vision*. [Link](https://doi.org/10.1109/iscv54655.2022.9806116) `Recognition`
+- **Isolated Video-Based Arabic Sign Language Recognition Using Convolutional and Recursive Neural Networks**  
+  Abdelbasset Boukdir, Mohamed Benaddy, Ayoub Ellahyani, O. El Meslouhi and Mustapha Kardouchi (2021). *The Arabian journal for science and engineering*. [Link](https://doi.org/10.1007/s13369-021-06167-5) `Recognition`
 
 ## Algeria
 
-- **Real Time System Based Deep Learning for Recognizing Algerian Sign Language**  
-  Authors: see source (2024). *International Journal of Computing and Digital Systems 15(1)*. [Link](https://dx.doi.org/10.12785/ijcds/150152) `Recognition`
-- **Alabib-65: A Realistic Dataset for Algerian Sign Language Recognition**  
-  Khellas, K., & Seghir, R. (2023). *Journal article*. [Find on Google Scholar](https://scholar.google.com/scholar?q=%22Alabib-65%3A+A+Realistic+Dataset+for+Algerian+Sign+Language+Recognition%22) `Dataset` `Recognition`
-- **ALGSL89: An Algerian Sign Language Dataset**  
-  Kheldoun, A., Kouar, I., & Kouar, E. B. (2023). *IJMISCS 7(2)*. [Link](https://doi.org/10.33461/uybisbbd.1339892) `Dataset` `Recognition`
 - **Empowering Deaf Community in Healthcare Communication: 1D-CNN-Based Algerian Sign Language Recognition System**  
-  Bellil, L., et al.. [Find on Google Scholar](https://scholar.google.com/scholar?q=%22Empowering+Deaf+Community+in+Healthcare+Communication%3A+1D-CNN-Based+Algerian+Sign+Language+Recognition+System%22) `Recognition`
+  Lyna Bellil, Maissoun Ghouzlen Ghiri and Abdennour Boulesnane (2024). *International Conference on Pattern Analysis and Intelligent Systems*. [Link](https://doi.org/10.1109/pais62114.2024.10541233) `Recognition`
+- **Real Time System Based Deep Learning for Recognizing Algerian Sign Language**  
+  K. Ahmed, Kouar Imene and Kouar El Bachir (2024). *International Journal of Computing and Digital Systems*. [Link](https://doi.org/10.12785/ijcds/150152) `Recognition`
+- **Alabib-65: A Realistic Dataset for Algerian Sign Language Recognition**  
+  Kenza Khellas and Rachid Seghir (2023). *ACM Trans. Asian Low Resour. Lang. Inf. Process.*. [Link](https://doi.org/10.1145/3596909) `Dataset` `Recognition`
+- **ALGSL89: An Algerian Sign Language Dataset**  
+  A. Kheldoun, Imene Kouar and El Bachir Kouar (2023). *Uluslararası Yönetim Bilişim Sistemleri ve Bilgisayar Bilimleri Dergisi*. [Link](https://doi.org/10.33461/uybisbbd.1339892) `Dataset` `Recognition`
 
 ## Tunisia
 
 - **TuniSL2025: A High-Quality Benchmark Dataset for Tunisian Sign Language Alphabet and Word Recognition**  
-  Mnassri, H., et al. (2025). [Find on Google Scholar](https://scholar.google.com/scholar?q=%22TuniSL2025%3A+A+High-Quality+Benchmark+Dataset+for+Tunisian+Sign+Language+Alphabet+and+Word+Recognition%22) `Dataset` `Recognition`
-- **Tunisian Sign Language Recognition System of Static Two-Handed Asymmetrical Signs using Deep Transfer Learning**  
-  Daknou, E., Hermessi, H., & Tabbane, N. (2024). *Nafath 27*. [Link](https://doi.org/10.54455/mcn2702) `Recognition` `Dataset`
-- **TunSLR-25: A New Static Tunisian Sign Language Recognition System**  
-  Aloui, S., Wang, Y., & Zhou, F. (2024). *CGI 2024, LNCS 15338*. [Link](https://doi.org/10.1007/978-3-031-81806-6_9) `Recognition` `Dataset`
-- **Deep Learning Shape Trajectories for Isolated Word Sign Language Recognition**  
-  Fakhfakh, S., & Ben Jemaa, Y. (2022). *International Arab Journal of Information Technology 19(4)*. [Link](https://doi.org/10.34028/iajit/19/4/10) `Recognition`
+  Mnassri Hamza, Riadh Bchir and T. Ladhari (2025). *2025 IEEE International Conference on Advances in Data-Driven Analytics And Intelligent Systems (ADACIS)*. [Link](https://doi.org/10.1109/adacis65663.2025.11436399) `Dataset` `Recognition`
 - **Tunisian Sign Language Recognition and Translation Using Deep Learning**  
-  El Askri, M., Basly, H., Bchir, R., Zayene, M. A., & Sayadi, F. E.. *Springer (conference paper)*. [Find on Google Scholar](https://scholar.google.com/scholar?q=%22Tunisian+Sign+Language+Recognition+and+Translation+Using+Deep+Learning%22) `Recognition` `Translation`
+  Marah El Askri, Hend Basly, Riadh Bchir, Mohamed Amine Zayene and Fatma Sayadi (2024). *ISPR*. [Link](https://doi.org/10.1007/978-3-031-82156-1_3) `Recognition` `Translation`
+- **Tunisian Sign Language Recognition System of Static Two-Handed Asymmetrical Signs using Deep Transfer Learning**  
+  Emna Daknou, Haithem Hermessi and N. Tabbane (2024). *Nafath*. [Link](https://doi.org/10.54455/mcn2702) `Recognition` `Dataset`
+- **TunSLR-25: A New Static Tunisian Sign Language Recognition System**  
+  S. Aloui, Yu Wang and Fanfan Zhou (2024). *Computer Graphics International Conference*. [Link](https://doi.org/10.1007/978-3-031-81806-6_9) `Recognition` `Dataset`
+- **Deep Learning Shape Trajectories for Isolated Word Sign Language Recognition**  
+  Sana Fakhfakh and Y. Ben Jemaa (2022). *The International Arab journal of information technology*. [Link](https://doi.org/10.34028/iajit/19/4/10) `Recognition`
 
 ## Libya
 
-- **A Real-Time Libyan Sign Language Recognition using Deep Learning Method with Vocal Feedback**  
-  Alariyibi, A., Amsaad, R. F., & Maatuk, A. (2025). *International Journal of Computer Applications 187(23)*. [Find on Google Scholar](https://scholar.google.com/scholar?q=%22A+Real-Time+Libyan+Sign+Language+Recognition+using+Deep+Learning+Method+with+Vocal+Feedback%22) `Recognition`
+- **A Real-Time Libyan Sign Language Recognition Using Deep Learning Method with Vocal Feedback**  
+  Alhaam Alariyibi, Rana Faraj Amsaad and A. Maatuk (2025). *International Journal of Computer Applications*. [Link](https://doi.org/10.5120/ijca2025925378) `Recognition`
 
 ## Niger
 
 - **Development of a System for the Recognition of Isolated Signs in Text of the Niger Sign Language (LSNi) Based on Neural Networks**  
-  Moussa Idi, B., Kadri, C., Bouwey Alley, I., et al.. [Find on Google Scholar](https://scholar.google.com/scholar?q=%22Development+of+a+System+for+the+Recognition+of+Isolated+Signs+in+Text+of+the+Niger+Sign+Language+%28LSNi%29+Based+on+Neural+Networks%22) `Recognition`
+  B. M. Idi, Chaibou Kadri, Ibrahim Alley, Y. Ganda and H. Naroua (2026). *Journal of Computer and Communications*. [Link](https://doi.org/10.4236/jcc.2026.149001) `Recognition`
 
 ## Rwanda
 
-- **Real-Time Recognition and Translation of Kinyarwanda Sign Language into Kinyarwanda Text**  
-  Semindu, E., & Niyizamwiyitira, C. (2025). *SAIEE Africa Research Journal 116(1)*. [Link](https://www.scielo.org.za/pdf/arj/v116n1/01.pdf) `Recognition` `Translation`
+- **Real-time recognition and translation of Kinyarwanda sign language into Kinyarwanda text**  
+  Erick Semindu and Christine Niyizamwiyitira (2025). *SAIEE Africa Research Journal*. [Link](https://doi.org/10.23919/saiee.2025.10755056) `Recognition` `Translation`
 
 ## Tanzania
 
 - **Lightweight AI-Driven Real-Time Swahili Sign Language Recognition: A Way to Empower Hearing-Impaired Individuals**  
-  Leonard, S., & Shagina, J. (2026). *Indonesian Journal of Computer Science 15(4)*. [Link](https://doi.org/10.33022/ijcs.v15i4.5204) `Recognition`
+  Stanley Leonard and Joseph Shagina (2026). *Indonesian Journal of Computer Science*. [Link](https://doi.org/10.33022/ijcs.v15i4.5204) `Recognition`
 - **Efficient spatio-temporal modeling for sign language recognition using CNN and RNN architectures**  
-  Myagila, K., Nyambo, D. G., & Dida, M. A. (2025). *Frontiers in Artificial Intelligence 8*. [Link](https://doi.org/10.3389/frai.2025.1630743) `Recognition`
+  Kasian Myagila, D. Nyambo and M. Dida (2025). *Frontiers Artif. Intell.*. [Link](https://doi.org/10.3389/frai.2025.1630743) `Recognition`
 - **Two stream GRU model with ELU activation function for sign language recognition**  
-  Myagila, K., Nyambo, D., & Dida, M. (2025). *Elsevier (journal article)*. [Link](https://dspace.nm-aist.ac.tz/handle/123456789/3318) `Recognition`
+  K. Myagila, D. Nyambo and M. Dida (2025). *Elsevier (journal article)*. [Link](https://dspace.nm-aist.ac.tz/handle/123456789/3318) `Recognition`
 - **A Comparative Study on Performance of SVM and CNN in Tanzania Sign Language Translation Using Image Recognition**  
-  Myagila, K., & Kilavo, H. (2022). *Applied Artificial Intelligence 36(1)*. [Link](https://doi.org/10.1080/08839514.2021.2005297) `Recognition`
+  Kasian Myagila and Hassan Kilavo (2022). *Applied Artificial Intelligence*. [Link](https://doi.org/10.1080/08839514.2021.2005297) `Recognition`
 
 ## Regional & Pan-African
 
 - **CASL-W60: A word-level dataset for central African sign language recognition**  
-  Mwaka, L., Njayou, Y., Hasan, M., & Hasan, M. K. (2025). *Data in Brief 61*. [Link](https://doi.org/10.1016/j.dib.2025.111790) `Dataset` `Recognition`
+  Mwaka Lucky, Njayou Youssouf, Hasan Mahmud and Md. Kamrul Hasan (2025). *Data in Brief*. [Link](https://doi.org/10.1016/j.dib.2025.111790) `Dataset` `Recognition`
 - **Machine Learning and Deep Learning Approaches for Arabic Sign Language Recognition: A Decade Systematic Literature Review**  
-  Alayed, A. (2024). *Sensors 24(23)*. [Link](https://doi.org/10.3390/s24237798) `Survey` `Recognition`
+  A. Alayed (2024). *Sensors 24(23)*. [Link](https://doi.org/10.3390/s24237798) `Survey` `Recognition`

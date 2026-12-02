@@ -7,63 +7,63 @@
 ## Nigeria
 
 - **AI-Driven Sign Language Interpretation for Nigerian Children at Home**  
-  Nwogu, I., Peiris, R., Dantu, K., Gamta, R., & Asonye, E. (2023). *IJCAI 2023 (AI for Good)*. [Link](https://doi.org/10.24963/ijcai.2023/710) `Translation`
+  I. Nwogu, R. Peiris, K. Dantu, R. Gamta and E. Asonye (2023). *IJCAI 2023 (AI for Good)*. [Link](https://doi.org/10.24963/ijcai.2023/710) `Translation`
 
 ## Ghana
 
 - **A large scale multimodal dataset for healthcare domain Ghanaian sign language translation and retrieval based synthesis**  
-  Ahene, E., Frowne, C. I., Adetor, R., Amoah, N. A., Adade, R., et al. (2026). *Scientific Reports*. [Link](https://doi.org/10.1038/s41598-026-43478-9) `Dataset` `Translation`
+  Emmanuel Ahene, Christian Idan Frowne, Rectta Adetor, Nana Amissah Amoah, Richard Adade, Kwabena Owusu-Agyemang, Rose-Mary Owusuaa Mensah Gyening, J. O. Agyemang, Betty Agyei Kponyo, E. Acheampong and J. J. Kponyo (2026). *Scientific Reports*. [Link](https://doi.org/10.1038/s41598-026-43478-9) `Dataset` `Translation`
 
 ## Kenya
 
 - **An Enhanced Convolutional Neural Network Model for Translating Kenyan Sign Language into Text in English** **[Thesis]**  
-  Muthui, N. N. (2024). *MSc thesis, Chuka University*. [Link](https://repository.chuka.ac.ke/bitstreams/a35256f9-6eb2-4e58-a2af-ca72ef716c30/download) `Translation`
+  N. N. Muthui (2024). *MSc thesis, Chuka University*. [Link](https://repository.chuka.ac.ke/bitstreams/a35256f9-6eb2-4e58-a2af-ca72ef716c30/download) `Translation`
 - **Kenyan Sign Language (KSL) Dataset: Using Artificial Intelligence (AI) in Bridging Communication Barrier among the Deaf Learners**  
-  Wanzare, L., Okutoyi, J., Kang'ahi, M., & Ayere, M. (2023). *MIRG-ICAIR 2023 (arXiv:2410.18295)*. [Link](https://arxiv.org/abs/2410.18295) `Dataset` `Translation`
+  L. Wanzare, J. Okutoyi, M. Kang’ahi and M. Ayere (2023). *2023 Proceedings of the International Conference on Artificial Intelligence and Robotics (MIRG-ICAIR)*. [Link](https://doi.org/10.52968/15069208) `Dataset` `Translation`
 
 ## South Africa
 
 - **Ubuntu Signs: A Tool for Real-time Translation of South African Sign Language**  
-  Authors: see source (2026). *ACIST 2026*. [Link](https://digitalcommons.kennesaw.edu/acist/2026/presentations/6) `Recognition` `Translation`
+  Simone Beets and Hasita Rama (2026). *ACIST 2026 (Nelson Mandela University)*. [Link](https://digitalcommons.kennesaw.edu/acist/2026/presentations/6) `Recognition` `Translation`
 - **Convolutional Neural Network Approach for South African Sign Language Recognition and Translation**  
-  Moape, T. G., Muzambi, A., & Chimbo, B. (2024). *ICTAS 2024*. [Link](https://doi.org/10.1109/ictas59620.2024.10507130) `Recognition` `Translation`
-- **Vision-Based Automatic Translation for South African Sign Language (SASL)** **[Thesis]**  
-  Setshekgamollo, M. (2024). *MSc thesis, University of Cape Town*. [Link](http://hdl.handle.net/11427/41343) `Translation` `Dataset`
+  T. Moape, Absolom Muzambi and B. Chimbo (2024). *Conference on Information Communications Technology and Society*. [Link](https://doi.org/10.1109/ictas59620.2024.10507130) `Recognition` `Translation`
 - **Vision Based Automatic Translation for South African Sign Language**  
-  Setshekgamollo, M., Tsoeu, M., & Verrinder, R. (2023). *IEEE AFRICON 2023*. [Link](https://doi.org/10.1109/AFRICON55910.2023.10293328) `Translation` `Dataset`
+  M. Setshekgamollo, M. Tsoeu and R. Verrinder (2023). *IEEE AFRICON 2023*. [Link](https://doi.org/10.1109/AFRICON55910.2023.10293328) `Translation` `Dataset`
+- **Vision Based Automatic Translation for South African Sign Language** **[Thesis]**  
+  Mokgadi Setshekgamollo, M. Tsoeu and Robyn Verrinder (2023). *2023 IEEE AFRICON*. [Link](https://doi.org/10.1109/africon55910.2023.10293328) `Translation` `Dataset`
 
 ## Egypt
 
 - **From Gestures to Audio: A Dataset Building Approach for Egyptian Sign Language Translation to Arabic Speech**  
-  Ismail, Y., Tarek, A., Zakaria, O., Taha, S., Masoud, S., Sobh, K., Salah, A. T., & Khoriba, G.. *Conference paper, Nile University*. [Link](https://nu.edu.eg/publications/gestures-audio-dataset-building-approach-egyptian-sign-language-translation-arabic) `Dataset` `Translation`
+  Youssef Ismail, A. Tarek, Omar Zakaria, Salma Taha, Suhaila A. Masoud, Kareem Sobh, Ahmed Tamer Salah and Ghada Khoriba (2023). *Internet, Multimedia Systems and Applications*. [Link](https://doi.org/10.1109/imsa58542.2023.10217562) `Dataset` `Translation`
 
 ## Algeria
 
 - **Using Deep Learning to Translate Algerian Sign Language to Spoken and Written Words**  
-  Benarous, A., Benarous, L., Bitam, S., & Mellouk, A. (2025). *Springer (book chapter)*. [Link](https://doi.org/10.1007/978-3-031-82150-9_7) `Translation`
+  Benarous Abderrazak, L. Benarous, S. Bitam and A. Mellouk (2024). *ISPR*. [Link](https://doi.org/10.1007/978-3-031-82150-9_7) `Translation`
 
 ## Tunisia
 
-- **Towards Bidirectional Conversion between Arabic Sign Language and Speech/Text**  
-  Ben Hamouda, S., Gabsi, W., & Zalila, B.. *CEUR Workshop Proceedings Vol-3642*. [Link](https://ceur-ws.org/Vol-3642/paper18.pdf) `Translation` `Production`
 - **Tunisian Sign Language Recognition and Translation Using Deep Learning**  
-  El Askri, M., Basly, H., Bchir, R., Zayene, M. A., & Sayadi, F. E.. *Springer (conference paper)*. [Find on Google Scholar](https://scholar.google.com/scholar?q=%22Tunisian+Sign+Language+Recognition+and+Translation+Using+Deep+Learning%22) `Recognition` `Translation`
+  Marah El Askri, Hend Basly, Riadh Bchir, Mohamed Amine Zayene and Fatma Sayadi (2024). *ISPR*. [Link](https://doi.org/10.1007/978-3-031-82156-1_3) `Recognition` `Translation`
+- **Towards Bidirectional Conversion between Arabic Sign Language and Speech/Text**  
+  S. Ben Hamouda, W. Gabsi and B. Zalila. *CEUR Workshop Proceedings Vol-3642*. [Link](https://ceur-ws.org/Vol-3642/paper18.pdf) `Translation` `Production`
 
 ## Rwanda
 
-- **Real-Time Recognition and Translation of Kinyarwanda Sign Language into Kinyarwanda Text**  
-  Semindu, E., & Niyizamwiyitira, C. (2025). *SAIEE Africa Research Journal 116(1)*. [Link](https://www.scielo.org.za/pdf/arj/v116n1/01.pdf) `Recognition` `Translation`
+- **Real-time recognition and translation of Kinyarwanda sign language into Kinyarwanda text**  
+  Erick Semindu and Christine Niyizamwiyitira (2025). *SAIEE Africa Research Journal*. [Link](https://doi.org/10.23919/saiee.2025.10755056) `Recognition` `Translation`
 
 ## Uganda
 
 - **Real time translation from Ugandan sign language to speech** **[Thesis]**  
-  Nakuwanda, B. H., Luwaga, M., Sozzi, H., & Egesa, A. (2024). *Undergraduate dissertation, Makerere University*. [Link](https://dissertations.mak.ac.ug/handle/20.500.12281/19438) `Translation`
+  B. H. Nakuwanda, M. Luwaga, H. Sozzi and A. Egesa (2024). *Undergraduate dissertation, Makerere University*. [Link](https://dissertations.mak.ac.ug/handle/20.500.12281/19438) `Translation`
 
 ## Regional & Pan-African
 
 - **AfriSign: African sign languages machine translation**  
-  Takyi, K., Gyening, R.-M. O. M., Gueuwou, S. M., Nyarko, M. S., Adade, R., Borkor, R. N., Boadu-Acheampong, S. I., & Tabari, L. (2025). *Discover Artificial Intelligence 5*. [Link](https://doi.org/10.1007/s44163-025-00227-7) `Translation` `Dataset`
+  K. Takyi, R.-M. O. M. Gyening, S. M. Gueuwou, M. S. Nyarko, R. Adade, R. N. Borkor, S. I. Boadu-Acheampong and L. Tabari (2025). *Discover Artificial Intelligence 5*. [Link](https://doi.org/10.1007/s44163-025-00227-7) `Translation` `Dataset`
 - **AfriSign: Machine Translation for African Sign Languages**  
-  Gueuwou, S., Takyi, K., Müller, M., Nyarko, M. S., Adade, R., & Gyening, R.-M. O. M. (2023). *AfricaNLP Workshop @ ICLR 2023*. [Link](https://mlanthology.org/iclrw/2023/gueuwou2023iclrw-afrisign) `Translation` `Dataset`
+  Shester Gueuwou, Kate Takyi, Mathias Müller, M. Nyarko, Richard Adade and Rose-Mary Owusuaa Mensah Gyening (2023). *AfricaNLP*. [Link](https://mlanthology.org/iclrw/2023/gueuwou2023iclrw-afrisign) `Translation` `Dataset`
 - **JWSign: A Highly Multilingual Corpus of Bible Translations for more Diversity in Sign Language Processing**  
-  Gueuwou, S., et al. (2023). *arXiv:2311.10174*. [Link](https://arxiv.org/abs/2311.10174) `Translation` `Dataset`
+  S. Gueuwou et al. (2023). *arXiv:2311.10174*. [Link](https://arxiv.org/abs/2311.10174) `Translation` `Dataset`

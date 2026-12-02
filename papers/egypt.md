@@ -9,20 +9,20 @@
 
 Topics: `Recognition` · `Translation` · `Dataset` · `Linguistics` · `Survey` · `Production`
 
-- **Real-Time Egyptian Sign Language Gesture Recognition: A Comparative Deep Learning Approach**  
-  Osama, F., et al. (2026). *IICC 2026*. [Find on Google Scholar](https://scholar.google.com/scholar?q=%22Real-Time+Egyptian+Sign+Language+Gesture+Recognition%3A+A+Comparative+Deep+Learning+Approach%22) `Recognition`
-- **Dataset Generation for Egyptian Arabic Sign Language**  
-  Ibrahim, M., Ghantous, M., & Sharaf, N. (2025). *ICAART 2025*. [Link](https://www.scitepress.org/PublishedPapers/2025/133801) `Dataset` `Survey`
-- **Efficient Deep Learning Algorithm for Egyptian Sign Language Recognition**  
-  Abdelrazik, M. A., & Zekry, A. (2023). *FRUCT 33*. [Link](https://www.fruct.org/publications/volume-33/fruct33/files/Abd.pdf) `Recognition`
-- **Egyptian Sign Language Recognition Using CNN and LSTM**  
-  Elhagry, A., & Elrayes, R. G. (2021). *arXiv:2107.13647*. [Link](https://arxiv.org/abs/2107.13647) `Recognition` `Dataset`
-- **ESLDL: An Integrated Deep Learning Model for Egyptian Sign Language Recognition**  
-  Aly, S. A. E., & Hassanin, A. (2021). *NILES 2021, IEEE*. [Link](https://doi.org/10.1109/NILES53778.2021.9600492) `Recognition`
 - **A Vision-Based Deep Learning Framework for Egyptian Sign Language Recognition Using CNN and VGG-16**  
-  El-megharbel, F. G., et al.. [Find on Google Scholar](https://scholar.google.com/scholar?q=%22A+Vision-Based+Deep+Learning+Framework+for+Egyptian+Sign+Language+Recognition+Using+CNN+and+VGG-16%22) `Recognition`
+  Fatma G. El-Megharbel, Mennatalla T. Elgamal, Mazen Ebrahim and Tamer M. Nassef (2026). *2026 International Conference on Artificial Intelligence, Systems, and Emerging Technologies (ICAISET)*. [Link](https://doi.org/10.1109/icaiset66439.2026.11541833) `Recognition`
+- **Real-Time Egyptian Sign Language Gesture Recognition: A Comparative Deep Learning Approach**  
+  F. Osama, Fathy Osama, Rana Mohsen, S. Atef, Sama Mostafa and Eman F. Sawires (2026). *2026 ICEENG International Conference for Innovations in Intelligent Computing and Cybersecurity (IICC)*. [Link](https://doi.org/10.1109/iicc69623.2026.11582727) `Recognition`
+- **Dataset Generation for Egyptian Arabic Sign Language**  
+  M. Ibrahim, M. Ghantous and N. Sharaf (2025). *ICAART 2025*. [Link](https://www.scitepress.org/PublishedPapers/2025/133801) `Dataset` `Survey`
+- **Efficient Deep Learning Algorithm for Egyptian Sign Language Recognition**  
+  Mostafa A. Abdelrazik, A. Zekry and Wael A. Mohamed (2023). *Conference of the Open Innovations Association*. [Link](https://doi.org/10.23919/fruct58615.2023.10142991) `Recognition`
 - **From Gestures to Audio: A Dataset Building Approach for Egyptian Sign Language Translation to Arabic Speech**  
-  Ismail, Y., Tarek, A., Zakaria, O., Taha, S., Masoud, S., Sobh, K., Salah, A. T., & Khoriba, G.. *Conference paper, Nile University*. [Link](https://nu.edu.eg/publications/gestures-audio-dataset-building-approach-egyptian-sign-language-translation-arabic) `Dataset` `Translation`
+  Youssef Ismail, A. Tarek, Omar Zakaria, Salma Taha, Suhaila A. Masoud, Kareem Sobh, Ahmed Tamer Salah and Ghada Khoriba (2023). *Internet, Multimedia Systems and Applications*. [Link](https://doi.org/10.1109/imsa58542.2023.10217562) `Dataset` `Translation`
+- **Egyptian Sign Language Recognition Using CNN and LSTM**  
+  Ahmed Elhagry and Rawan Gla (2021). *arXiv.org*. [Link](https://arxiv.org/abs/2107.13647) `Recognition` `Dataset`
+- **ESLDL: An Integrated Deep Learning Model for Egyptian Sign Language Recognition**  
+  Soha Ahmed Ehssan Aly, Aya Hassanin and Saddam Bekhet (2021). *Novel Intelligent and Leading Emerging Sciences Conference*. [Link](https://doi.org/10.1109/niles53778.2021.9600492) `Recognition`
 
 ---
 

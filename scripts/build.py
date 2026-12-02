@@ -57,7 +57,9 @@ def scholar(title):
 
 countries = OrderedDict((c["slug"], c) for c in read_csv("countries.csv"))
 datasets = read_csv("datasets.csv")
-papers = read_csv("papers.csv")
+all_papers = read_csv("papers.csv")
+# Only verified papers are published; "unverified" rows stay in the CSV until checked.
+papers = [r for r in all_papers if r.get("status", "verified") == "verified"]
 
 for kind, rows in (("datasets.csv", datasets), ("papers.csv", papers)):
     for r in rows:
@@ -84,7 +86,13 @@ def badges(r):
 
 def paper_line(r):
     link = f"[Link]({r['url']})" if r["url"] else f"[Find on Google Scholar]({scholar(r['title'])})"
-    authors = r["authors"] if r["authors"] not in ("", "—") else "Authors: see source"
+    names = [a.strip() for a in r["authors"].split(";") if a.strip()]
+    if names and names[-1] == "et al.":
+        authors = ", ".join(names[:-1]) + " et al."
+    elif len(names) > 1:
+        authors = ", ".join(names[:-1]) + " and " + names[-1]
+    else:
+        authors = names[0] if names else "Authors: see source"
     year = f" ({r['year']})" if r["year"] not in ("", "—") else ""
     venue = f" *{r['venue']}*." if r["venue"] not in ("", "—") else ""
     kind = " **[Thesis]**" if r["type"] == "Thesis" else ""
@@ -182,4 +190,6 @@ readme = re.sub(r"<!-- stats:start -->.*?<!-- stats:end -->", stats, readme, fla
 with open(readme_path, "w", encoding="utf-8") as f:
     f.write(readme)
 
-print(f"Built {len(datasets)} datasets, {len(papers)} papers, {len(covered)} countries.")
+pending = len(all_papers) - len(papers)
+print(f"Built {len(datasets)} datasets, {len(papers)} papers, {len(covered)} countries."
+      + (f" {pending} unverified paper(s) not published." if pending else ""))
