@@ -9,8 +9,8 @@
 
 Topics: `Recognition` · `Translation` · `Dataset` · `Linguistics` · `Survey` · `Production`
 
-- **A Real-Time Libyan Sign Language Recognition using Deep Learning Method with Vocal Feedback**  
-  Alariyibi, A., Amsaad, R. F., & Maatuk, A. (2025). *International Journal of Computer Applications 187(23)*. [Find on Google Scholar](https://scholar.google.com/scholar?q=%22A+Real-Time+Libyan+Sign+Language+Recognition+using+Deep+Learning+Method+with+Vocal+Feedback%22) `Recognition`
+- **A Real-Time Libyan Sign Language Recognition Using Deep Learning Method with Vocal Feedback**  
+  Alhaam Alariyibi, Rana Faraj Amsaad and A. Maatuk (2025). *International Journal of Computer Applications*. [Link](https://doi.org/10.5120/ijca2025925378) `Recognition`
 
 ---
 

@@ -6,12 +6,13 @@ Add each paper as one row in [`data/papers.csv`](../data/papers.csv), then run `
 |--------|---------------|---------|
 | `country` | Country slug from [`data/countries.csv`](../data/countries.csv). Use `other-countries` for regional or pan-African work. | `nigeria` |
 | `year` | Publication year, or `—` if unknown | `2022` |
-| `authors` | Authors in APA style. Use `et al.` after the first few authors if the list is long. | `Kolawole, S., Osakuade, O., Saxena, N., & Olorisade, B. K.` |
+| `authors` | All authors as written on the paper, separated by `;`. Use `et al.` as the last item only if the full list is unavailable. | `Steven Kolawole; Opeyemi Osakuade; Nayan Saxena; B. Olorisade` |
 | `title` | Full title as published | `Sign-to-Speech Model for Sign Language Understanding: A Case Study of Nigerian Sign Language` |
 | `venue` | Journal, conference, or institution for theses | `IJCAI 2022` |
 | `type` | `Paper` or `Thesis` | `Paper` |
 | `topics` | One or more codes separated by `;` (see below) | `REC;DAT` |
 | `url` | DOI link (preferred), publisher page, repository or preprint. Leave empty if there is no public link, and the page will link to a Google Scholar search instead. | `https://doi.org/10.24963/ijcai.2022/855` |
+| `status` | `verified` once authors, title, venue and year have been checked against the paper or publisher page. Use `unverified` for anything that hasn't been checked: these rows stay in the CSV but are not published. | `verified` |
 
 ## Topic codes
 

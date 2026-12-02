@@ -10,21 +10,21 @@
 Topics: `Recognition` · `Translation` · `Dataset` · `Linguistics` · `Survey` · `Production`
 
 - **AfriSign: African sign languages machine translation**  
-  Takyi, K., Gyening, R.-M. O. M., Gueuwou, S. M., Nyarko, M. S., Adade, R., Borkor, R. N., Boadu-Acheampong, S. I., & Tabari, L. (2025). *Discover Artificial Intelligence 5*. [Link](https://doi.org/10.1007/s44163-025-00227-7) `Translation` `Dataset`
+  K. Takyi, R.-M. O. M. Gyening, S. M. Gueuwou, M. S. Nyarko, R. Adade, R. N. Borkor, S. I. Boadu-Acheampong and L. Tabari (2025). *Discover Artificial Intelligence 5*. [Link](https://doi.org/10.1007/s44163-025-00227-7) `Translation` `Dataset`
 - **CASL-W60: A word-level dataset for central African sign language recognition**  
-  Mwaka, L., Njayou, Y., Hasan, M., & Hasan, M. K. (2025). *Data in Brief 61*. [Link](https://doi.org/10.1016/j.dib.2025.111790) `Dataset` `Recognition`
+  Mwaka Lucky, Njayou Youssouf, Hasan Mahmud and Md. Kamrul Hasan (2025). *Data in Brief*. [Link](https://doi.org/10.1016/j.dib.2025.111790) `Dataset` `Recognition`
 - **Machine Learning and Deep Learning Approaches for Arabic Sign Language Recognition: A Decade Systematic Literature Review**  
-  Alayed, A. (2024). *Sensors 24(23)*. [Link](https://doi.org/10.3390/s24237798) `Survey` `Recognition`
+  A. Alayed (2024). *Sensors 24(23)*. [Link](https://doi.org/10.3390/s24237798) `Survey` `Recognition`
 - **AfriSign: Machine Translation for African Sign Languages**  
-  Gueuwou, S., Takyi, K., Müller, M., Nyarko, M. S., Adade, R., & Gyening, R.-M. O. M. (2023). *AfricaNLP Workshop @ ICLR 2023*. [Link](https://mlanthology.org/iclrw/2023/gueuwou2023iclrw-afrisign) `Translation` `Dataset`
+  Shester Gueuwou, Kate Takyi, Mathias Müller, M. Nyarko, Richard Adade and Rose-Mary Owusuaa Mensah Gyening (2023). *AfricaNLP*. [Link](https://mlanthology.org/iclrw/2023/gueuwou2023iclrw-afrisign) `Translation` `Dataset`
 - **JWSign: A Highly Multilingual Corpus of Bible Translations for more Diversity in Sign Language Processing**  
-  Gueuwou, S., et al. (2023). *arXiv:2311.10174*. [Link](https://arxiv.org/abs/2311.10174) `Translation` `Dataset`
+  S. Gueuwou et al. (2023). *arXiv:2311.10174*. [Link](https://arxiv.org/abs/2311.10174) `Translation` `Dataset`
 - **Sign languages in Africa**  
-  Nyst, V. (2020). *The Oxford Handbook of African Languages*. [Link](https://hdl.handle.net/1887/3589964) `Survey` `Linguistics`
+  V. Nyst (2020). *The Oxford Handbook of African Languages*. [Link](https://hdl.handle.net/1887/3589964) `Survey` `Linguistics`
 - **The significance of African sign languages for African linguistics and sign language studies**  
-  Nyst, V. (2014). *Selected Proceedings of the 43rd Annual Conference on African Linguistics*. [Link](https://hdl.handle.net/1887/3593900) `Linguistics` `Survey`
+  V. Nyst (2014). *Selected Proceedings of the 43rd Annual Conference on African Linguistics*. [Link](https://hdl.handle.net/1887/3593900) `Linguistics` `Survey`
 - **Sign languages in West Africa**  
-  Nyst, V. (2010). *Sign Languages (Cambridge Language Surveys), ed. D. Brentari*. [Link](https://hdl.handle.net/1887/3593896) `Survey` `Linguistics`
+  V. Nyst (2010). *Sign Languages (Cambridge Language Surveys), ed. D. Brentari*. [Link](https://hdl.handle.net/1887/3593896) `Survey` `Linguistics`
 
 ---
 

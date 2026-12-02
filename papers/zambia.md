@@ -10,7 +10,7 @@
 Topics: `Recognition` · `Translation` · `Dataset` · `Linguistics` · `Survey` · `Production`
 
 - **Lexicography and Sign Language Engineering: The Zambian Experience**  
-  Chanda, V. M.. *Lexikos*. [Link](https://lexikos.journals.ac.za/pub/article/view/980/497) `Linguistics`
+  V. M. Chanda. *Lexikos*. [Link](https://lexikos.journals.ac.za/pub/article/view/980/497) `Linguistics`
 
 ---
 

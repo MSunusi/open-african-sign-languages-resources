@@ -3,44 +3,42 @@
 # South Africa: Sign Language Papers
 
 **Sign language(s):** South African Sign Language (SASL)  
-**Papers:** 16
+**Papers:** 15
 
 [← All papers](README.md) · [Datasets for South Africa](../datasets/south-africa.md)
 
 Topics: `Recognition` · `Translation` · `Dataset` · `Linguistics` · `Survey` · `Production`
 
 - **Moving Past Random Splits: Audited Evaluation and Parameter-Efficient Methods for Low-Resource South African Sign Language Recognition**  
-  Authors: see source (2026). *NeurIPS 2026*. [Link](https://neurips.cc/virtual/2026/163809) `Recognition` `Dataset`
+  Khanyisa Mokgolobotho (2026). *NeurIPS 2026*. [Link](https://neurips.cc/virtual/2026/163809) `Recognition` `Dataset`
 - **Real-time South African sign language interpretation using computer vision methods**  
-  Moodley, T. (2026). *University of Johannesburg*. [Link](https://hdl.handle.net/10210/519917) `Recognition`
+  T. Moodley (2026). *University of Johannesburg*. [Link](https://hdl.handle.net/10210/519917) `Recognition`
 - **Ubuntu Signs: A Tool for Real-time Translation of South African Sign Language**  
-  Authors: see source (2026). *ACIST 2026*. [Link](https://digitalcommons.kennesaw.edu/acist/2026/presentations/6) `Recognition` `Translation`
+  Simone Beets and Hasita Rama (2026). *ACIST 2026 (Nelson Mandela University)*. [Link](https://digitalcommons.kennesaw.edu/acist/2026/presentations/6) `Recognition` `Translation`
 - **Evaluating the Impact of Deep Learning Model Architecture on Sign Language Recognition Accuracy in Low-Resource Context**  
-  Gorgina, T., Muzambi, A., & Chimbo, B. (2025). *Indonesian Journal of Computer Science 14(1)*. [Link](https://doi.org/10.33022/ijcs.v14i1.4493) `Recognition`
+  T. Moape, Absolom Muzambi and B. Chimbo (2025). *Indonesian Journal of Computer Science*. [Link](https://doi.org/10.33022/ijcs.v14i1.4493) `Recognition`
 - **Convolutional Neural Network Approach for South African Sign Language Recognition and Translation**  
-  Moape, T. G., Muzambi, A., & Chimbo, B. (2024). *ICTAS 2024*. [Link](https://doi.org/10.1109/ictas59620.2024.10507130) `Recognition` `Translation`
-- **Vision-Based Automatic Translation for South African Sign Language (SASL)** **[Thesis]**  
-  Setshekgamollo, M. (2024). *MSc thesis, University of Cape Town*. [Link](http://hdl.handle.net/11427/41343) `Translation` `Dataset`
+  T. Moape, Absolom Muzambi and B. Chimbo (2024). *Conference on Information Communications Technology and Society*. [Link](https://doi.org/10.1109/ictas59620.2024.10507130) `Recognition` `Translation`
 - **Vision Based Automatic Translation for South African Sign Language**  
-  Setshekgamollo, M., Tsoeu, M., & Verrinder, R. (2023). *IEEE AFRICON 2023*. [Link](https://doi.org/10.1109/AFRICON55910.2023.10293328) `Translation` `Dataset`
+  M. Setshekgamollo, M. Tsoeu and R. Verrinder (2023). *IEEE AFRICON 2023*. [Link](https://doi.org/10.1109/AFRICON55910.2023.10293328) `Translation` `Dataset`
+- **Vision Based Automatic Translation for South African Sign Language** **[Thesis]**  
+  Mokgadi Setshekgamollo, M. Tsoeu and Robyn Verrinder (2023). *2023 IEEE AFRICON*. [Link](https://doi.org/10.1109/africon55910.2023.10293328) `Translation` `Dataset`
 - **Application of Artificial Neural Network on South African Sign Language Recognition System**  
-  Ndlovu, W., & Alatise, M. (2022). *icABCD 2022*. [Link](https://doi.org/10.1109/icabcd54961.2022.9856317) `Recognition`
+  Ndlovu, Wonder and Alatise, Mary (2022). *2022 International Conference on Artificial Intelligence, Big Data, Computing and Data Communication Systems (icABCD)*. [Link](https://doi.org/10.1109/icabcd54961.2022.9856317) `Recognition`
 - **Automated Sign Language Alphabet Detection**  
-  van der Merwe, A., Ngomseu Mambou, E., & Swart, T. G. (2021). *IEEE AFRICON 2021*. [Link](https://doi.org/10.1109/AFRICON51333.2021.9570931) `Recognition`
-- **Hand Gesture Recognition of Hand Shapes in Varied Orientations using Deep Learning**  
-  Jacobs, K., Ghaziasgar, M., et al. (2016). *SAICSIT 2016*. [Find on Google Scholar](https://scholar.google.com/scholar?q=%22Hand+Gesture+Recognition+of+Hand+Shapes+in+Varied+Orientations+using+Deep+Learning%22) `Recognition`
-- **A mobile application for South African Sign Language (SASL) recognition**  
-  Authors: see source (2015). *IEEE AFRICON 2015*. [Link](https://doi.org/10.1109/afrcon.2015.7331951) `Recognition`
-- **South African sign language dataset development and translation: a glove-based approach** **[Thesis]**  
-  McInnes, B. (2014). *MSc thesis, University of Cape Town*. [Link](https://open.uct.ac.za/items/f0e547a8-8104-4366-899b-8b20256e3551) `Dataset` `Recognition`
-- **A comparison of machine learning techniques for hand shape recognition** **[Thesis]**  
-  Authors: see source. *MSc thesis, University of the Western Cape*. [Link](https://etd.uwc.ac.za/handle/11394/4388) `Recognition`
-- **An integrated sign language recognition system** **[Thesis]**  
-  Authors: see source. *Thesis, University of the Western Cape*. [Link](https://etd.uwc.ac.za/handle/11394/3584) `Recognition`
-- **Avatar animation from SignWriting notation** **[Thesis]**  
-  Authors: see source. *Thesis, University of the Western Cape*. [Link](https://etd.uwc.ac.za/handle/11394/4322) `Production`
+  A. van der Merwe, E. Ngomseu Mambou and T. G. Swart (2021). *IEEE AFRICON 2021*. [Link](https://doi.org/10.1109/AFRICON51333.2021.9570931) `Recognition`
 - **South African Sign Language Hand Shape and Orientation Recognition on Mobile Devices Using Deep Learning** **[Thesis]**  
-  Authors: see source. *MSc thesis, University of the Western Cape*. [Link](https://etd.uwc.ac.za/handle/11394/5647) `Recognition`
+  Kurt Jacobs (2017). *MSc thesis, University of the Western Cape*. [Link](https://etd.uwc.ac.za/handle/11394/5647) `Recognition`
+- **Hand Gesture Recognition of Hand Shapes in Varied Orientations using Deep Learning**  
+  Kurt Jacobs, Mehrdad Ghasiazgar, I. Venter and Reg Dodds (2016). *Research Conference of the South African Institute of Computer Scientists and Information Technologists*. [Link](https://doi.org/10.1145/2987491.2987524) `Recognition`
+- **A mobile application for South African Sign Language (SASL) recognition**  
+  Michael Seymour and Mohohlo Tsoeu (2015). *IEEE AFRICON 2015*. [Link](https://doi.org/10.1109/afrcon.2015.7331951) `Recognition`
+- **Avatar animation from SignWriting notation** **[Thesis]**  
+  Kenzo Abrahams (2015). *MSc thesis, University of the Western Cape*. [Link](https://etd.uwc.ac.za/handle/11394/4322) `Production`
+- **An integrated sign language recognition system** **[Thesis]**  
+  Warren Nel (2014). *Doctoral thesis, University of the Western Cape*. [Link](https://etd.uwc.ac.za/handle/11394/3584) `Recognition`
+- **South African sign language dataset development and translation: a glove-based approach** **[Thesis]**  
+  B. McInnes (2014). *MSc thesis, University of Cape Town*. [Link](https://open.uct.ac.za/items/f0e547a8-8104-4366-899b-8b20256e3551) `Dataset` `Recognition`
 
 ---
 

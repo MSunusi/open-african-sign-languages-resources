@@ -9,8 +9,8 @@
 
 Topics: `Recognition` · `Translation` · `Dataset` · `Linguistics` · `Survey` · `Production`
 
-- **Real-Time Recognition and Translation of Kinyarwanda Sign Language into Kinyarwanda Text**  
-  Semindu, E., & Niyizamwiyitira, C. (2025). *SAIEE Africa Research Journal 116(1)*. [Link](https://www.scielo.org.za/pdf/arj/v116n1/01.pdf) `Recognition` `Translation`
+- **Real-time recognition and translation of Kinyarwanda sign language into Kinyarwanda text**  
+  Erick Semindu and Christine Niyizamwiyitira (2025). *SAIEE Africa Research Journal*. [Link](https://doi.org/10.23919/saiee.2025.10755056) `Recognition` `Translation`
 
 ---
 

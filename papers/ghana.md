@@ -9,24 +9,24 @@
 
 Topics: `Recognition` · `Translation` · `Dataset` · `Linguistics` · `Survey` · `Production`
 
+- **A Domain-Specific Ghanaian Sign Language Dataset for Healthcare Communication With Baseline Benchmarks**  
+  Rectta Adetor, Emmanuel Ahene, Christian Idan Frowne, Nana Amissah Amoah, Richard Adade, Kwabena Owusu-Agyemang, Rose-Mary Owusuaa Mensah Gyening, J. O. Agyemang, Betty Agyei Kponyo, E. Acheampong and J. J. Kponyo (2026). *IEEE Access*. [Link](https://doi.org/10.1109/access.2026.3732480) `Dataset` `Recognition`
 - **A large scale multimodal dataset for healthcare domain Ghanaian sign language translation and retrieval based synthesis**  
-  Ahene, E., Frowne, C. I., Adetor, R., Amoah, N. A., Adade, R., et al. (2026). *Scientific Reports*. [Link](https://doi.org/10.1038/s41598-026-43478-9) `Dataset` `Translation`
+  Emmanuel Ahene, Christian Idan Frowne, Rectta Adetor, Nana Amissah Amoah, Richard Adade, Kwabena Owusu-Agyemang, Rose-Mary Owusuaa Mensah Gyening, J. O. Agyemang, Betty Agyei Kponyo, E. Acheampong and J. J. Kponyo (2026). *Scientific Reports*. [Link](https://doi.org/10.1038/s41598-026-43478-9) `Dataset` `Translation`
+- **Attention-Based LSTM for Sign Language Recognition Leveraging Spatial-Temporal Keypoint**  
+  Linus Tabari, Kate Takyi and Rose-Mary Owusuaa Mensah Gyening (2026). *Computing&AI Connect*. [Link](https://doi.org/10.69709/caic.2026.130891) `Recognition`
 - **Understanding Ghanaian sign language(s): history, linguistics, and ideology** **[Thesis]**  
-  Hadjah, T. M. (2024). *PhD thesis, Leiden University (LOT)*. [Link](https://doi.org/10.48273/LOT0674) `Linguistics`
+  T. M. Hadjah (2024). *PhD thesis, Leiden University (LOT)*. [Link](https://doi.org/10.48273/LOT0674) `Linguistics`
 - **Sign and Search: Sign Search Functionality for Sign Language Lexica**  
-  Fragkiadakis, M., & van der Putten, P. (2021). *arXiv:2107.13637*. [Link](https://arxiv.org/abs/2107.13637) `Recognition` `Linguistics`
+  Manolis Fragkiadakis, Peter van der Putten (2021). *arXiv:2107.13637*. [Link](https://doi.org/10.48550/arXiv.2107.13637) `Recognition` `Linguistics`
 - **Sign language research in Ghana: An overview of indigenous and foreign-based sign languages**  
-  Authors: see source (2021). *Journal of African Languages and Literatures 2*. [Link](https://doi.org/10.6092/jalalit.v2i2.8039) `Linguistics` `Survey`
+  Mary Edward and George Akanlig-Pare (2021). *Journal of African Languages and Literatures 2*. [Link](https://doi.org/10.6092/jalalit.v2i2.8039) `Linguistics` `Survey`
 - **Ghanaian Sign Language Recognition Using Deep Learning**  
-  Odartey, L. K., Huang, Y., Asantewaa, E. E., et al. (2019). *ACM conference proceedings*. [Link](https://doi.org/10.1145/3357777.3357784) `Recognition`
+  L. K. Odartey, Yo-Ping Huang, Effah E. Asantewaa and P. R. Agbedanu (2019). *Proceedings of the 2019 the International Conference on Pattern Recognition and Artificial Intelligence  - PRAI '19*. [Link](https://doi.org/10.1145/3357777.3357784) `Recognition`
 - **Language ideologies in the shared signing community of Adamorobe**  
-  Kusters, A. (2014). *Language in Society*. [Link](https://doi.org/10.1017/S0047404514000013) `Linguistics`
+  A. Kusters (2014). *Language in Society*. [Link](https://doi.org/10.1017/S0047404514000013) `Linguistics`
 - **A descriptive analysis of Adamorobe Sign Language (Ghana)** **[Thesis]**  
-  Nyst, V. (2007). *PhD thesis, LOT, Utrecht*. [Find on Google Scholar](https://scholar.google.com/scholar?q=%22A+descriptive+analysis+of+Adamorobe+Sign+Language+%28Ghana%29%22) `Linguistics`
-- **A Domain-Specific Ghanaian Sign Language Dataset for Healthcare Communication with Baseline Benchmarks**  
-  Adetor, R., Ahene, E., Frowne, C. I., Amoah, N. A., Adade, R., Owusu-Agyemang, K., Gyening, R.-M. O. M., et al.. *IEEE Access*. [Find on Google Scholar](https://scholar.google.com/scholar?q=%22A+Domain-Specific+Ghanaian+Sign+Language+Dataset+for+Healthcare+Communication+with+Baseline+Benchmarks%22) `Dataset` `Recognition`
-- **Attention-Based LSTM for Sign Language Recognition Leveraging Spatiotemporal Keypoints**  
-  Tabari, L., Takyi, K., & Gyening, R.-M. O. M.. [Find on Google Scholar](https://scholar.google.com/scholar?q=%22Attention-Based+LSTM+for+Sign+Language+Recognition+Leveraging+Spatiotemporal+Keypoints%22) `Recognition`
+  V. Nyst (2007). *PhD thesis, LOT, Utrecht*. [Find on Google Scholar](https://scholar.google.com/scholar?q=%22A+descriptive+analysis+of+Adamorobe+Sign+Language+%28Ghana%29%22) `Linguistics`
 
 ---
 

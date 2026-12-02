@@ -9,7 +9,7 @@ African sign languages are represented across diverse linguistic and cultural co
 **Open African Sign Language Resources** aims to improve the discoverability and accessibility of these resources through a central, community-maintained repository.
 
 <!-- stats:start -->
-**44 datasets** and **99 papers** covering **19 countries** plus regional and pan-African work.
+**44 datasets** and **98 papers** covering **19 countries** plus regional and pan-African work.
 <!-- stats:end -->
 
 ## What You Can Find Here

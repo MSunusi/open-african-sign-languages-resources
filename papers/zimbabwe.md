@@ -10,7 +10,7 @@
 Topics: `Recognition` · `Translation` · `Dataset` · `Linguistics` · `Survey` · `Production`
 
 - **Stakeholders' concerns about the standard of Sign Language interpreting in Zimbabwe's justice system: Implications for access to justice**  
-  Matende, T., et al.. *Journal for Translation Studies in Africa*. [Link](https://journals.ufs.ac.za/index.php/jtsa/article/download/8090/5261) `Linguistics`
+  T. Matende et al.. *Journal for Translation Studies in Africa*. [Link](https://journals.ufs.ac.za/index.php/jtsa/article/download/8090/5261) `Linguistics`
 
 ---
 

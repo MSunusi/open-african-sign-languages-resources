@@ -7,51 +7,51 @@
 ## Ghana
 
 - **Understanding Ghanaian sign language(s): history, linguistics, and ideology** **[Thesis]**  
-  Hadjah, T. M. (2024). *PhD thesis, Leiden University (LOT)*. [Link](https://doi.org/10.48273/LOT0674) `Linguistics`
+  T. M. Hadjah (2024). *PhD thesis, Leiden University (LOT)*. [Link](https://doi.org/10.48273/LOT0674) `Linguistics`
 - **Sign and Search: Sign Search Functionality for Sign Language Lexica**  
-  Fragkiadakis, M., & van der Putten, P. (2021). *arXiv:2107.13637*. [Link](https://arxiv.org/abs/2107.13637) `Recognition` `Linguistics`
+  Manolis Fragkiadakis, Peter van der Putten (2021). *arXiv:2107.13637*. [Link](https://doi.org/10.48550/arXiv.2107.13637) `Recognition` `Linguistics`
 - **Sign language research in Ghana: An overview of indigenous and foreign-based sign languages**  
-  Authors: see source (2021). *Journal of African Languages and Literatures 2*. [Link](https://doi.org/10.6092/jalalit.v2i2.8039) `Linguistics` `Survey`
+  Mary Edward and George Akanlig-Pare (2021). *Journal of African Languages and Literatures 2*. [Link](https://doi.org/10.6092/jalalit.v2i2.8039) `Linguistics` `Survey`
 - **Language ideologies in the shared signing community of Adamorobe**  
-  Kusters, A. (2014). *Language in Society*. [Link](https://doi.org/10.1017/S0047404514000013) `Linguistics`
+  A. Kusters (2014). *Language in Society*. [Link](https://doi.org/10.1017/S0047404514000013) `Linguistics`
 - **A descriptive analysis of Adamorobe Sign Language (Ghana)** **[Thesis]**  
-  Nyst, V. (2007). *PhD thesis, LOT, Utrecht*. [Find on Google Scholar](https://scholar.google.com/scholar?q=%22A+descriptive+analysis+of+Adamorobe+Sign+Language+%28Ghana%29%22) `Linguistics`
+  V. Nyst (2007). *PhD thesis, LOT, Utrecht*. [Find on Google Scholar](https://scholar.google.com/scholar?q=%22A+descriptive+analysis+of+Adamorobe+Sign+Language+%28Ghana%29%22) `Linguistics`
 
 ## Kenya
 
 - **A vector-based computational framework for comparative analysis of Kenyan Sign Language and American Sign Language phonology**  
-  Wangari, C. W., Muchemi, L., & Waiganjo, P. (2026). *South African Computer Journal 38(1)*. [Link](https://www.scielo.org.za/pdf/sacj/v38n1/09.pdf) `Linguistics`
+  C. W. Wangari, L. Muchemi and P. Waiganjo (2026). *South African Computer Journal 38(1)*. [Link](https://www.scielo.org.za/pdf/sacj/v38n1/09.pdf) `Linguistics`
 
 ## Ethiopia
 
 - **The Mechanics of Fingerspelling: Analyzing Ethiopian Sign Language**  
-  Duarte, K. (2010). *Sign Language Studies 11(1)*. [Find on Google Scholar](https://scholar.google.com/scholar?q=%22The+Mechanics+of+Fingerspelling%3A+Analyzing+Ethiopian+Sign+Language%22) `Linguistics`
+  K. Duarte (2010). *Sign Language Studies 11(1)*. [Find on Google Scholar](https://scholar.google.com/scholar?q=%22The+Mechanics+of+Fingerspelling%3A+Analyzing+Ethiopian+Sign+Language%22) `Linguistics`
 
 ## Tunisia
 
 - **Genetic relatedness of Tunisian sign language and French sign language**  
-  Nefaa, A. (2023). *Frontiers in Communication*. [Find on Google Scholar](https://scholar.google.com/scholar?q=%22Genetic+relatedness+of+Tunisian+sign+language+and+French+sign+language%22) `Linguistics`
+  A. Nefaa (2023). *Frontiers in Communication*. [Find on Google Scholar](https://scholar.google.com/scholar?q=%22Genetic+relatedness+of+Tunisian+sign+language+and+French+sign+language%22) `Linguistics`
 
 ## Zimbabwe
 
 - **Stakeholders' concerns about the standard of Sign Language interpreting in Zimbabwe's justice system: Implications for access to justice**  
-  Matende, T., et al.. *Journal for Translation Studies in Africa*. [Link](https://journals.ufs.ac.za/index.php/jtsa/article/download/8090/5261) `Linguistics`
+  T. Matende et al.. *Journal for Translation Studies in Africa*. [Link](https://journals.ufs.ac.za/index.php/jtsa/article/download/8090/5261) `Linguistics`
 
 ## Zambia
 
 - **Lexicography and Sign Language Engineering: The Zambian Experience**  
-  Chanda, V. M.. *Lexikos*. [Link](https://lexikos.journals.ac.za/pub/article/view/980/497) `Linguistics`
+  V. M. Chanda. *Lexikos*. [Link](https://lexikos.journals.ac.za/pub/article/view/980/497) `Linguistics`
 
 ## Mali
 
 - **Documenting an Endangered Sign Language: Constructing a Corpus of Langue des Signes Malienne (CLaSiMa)**  
-  Nyst, V. (2008). *LREC 2008 Workshop on the Representation and Processing of Sign Languages*. [Link](https://www.sign-lang.uni-hamburg.de/lrec/pub/08033.html) `Linguistics` `Dataset`
+  V. Nyst (2008). *LREC 2008 Workshop on the Representation and Processing of Sign Languages*. [Link](https://www.sign-lang.uni-hamburg.de/lrec/pub/08033.html) `Linguistics` `Dataset`
 
 ## Regional & Pan-African
 
 - **Sign languages in Africa**  
-  Nyst, V. (2020). *The Oxford Handbook of African Languages*. [Link](https://hdl.handle.net/1887/3589964) `Survey` `Linguistics`
+  V. Nyst (2020). *The Oxford Handbook of African Languages*. [Link](https://hdl.handle.net/1887/3589964) `Survey` `Linguistics`
 - **The significance of African sign languages for African linguistics and sign language studies**  
-  Nyst, V. (2014). *Selected Proceedings of the 43rd Annual Conference on African Linguistics*. [Link](https://hdl.handle.net/1887/3593900) `Linguistics` `Survey`
+  V. Nyst (2014). *Selected Proceedings of the 43rd Annual Conference on African Linguistics*. [Link](https://hdl.handle.net/1887/3593900) `Linguistics` `Survey`
 - **Sign languages in West Africa**  
-  Nyst, V. (2010). *Sign Languages (Cambridge Language Surveys), ed. D. Brentari*. [Link](https://hdl.handle.net/1887/3593896) `Survey` `Linguistics`
+  V. Nyst (2010). *Sign Languages (Cambridge Language Surveys), ed. D. Brentari*. [Link](https://hdl.handle.net/1887/3593896) `Survey` `Linguistics`
