@@ -47,13 +47,9 @@ These are closed, but their data is listed in [Kenya datasets](../datasets/kenya
 | [Task Mate Kenyan Sign Language Classification Challenge (Zindi)](https://zindi.africa/competitions/kenyan-sign-language-classification-challenge) | 2021–2022 |
 | [Kenyan Sign Language Classification by Jenga School (Zindi)](https://zindi.africa/competitions/jenga-2022) | 2022 |
 
-## Not listed
+ 
 
-The following are deliberately left out. Add any of them, with evidence, if that changes.
-
-- **General sign language venues that are not specific to Africa,** such as the Workshop on Sign Language Processing (WSLP, with EMNLP), the LREC sign-lang workshop, and TISLR. African work is welcome at all of them, and TISLR 15 was the first held in Africa (Addis Ababa), but none targets Africa.
-- **African-language AI funds and challenges that have so far covered only spoken or written languages.**
-
+ 
 ---
 
 To add an opportunity, open a pull request with a link to the official page and evidence that it covers African sign languages.
