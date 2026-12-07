@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "Open African Sign Language Resources"
+type: dataset
+authors:
+  - family-names: "Muhammad"
+    given-names: "Sunusi Ibrahim"
+    email: "sunusimuhammada@gmail.com"
+repository-code: "https://github.com/MSunusi/open-african-sign-languages-resources"
+url: "https://github.com/MSunusi/open-african-sign-languages-resources"
+abstract: >-
+  An open, community-driven collection of research papers, datasets, tools,
+  benchmarks and other resources relating to African sign languages,
+  including the data, extraction sheet and figure code of a systematic
+  mapping of RGB image and video datasets for African sign languages
+  (2015-2026).
+keywords:
+  - African sign languages
+  - sign language recognition
+  - sign language translation
+  - datasets
+  - systematic mapping
+date-released: "2026-12-07"
