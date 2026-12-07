@@ -28,9 +28,14 @@ African sign languages are represented across diverse linguistic and cultural co
 |---------|----------|
 | [Datasets](datasets/README.md) | Sign-language datasets, corpora and lexicons, organised by country |
 | [Papers](papers/README.md) | Research papers and theses, organised by country and by topic (recognition, translation, datasets, linguistics, surveys, production) |
-| [Tools](tools/) | Computer-vision tools, annotation tools and benchmarks |
+| [Tools](tools/) | [Annotation tools](tools/annotation-tools.md) and [benchmarks](tools/benchmarks.md) |
+| [Systematic mapping](systematic-mapping/README.md) | Search, screening, extraction sheet and figure code of the paper |
 | [Research groups](research-groups/research-labs.md) | Labs and initiatives working on African sign languages |
 | [Opportunities](opportunities/opportunities.md) | Funding, fellowships, workshops and calls |
+
+## Systematic Mapping (Paper)
+
+The [`systematic-mapping/`](systematic-mapping/README.md) folder contains the search, screening, extraction sheet and figure code of our systematic mapping of RGB image and video datasets for African sign languages (48 datasets from 16 countries, 2015–2026). The paper covers only peer-reviewed journal and conference papers that introduce a dataset; this repository as a whole also lists theses, preprints, linguistic studies, tools and other resources.
 
 ## Contributing
 
