@@ -70,3 +70,6 @@ downloads/
 *.onnx
 *.ckpt
 *.safetensors
+
+# Anaconda Navigator project files (local only)
+anaconda_projects/
