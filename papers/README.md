@@ -19,9 +19,9 @@ Research papers and theses on African sign languages, organised by country and b
 | [Tunisia](tunisia.md) | Tunisian Sign Language (TSL) | 8 |
 | [Libya](libya.md) | Libyan Sign Language | 1 |
 | [Niger](niger.md) | Niger Sign Language (LSNi) | 1 |
-| [Rwanda](rwanda.md) | Rwandan Sign Language (RSL) | 1 |
+| [Rwanda](rwanda.md) | Rwandan Sign Language (RSL) | 2 |
 | [Tanzania](tanzania.md) | Tanzanian Sign Language (TSL / LAT) | 4 |
-| [Uganda](uganda.md) | Ugandan Sign Language (UgSL) | 1 |
+| [Uganda](uganda.md) | Ugandan Sign Language (UgSL) | 2 |
 | [Zimbabwe](zimbabwe.md) | Zimbabwean Sign Language (ZSL) | 1 |
 | [Zambia](zambia.md) | Zambian Sign Language | 1 |
 | [Mali](mali.md) | Malian Sign Language (LaSiMa / LSM), Dogon sign varieties | 1 |
@@ -32,12 +32,12 @@ Research papers and theses on African sign languages, organised by country and b
 | Topic | Papers |
 |-------|-------:|
 | [Sign Language Recognition](sign-language-recognition.md) | 65 |
-| [Sign Language Translation](sign-language-translation.md) | 17 |
-| [Datasets and Benchmarks](datasets-and-benchmarks.md) | 27 |
+| [Sign Language Translation](sign-language-translation.md) | 19 |
+| [Datasets and Benchmarks](datasets-and-benchmarks.md) | 28 |
 | [Linguistics, Documentation and Annotation](linguistics-and-annotation.md) | 14 |
 | [Surveys and Reviews](surveys-and-reviews.md) | 6 |
 | [Sign Language Production and Avatars](sign-language-production.md) | 3 |
 
-**Total:** 98 papers across 18 country and regional pages. A paper can appear under more than one topic.
+**Total:** 100 papers across 18 country and regional pages. A paper can appear under more than one topic.
 
 To add a paper, see [CONTRIBUTING.md](../CONTRIBUTING.md).

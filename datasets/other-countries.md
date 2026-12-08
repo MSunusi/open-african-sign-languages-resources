@@ -12,6 +12,7 @@
 |---|---------|------|----------|------|--------|
 | 1 | [CASL-W60: Central African Sign Language Word-Level Dataset](https://zenodo.org/records/14636988) | 2025 | Video (webcam) | 5,889 videos; 60 words; 19 signers | Academic use only – C-UDA licence + data usage agreement |
 | 2 | [JWSign: Multilingual Bible Translation Corpus](https://arxiv.org/abs/2311.10174) | 2023 | Video + aligned spoken-language text | 98 sign languages incl. Mozambican, Tanzanian, Ugandan, Rwandan, Cameroonian and other African SLs | See paper |
+| 3 | [AfriSign: African Sign Languages Bible Translation Dataset](https://github.com/ShesterG/AfriSign) | 2023 | RGB video (Bible verses) | 29,770 verse clips across six African sign languages (Ghana, Nigeria, Kenya, Zambia, Zimbabwe, South Africa) | Open (GitHub) |
 
 ## Details
 
@@ -38,6 +39,18 @@
 - **Citation:**
 
   > Gueuwou, S., et al. (2023). JWSign: A Highly Multilingual Corpus of Bible Translations for more Diversity in Sign Language Processing. arXiv:2311.10174.
+
+### 3. AfriSign: African Sign Languages Bible Translation Dataset
+
+- **Task:** Sign language translation (video to English text)
+- **Modality:** RGB video (Bible verses)
+- **Size:** 29,770 verse clips across six African sign languages (Ghana, Nigeria, Kenya, Zambia, Zimbabwe, South Africa)
+- **Access / licence:** Open (GitHub)
+- **Links:** [GitHub](https://github.com/ShesterG/AfriSign) · [Paper](https://mlanthology.org/iclrw/2023/gueuwou2023iclrw-afrisign/) · [Journal version](https://doi.org/10.1007/s44163-025-00227-7)
+- **Notes:** Videos from the Jehovah's Witnesses sign language website; licence of the source videos not stated.
+- **Citation:**
+
+  > Gueuwou, S., Takyi, K., Müller, M., Nyarko, M. S., Adade, R., & Gyening, R.-M. O. M. (2023). AfriSign: Machine Translation for African Sign Languages. AfricaNLP Workshop, ICLR 2023.
 
 ---
 

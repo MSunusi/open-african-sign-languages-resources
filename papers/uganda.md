@@ -3,12 +3,14 @@
 # Uganda: Sign Language Papers
 
 **Sign language(s):** Ugandan Sign Language (UgSL)  
-**Papers:** 1
+**Papers:** 2
 
-[← All papers](README.md)
+[← All papers](README.md) · [Datasets for Uganda](../datasets/uganda.md)
 
 Topics: `Recognition` · `Translation` · `Dataset` · `Linguistics` · `Survey` · `Production`
 
+- **Real-Time Translation of Ugandan Sign Language to Speech**  
+  L. Micheal, N. H. Bridget, S. Henry, E. Alex, N. Elisha, L. Emmanuel and G. Marvin (2025). *Fifth Congress on Intelligent Systems (CIS 2024), Lecture Notes in Networks and Systems vol. 1278*. [Link](https://doi.org/10.1007/978-981-96-2703-5_33) `Translation` `Dataset`
 - **Real time translation from Ugandan sign language to speech** **[Thesis]**  
   B. H. Nakuwanda, M. Luwaga, H. Sozzi and A. Egesa (2024). *Undergraduate dissertation, Makerere University*. [Link](https://dissertations.mak.ac.ug/handle/20.500.12281/19438) `Translation`
 

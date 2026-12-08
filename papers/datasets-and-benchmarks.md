@@ -75,6 +75,11 @@
 - **TunSLR-25: A New Static Tunisian Sign Language Recognition System**  
   S. Aloui, Yu Wang and Fanfan Zhou (2024). *Computer Graphics International Conference*. [Link](https://doi.org/10.1007/978-3-031-81806-6_9) `Recognition` `Dataset`
 
+## Uganda
+
+- **Real-Time Translation of Ugandan Sign Language to Speech**  
+  L. Micheal, N. H. Bridget, S. Henry, E. Alex, N. Elisha, L. Emmanuel and G. Marvin (2025). *Fifth Congress on Intelligent Systems (CIS 2024), Lecture Notes in Networks and Systems vol. 1278*. [Link](https://doi.org/10.1007/978-981-96-2703-5_33) `Translation` `Dataset`
+
 ## Mali
 
 - **Documenting an Endangered Sign Language: Constructing a Corpus of Langue des Signes Malienne (CLaSiMa)**  
