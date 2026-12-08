@@ -17,6 +17,7 @@
 | 5 | [GhSL Dataset – Ghanaian Sign Language Keypoint and Video Dataset](https://www.kaggle.com/datasets/jameszokah/ghsl-dataset) | — | Video + keypoints | See source | Open (Kaggle) |
 | 6 | [Adamorobe Sign Language Corpus](https://hdl.handle.net/1839/00-0000-0000-0016-3693-A) | 2000–2004 (recordings) | Video corpus with annotations | ~36 hours; ~20 signers | Archive (The Language Archive / DoBeS) |
 | 7 | [Adamorobe Sign Language Lexicon](https://hdl.handle.net/1839/00-0000-0000-0016-8A57-F) | — | Sign videos + phonological/iconic coding | 250 signs | Restricted |
+| 8 | [AkwaabaSign](https://zenodo.org/records/15730487) | 2025 | RGB video + MediaPipe keypoints | 115 signs (71 education, 44 health); 5,750 videos; 5 signers | Open (Zenodo) |
 
 ## Details
 
@@ -99,6 +100,18 @@
 - **Citation:**
 
   > Leiden University Centre for Linguistics. Adamorobe Sign Language Lexicon.
+
+### 8. AkwaabaSign
+
+- **Task:** Isolated sign recognition (education and health vocabulary)
+- **Modality:** RGB video + MediaPipe keypoints
+- **Size:** 115 signs (71 education, 44 health); 5,750 videos; 5 signers
+- **Access / licence:** Open (Zenodo)
+- **Links:** [Zenodo](https://zenodo.org/records/15730487) · [Paper](https://doi.org/10.69709/caic.2026.130891)
+- **Notes:** Vocabulary chosen with Deaf educators and linguists; ethics approval stated (KNUST CHRPE).
+- **Citation:**
+
+  > Tabari, L., Takyi, K., & Gyening, R.-M. O. M. (2026). Attention-Based LSTM for Sign Language Recognition Leveraging Spatiotemporal Keypoints. Computing & AI Connect, 3(1). https://doi.org/10.69709/caic.2026.130891
 
 ---
 

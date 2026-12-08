@@ -7,7 +7,7 @@ Datasets, corpora and lexicons for African sign languages, organised by country.
 | Country | Sign language(s) | Datasets |
 |---------|------------------|---------:|
 | [Nigeria](nigeria.md) | Nigerian Sign Language (NSL), Hausa Sign Language (HSL) | 3 |
-| [Ghana](ghana.md) | Ghanaian Sign Language (GSL), Adamorobe Sign Language (AdaSL) | 7 |
+| [Ghana](ghana.md) | Ghanaian Sign Language (GSL), Adamorobe Sign Language (AdaSL) | 8 |
 | [Kenya](kenya.md) | Kenyan Sign Language (KSL) | 6 |
 | [South Africa](south-africa.md) | South African Sign Language (SASL) | 3 |
 | [Ethiopia](ethiopia.md) | Ethiopian Sign Language (EthSL) | 4 |
@@ -17,11 +17,12 @@ Datasets, corpora and lexicons for African sign languages, organised by country.
 | [Tunisia](tunisia.md) | Tunisian Sign Language (TSL) | 2 |
 | [Rwanda](rwanda.md) | Rwandan Sign Language (RSL) | 1 |
 | [Tanzania](tanzania.md) | Tanzanian Sign Language (TSL / LAT) | 1 |
+| [Uganda](uganda.md) | Ugandan Sign Language (UgSL) | 1 |
 | [Mali](mali.md) | Malian Sign Language (LaSiMa / LSM), Dogon sign varieties | 2 |
 | [Cameroon](cameroon.md) | Cameroon Sign Language, Extreme North Cameroon Sign Language | 1 |
 | [Côte d'Ivoire](cote-divoire.md) | Ivorian Sign Language (LSCI) | 1 |
-| [Regional & Pan-African](other-countries.md) | Multiple African sign languages | 2 |
+| [Regional & Pan-African](other-countries.md) | Multiple African sign languages | 3 |
 
-**Total:** 44 datasets.
+**Total:** 47 datasets.
 
 To add a dataset, see [CONTRIBUTING.md](../CONTRIBUTING.md).

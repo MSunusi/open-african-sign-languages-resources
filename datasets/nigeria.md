@@ -45,7 +45,7 @@
 - **Modality:** Images
 - **Size:** ~5,000 images, 137 signs/phrases incl. alphabet; 20+ signers
 - **Access / licence:** Gated – request via Lanfrica form (case-by-case, no redistribution)
-- **Links:** [Access form](https://forms.gle/XhMAe98KCFBKLLzj8) · [Paper (arXiv)](https://arxiv.org/abs/2111.00995) · [Code](https://github.com/SteveKola/Sign-to-Speech-for-Sign-Language-Understanding)
+- **Links:** [Access form](https://forms.gle/XhMAe98KCFBKLLzj8) · [Paper (arXiv)](https://arxiv.org/abs/2111.00995) · [Code](https://github.com/SteveKola/Sign-to-Speech-for-Sign-Language-Understanding) · [Hugging Face (gated)](https://huggingface.co/datasets/Lanfrica/sign-to-speech-for-sign-language-understanding-a-case-study-of-nigerian-sign-language)
 - **Notes:** Signers include a TV sign-language broadcaster and students/teachers from two special-education schools.
 - **Citation:**
 
