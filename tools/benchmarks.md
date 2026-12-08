@@ -46,10 +46,10 @@ NR = not reported; NA = no model results in the paper. Country codes follow ISO 
 | Yoruba Sign Language digit images | NGA | [Oyewole et al. (2018)](https://doi.org/10.11648/j.ijics.20180301.12) | PSNR/MSE (filters); recognition accuracy NR | NR | NR |
 | Nigerian indigenous sign words image dataset | NGA | [ (2021)](https://doi.org/10.24018/ejece.2021.5.3.332) | accuracy | 95.67% accuracy | NR |
 | Nigerian Sign Language image dataset | NGA | [Kolawole et al. (2022)](https://doi.org/10.24963/ijcai.2022/855) | precision, recall, mAP@0.5, mAP@0.95, accuracy | SSD mAP@0.5 0.9535, mAP@0.95 0.6412 | NR |
-| NSL fingerspelling images | NGA | [Oguntimilehin & Balogun (2024)](https://doi.org/10.34028/iajit/21/1/14) | accuracy | 98.87% (RGB model, last epoch) | 70/30 train/validation (18,130 / 7,770) |
+| NSL fingerspelling images | NGA | [Oguntimilehin & Balogun (2024)](https://doi.org/10.34028/iajit/21/1/14) | accuracy | 98.85% validation (98.87% training), RGB model | 70/30 train/validation (18,130 / 7,770) |
 | NSL 21-word image dataset | NGA | [Okposo et al. (2024)](https://doi.org/10.1109/nigercon62786.2024.10927325) | accuracy | 92% accuracy | 70/30 split (655 test images) |
 | NSL English-word sign images | NGA | [O et al. (2025)](https://doi.org/10.33140/ctmc.04.03.02) | confidence score | 72.63% average confidence | NR |
-| Kinyarwanda Sign Language 22-gesture videos | RWA | [Semindu & Niyizamwiyitira (2025)](https://doi.org/10.23919/saiee.2025.10755056) | categorical accuracy | 100% categorical accuracy (one implementation; others 99% and 87%) | NR |
+| Kinyarwanda Sign Language 22-gesture videos | RWA | [Semindu & Niyizamwiyitira (2025)](https://doi.org/10.23919/saiee.2025.10755056) | categorical accuracy | about 87% on all 22 signs (final model); 100% only for an earlier 11-sign implementation | NR |
 | TunSigns | TUN | [Fakhfakh & Jemaa (2022)](https://doi.org/10.34028/iajit/19/4/10) | correct classification rate, F-score | 98% on TunSigns (also RWTH-Boston 95.83%, SIGNUM 98.21%) | NR |
 | TnSL two-handed asymmetrical static signs | TUN | [Daknou et al. (2024)](https://doi.org/10.54455/mcn2702) | accuracy, misclassifications | Xception + Adagrad 98.29% test accuracy (mean of 6 runs) | train/validation/test; 6 repeated runs; balanced sampling |
 | TunSL-D | TUN | [Aloui et al. (2024)](https://doi.org/10.1007/978-3-031-81806-6_9) | test accuracy, training time, parameters | TunSLR-25 95.42% test accuracy | NR |

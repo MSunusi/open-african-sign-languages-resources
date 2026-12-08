@@ -24,6 +24,6 @@ References: Wittenburg et al. (2006), [ELAN: a Professional Framework for Multim
 
 ## What the systematic mapping found
 
-None of the 48 dataset papers in our [systematic mapping](../systematic-mapping/README.md) names the annotation software it used, and almost all label data only at the level of the sign class. Naming the tool and the annotation scheme, and releasing the annotation files with the videos, makes labels easier to check, correct and extend.
+Only four of the 48 dataset papers in our [systematic mapping](../systematic-mapping/README.md) name their annotation tool: two used LabelImg for bounding boxes (Kolawole et al., 2022; Okorie et al., 2025) and two used ELAN to segment videos and align glosses or sentences (Wanzare et al., 2023, AI4KSL; Ahene et al., 2026, SignTalk-Gh). The Kenyan team also used ELAN for the later KSL word-based pose dataset (Maina et al., 2025), and almost all label data only at the level of the sign class. Naming the tool and the annotation scheme, and releasing the annotation files with the videos, makes labels easier to check, correct and extend.
 
 To add a tool, open a pull request following [CONTRIBUTING.md](../CONTRIBUTING.md).
