@@ -26,7 +26,7 @@ We welcome contributions from researchers, students, developers, linguists, Deaf
 
 ### Papers and datasets
 
-Papers and datasets live in CSV files under [`data/`](data/). The pages in `papers/` and `datasets/` are generated from them, so **edit the CSV, not the Markdown**.
+Papers and datasets live in CSV files under `data/` ([`countries.csv`](data/countries.csv), [`datasets.csv`](data/datasets.csv), [`papers.csv`](data/papers.csv)). The pages in `papers/` and `datasets/` are generated from them, so **edit the CSV, not the Markdown**.
 
 1. Fork this repository and create a new branch.
 2. Add a row to [`data/papers.csv`](data/papers.csv) or [`data/datasets.csv`](data/datasets.csv). The fields are explained in [`templates/paper-template.md`](templates/paper-template.md) and [`templates/dataset-template.md`](templates/dataset-template.md).

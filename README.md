@@ -28,7 +28,7 @@ African sign languages are represented across diverse linguistic and cultural co
 |---------|----------|
 | [Datasets](datasets/README.md) | Sign-language datasets, corpora and lexicons, organised by country |
 | [Papers](papers/README.md) | Research papers and theses, organised by country and by topic (recognition, translation, datasets, linguistics, surveys, production) |
-| [Tools](tools/) | [Annotation tools](tools/annotation-tools.md) and [benchmarks](tools/benchmarks.md) |
+| Tools | [Annotation tools](tools/annotation-tools.md) and [benchmarks](tools/benchmarks.md) |
 | [Systematic mapping](systematic-mapping/README.md) | Search, screening, extraction sheet and figure code of the paper |
 | [Research groups](research-groups/research-labs.md) | Labs and initiatives working on African sign languages |
 | [Opportunities](opportunities/opportunities.md) | Funding, fellowships, workshops and calls |
@@ -53,7 +53,7 @@ Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting contributions.
 
 ## How This Repository Is Organised
 
-Datasets and papers are stored as data in [`data/`](data/) (`countries.csv`, `datasets.csv`, `papers.csv`). The Markdown pages in `datasets/` and `papers/` are generated from these files by [`scripts/build.py`](scripts/build.py), so every country page and topic list stays consistent.
+Datasets and papers are stored as data in `data/` ([`countries.csv`](data/countries.csv), [`datasets.csv`](data/datasets.csv), [`papers.csv`](data/papers.csv)). The Markdown pages in `datasets/` and `papers/` are generated from these files by [`scripts/build.py`](scripts/build.py), so every country page and topic list stays consistent.
 
 ```
 data/        CSV source files (edit these)

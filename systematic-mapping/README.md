@@ -19,7 +19,7 @@ The rest of this repository is wider. It also lists theses, preprints, papers th
 | [`data/extraction_sheet_final.csv`](data/extraction_sheet_final.csv) / [`.xlsx`](data/extraction_sheet_final.xlsx) | The 48 included papers with every extracted field and the documentation scores (R1–R8) |
 | [`data/excluded_at_fulltext.csv`](data/excluded_at_fulltext.csv) | Papers excluded at the full-text stage after extraction began, with the reason |
 | [`data/accuracy_coded.csv`](data/accuracy_coded.csv) | Best reported accuracy and data split (`RS` random split or k-fold, `NR` not reported, `SI` signer-independent) |
-| [`figures/`](figures/) | All figures as PDF (for LaTeX) and PNG |
+| `figures/` | All figures as PDF (for LaTeX) and PNG: [fig1_coverage_map](figures/fig1_coverage_map.png), [fig2_datasets_per_year](figures/fig2_datasets_per_year.png), [fig3_dataset_scale](figures/fig3_dataset_scale.png), [fig4_documentation](figures/fig4_documentation.png), [figA1_documentation_by_access](figures/figA1_documentation_by_access.png), [figA2_model_families](figures/figA2_model_families.png) |
 
 Reported results for every dataset are also listed in [`../tools/benchmarks.md`](../tools/benchmarks.md).
 
