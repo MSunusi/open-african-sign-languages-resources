@@ -1,0 +1,136 @@
+query_id,database,query_text,run_date,n_reported_total,n_papers_saved,status
+S0_sign_africa,SemanticScholar,"(""sign language"" | ""sign languages"" | ""sign language recognition"" | ""sign language translation"" | ""continuous sign language"" | ""isolated sign"" | ""fingerspelling"") + (""Africa"" | ""African"" | ""sub-Saharan"" | ""Maghreb"")",2026-11-02,282,282,ok
+S1_sign_data_africa,SemanticScholar,"(""sign language"" | ""sign languages"" | ""sign language recognition"" | ""sign language translation"" | ""continuous sign language"" | ""isolated sign"" | ""fingerspelling"") + (""dataset"" | ""datasets"" | ""corpus"" | ""corpora"" | ""benchmark"" | ""video"" | ""videos"" | ""RGB"" | ""image dataset"" | ""computer vision"" | ""frames"") + (""Africa"" | ""African"" | ""sub-Saharan"" | ""Maghreb"")",2026-11-02,59,59,ok
+S2_gesture_data_africa,SemanticScholar,"(""hand gesture"" | ""hand gestures"" | ""hand sign"" | ""hand signs"" | ""gesture recognition"") + (""dataset"" | ""datasets"" | ""corpus"" | ""corpora"" | ""benchmark"" | ""video"" | ""videos"" | ""RGB"" | ""image dataset"" | ""computer vision"" | ""frames"") + (""Africa"" | ""African"" | ""sub-Saharan"" | ""Maghreb"")",2026-11-02,10,10,ok
+S3_deaf_data_africa,SemanticScholar,"(""Deaf"" | ""hard of hearing"") + (""dataset"" | ""datasets"" | ""corpus"" | ""corpora"" | ""benchmark"" | ""video"" | ""videos"" | ""RGB"" | ""image dataset"" | ""computer vision"" | ""frames"") + (""Africa"" | ""African"" | ""sub-Saharan"" | ""Maghreb"")",2026-11-02,44,44,ok
+S4_village_africa,SemanticScholar,"(""village sign language"" | ""community sign language"" | ""emerging sign language"" | ""shared sign language"" | ""village sign"" | ""home sign"") + (""Africa"" | ""African"" | ""sub-Saharan"" | ""Maghreb"")",2026-11-02,4,4,ok
+S5_abbrev_sign,SemanticScholar,"(""NSL"" | ""GSL"" | ""KSL"" | ""SASL"" | ""EthSL"" | ""CASL"" | ""LSNi"") + (""sign language"" | ""sign languages"" | ""sign language recognition"" | ""sign language translation"" | ""continuous sign language"" | ""isolated sign"" | ""fingerspelling"")",2026-11-02,285,285,ok
+S6_lang_Nigerian_Sign_Language,SemanticScholar,"(""Nigerian Sign Language"" | ""Nigerian SL"")",2026-11-02,9,9,ok
+S6_lang_Ghanaian_Sign_Language,SemanticScholar,"(""Ghanaian Sign Language"" | ""Ghanaian SL"")",2026-11-02,15,15,ok
+S6_lang_Kenyan_Sign_Language,SemanticScholar,"(""Kenyan Sign Language"" | ""Kenyan SL"")",2026-11-02,72,72,ok
+S6_lang_South_African_Sign_Language,SemanticScholar,"(""South African Sign Language"" | ""South African SL"")",2026-11-02,107,107,ok
+S6_lang_Ethiopian_Sign_Language,SemanticScholar,"(""Ethiopian Sign Language"" | ""Ethiopian SL"" | ""Amharic Sign Language"")",2026-11-02,30,30,ok
+S6_lang_Egyptian_Sign_Language,SemanticScholar,"(""Egyptian Sign Language"" | ""Egyptian SL"")",2026-11-02,7,7,ok
+S6_lang_Algerian_Sign_Language,SemanticScholar,"(""Algerian Sign Language"" | ""Langue des Signes Algérienne"")",2026-11-02,10,10,ok
+S6_lang_Moroccan_Sign_Language,SemanticScholar,"(""Moroccan Sign Language"")",2026-11-02,17,17,ok
+S6_lang_Tunisian_Sign_Language,SemanticScholar,"(""Tunisian Sign Language"")",2026-11-02,10,10,ok
+S6_lang_Libyan_Sign_Language,SemanticScholar,"(""Libyan Sign Language"")",2026-11-02,1,1,ok
+S6_lang_Sudanese_Sign_Language,SemanticScholar,"(""Sudanese Sign Language"")",2026-11-02,0,0,ok
+S6_lang_Tanzanian_Sign_Language,SemanticScholar,"(""Tanzanian Sign Language"" | ""Swahili Sign Language"")",2026-11-02,11,11,ok
+S6_lang_Ugandan_Sign_Language,SemanticScholar,"(""Ugandan Sign Language"")",2026-11-02,10,10,ok
+S6_lang_Rwandan_Sign_Language,SemanticScholar,"(""Rwandan Sign Language"" | ""Kinyarwanda Sign Language"")",2026-11-02,3,3,ok
+S6_lang_Central_African_Sign_Language,SemanticScholar,"(""Central African Sign Language"")",2026-11-02,2,2,ok
+S6_lang_Niger_Sign_Language,SemanticScholar,"(""Niger Sign Language"" | ""Hausa Sign Language"")",2026-11-02,5,5,ok
+S6_lang_Adamorobe_Sign_Language,SemanticScholar,"(""Adamorobe Sign Language"")",2026-11-02,8,8,ok
+S6_lang_Bamako_Sign_Language,SemanticScholar,"(""Bamako Sign Language"")",2026-11-02,0,0,ok
+S6_lang_Berbey_Sign_Language,SemanticScholar,"(""Berbey Sign Language"")",2026-11-02,0,0,ok
+S6_lang_Bouakako_Sign_Language,SemanticScholar,"(""Bouakako Sign Language"")",2026-11-02,2,2,ok
+S6_lang_Bura_Sign_Language,SemanticScholar,"(""Bura Sign Language"")",2026-11-02,0,0,ok
+S6_lang_Burkina_Sign_Language,SemanticScholar,"(""Burkina Sign Language"" | ""Burkinabè Sign Language"")",2026-11-02,0,0,ok
+S6_lang_Chadian_Sign_Language,SemanticScholar,"(""Chadian Sign Language"")",2026-11-02,0,0,ok
+S6_lang_Douentza_Sign_Language,SemanticScholar,"(""Douentza Sign Language"")",2026-11-02,0,0,ok
+S6_lang_Eritrean_Sign_Language,SemanticScholar,"(""Eritrean Sign Language"")",2026-11-02,1,1,ok
+S6_lang_Eswatini_Sign_Language,SemanticScholar,"(""Eswatini Sign Language"")",2026-11-02,0,0,ok
+S6_lang_Francophone_African_Sign_Language,SemanticScholar,"(""Francophone African Sign Language"")",2026-11-02,0,0,ok
+S6_lang_Gambian_Sign_Language,SemanticScholar,"(""Gambian Sign Language"")",2026-11-02,0,0,ok
+S6_lang_Guinean_Sign_Language,SemanticScholar,"(""Guinean Sign Language"")",2026-11-02,0,0,ok
+S6_lang_Guinea_Bissau_Sign_Language,SemanticScholar,"(""Guinea-Bissau Sign Language"")",2026-11-02,0,0,ok
+S6_lang_Lesotho_Sign_Language,SemanticScholar,"(""Lesotho Sign Language"")",2026-11-02,1,1,ok
+S6_lang_Malagasy_Sign_Language,SemanticScholar,"(""Malagasy Sign Language"")",2026-11-02,0,0,ok
+S6_lang_Maroua_Sign_Language,SemanticScholar,"(""Maroua Sign Language"")",2026-11-02,0,0,ok
+S6_lang_Mauritian_Sign_Language,SemanticScholar,"(""Mauritian Sign Language"")",2026-11-02,2,2,ok
+S6_lang_Mozambican_Sign_Language,SemanticScholar,"(""Mozambican Sign Language"")",2026-11-02,3,3,ok
+S6_lang_Mbour_Sign_Language,SemanticScholar,"(""Mbour Sign Language"")",2026-11-02,0,0,ok
+S6_lang_Namibian_Sign_Language,SemanticScholar,"(""Namibian Sign Language"")",2026-11-02,0,0,ok
+S6_lang_Nanabin_Sign_Language,SemanticScholar,"(""Nanabin Sign Language"")",2026-11-02,0,0,ok
+S6_lang_Sao_Tome_and_Principe_Sign_Language,SemanticScholar,"(""Sao Tome and Principe Sign Language"")",2026-11-02,4,4,ok
+S6_lang_Sierra_Leonean_Sign_Language,SemanticScholar,"(""Sierra Leonean Sign Language"")",2026-11-02,0,0,ok
+S6_lang_Somali_Sign_Language,SemanticScholar,"(""Somali Sign Language"")",2026-11-02,0,0,ok
+S6_lang_Tebul_Sign_Language,SemanticScholar,"(""Tebul Sign Language"" | ""Tebul Ure Sign Language"")",2026-11-02,0,0,ok
+S6_lang_Yoruba_Sign_Language,SemanticScholar,"(""Yoruba Sign Language"")",2026-11-02,3,3,ok
+S6_lang_Zambian_Sign_Language,SemanticScholar,"(""Zambian Sign Language"")",2026-11-02,4,4,ok
+S6_lang_Zimbabwean_Sign_Language,SemanticScholar,"(""Zimbabwean Sign Language"")",2026-11-02,17,17,ok
+S0_sign_africa,arXiv,"(all:""sign language"" OR all:""sign languages"" OR all:""sign language recognition"" OR all:""sign language translation"" OR all:""continuous sign language"" OR all:""isolated sign"" OR all:""fingerspelling"") AND (all:""Africa"" OR all:""African"" OR all:""sub-Saharan"" OR all:""Maghreb"")",2026-11-02,3,3,ok
+S1_sign_data_africa,arXiv,"(all:""sign language"" OR all:""sign languages"" OR all:""sign language recognition"" OR all:""sign language translation"" OR all:""continuous sign language"" OR all:""isolated sign"" OR all:""fingerspelling"") AND (all:""dataset"" OR all:""datasets"" OR all:""corpus"" OR all:""corpora"" OR all:""benchmark"" OR all:""video"" OR all:""videos"" OR all:""RGB"" OR all:""image dataset"" OR all:""computer vision"" OR all:""frames"") AND (all:""Africa"" OR all:""African"" OR all:""sub-Saharan"" OR all:""Maghreb"")",2026-11-02,2,2,ok
+S2_gesture_data_africa,arXiv,"(all:""hand gesture"" OR all:""hand gestures"" OR all:""hand sign"" OR all:""hand signs"" OR all:""gesture recognition"") AND (all:""dataset"" OR all:""datasets"" OR all:""corpus"" OR all:""corpora"" OR all:""benchmark"" OR all:""video"" OR all:""videos"" OR all:""RGB"" OR all:""image dataset"" OR all:""computer vision"" OR all:""frames"") AND (all:""Africa"" OR all:""African"" OR all:""sub-Saharan"" OR all:""Maghreb"")",2026-11-02,0,0,ok
+S3_deaf_data_africa,arXiv,"(all:""Deaf"" OR all:""hard of hearing"") AND (all:""dataset"" OR all:""datasets"" OR all:""corpus"" OR all:""corpora"" OR all:""benchmark"" OR all:""video"" OR all:""videos"" OR all:""RGB"" OR all:""image dataset"" OR all:""computer vision"" OR all:""frames"") AND (all:""Africa"" OR all:""African"" OR all:""sub-Saharan"" OR all:""Maghreb"")",2026-11-02,0,0,ok
+S4_village_africa,arXiv,"(all:""village sign language"" OR all:""community sign language"" OR all:""emerging sign language"" OR all:""shared sign language"" OR all:""village sign"" OR all:""home sign"") AND (all:""Africa"" OR all:""African"" OR all:""sub-Saharan"" OR all:""Maghreb"")",2026-11-02,0,0,ok
+S5_abbrev_sign,arXiv,"(all:""NSL"" OR all:""GSL"" OR all:""KSL"" OR all:""SASL"" OR all:""EthSL"" OR all:""CASL"" OR all:""LSNi"") AND (all:""sign language"" OR all:""sign languages"" OR all:""sign language recognition"" OR all:""sign language translation"" OR all:""continuous sign language"" OR all:""isolated sign"" OR all:""fingerspelling"")",2026-11-02,8,8,ok
+S6_lang_Nigerian_Sign_Language,arXiv,"(all:""Nigerian Sign Language"" OR all:""Nigerian SL"")",2026-11-02,1,1,ok
+S6_lang_Ghanaian_Sign_Language,arXiv,"(all:""Ghanaian Sign Language"" OR all:""Ghanaian SL"")",2026-11-02,0,0,ok
+S6_lang_Kenyan_Sign_Language,arXiv,"(all:""Kenyan Sign Language"" OR all:""Kenyan SL"")",2026-11-02,1,1,ok
+S6_lang_South_African_Sign_Language,arXiv,"(all:""South African Sign Language"" OR all:""South African SL"")",2026-11-02,0,0,ok
+S6_lang_Ethiopian_Sign_Language,arXiv,"(all:""Ethiopian Sign Language"" OR all:""Ethiopian SL"" OR all:""Amharic Sign Language"")",2026-11-02,0,0,ok
+S6_lang_Egyptian_Sign_Language,arXiv,"(all:""Egyptian Sign Language"" OR all:""Egyptian SL"")",2026-11-02,1,1,ok
+S6_lang_Algerian_Sign_Language,arXiv,"(all:""Algerian Sign Language"" OR all:""Langue des Signes Algérienne"")",2026-11-02,1,1,ok
+S6_lang_Moroccan_Sign_Language,arXiv,"(all:""Moroccan Sign Language"")",2026-11-02,1,1,ok
+S6_lang_Tunisian_Sign_Language,arXiv,"(all:""Tunisian Sign Language"")",2026-11-02,0,0,ok
+S6_lang_Libyan_Sign_Language,arXiv,"(all:""Libyan Sign Language"")",2026-11-02,0,0,ok
+S6_lang_Sudanese_Sign_Language,arXiv,"(all:""Sudanese Sign Language"")",2026-11-02,0,0,ok
+S6_lang_Tanzanian_Sign_Language,arXiv,"(all:""Tanzanian Sign Language"" OR all:""Swahili Sign Language"")",2026-11-02,0,0,ok
+S6_lang_Ugandan_Sign_Language,arXiv,"(all:""Ugandan Sign Language"")",2026-11-02,0,0,ok
+S6_lang_Rwandan_Sign_Language,arXiv,"(all:""Rwandan Sign Language"" OR all:""Kinyarwanda Sign Language"")",2026-11-02,0,0,ok
+S6_lang_Central_African_Sign_Language,arXiv,"(all:""Central African Sign Language"")",2026-11-02,1,1,ok
+S6_lang_Niger_Sign_Language,arXiv,"(all:""Niger Sign Language"" OR all:""Hausa Sign Language"")",2026-11-02,0,0,ok
+S6_lang_Adamorobe_Sign_Language,arXiv,"(all:""Adamorobe Sign Language"")",2026-11-02,0,0,ok
+S6_lang_Bamako_Sign_Language,arXiv,"(all:""Bamako Sign Language"")",2026-11-02,0,0,ok
+S6_lang_Berbey_Sign_Language,arXiv,"(all:""Berbey Sign Language"")",2026-11-02,0,0,ok
+S6_lang_Bouakako_Sign_Language,arXiv,"(all:""Bouakako Sign Language"")",2026-11-02,0,0,ok
+S6_lang_Bura_Sign_Language,arXiv,"(all:""Bura Sign Language"")",2026-11-02,0,0,ok
+S6_lang_Burkina_Sign_Language,arXiv,"(all:""Burkina Sign Language"" OR all:""Burkinabè Sign Language"")",2026-11-02,0,0,ok
+S6_lang_Chadian_Sign_Language,arXiv,"(all:""Chadian Sign Language"")",2026-11-02,0,0,ok
+S6_lang_Douentza_Sign_Language,arXiv,"(all:""Douentza Sign Language"")",2026-11-02,0,0,ok
+S6_lang_Eritrean_Sign_Language,arXiv,"(all:""Eritrean Sign Language"")",2026-11-02,0,0,ok
+S6_lang_Eswatini_Sign_Language,arXiv,"(all:""Eswatini Sign Language"")",2026-11-02,0,0,ok
+S6_lang_Francophone_African_Sign_Language,arXiv,"(all:""Francophone African Sign Language"")",2026-11-02,0,0,ok
+S6_lang_Gambian_Sign_Language,arXiv,"(all:""Gambian Sign Language"")",2026-11-02,0,0,ok
+S6_lang_Guinean_Sign_Language,arXiv,"(all:""Guinean Sign Language"")",2026-11-02,0,0,ok
+S6_lang_Guinea_Bissau_Sign_Language,arXiv,"(all:""Guinea-Bissau Sign Language"")",2026-11-02,0,0,ok
+S6_lang_Lesotho_Sign_Language,arXiv,"(all:""Lesotho Sign Language"")",2026-11-02,0,0,ok
+S6_lang_Malagasy_Sign_Language,arXiv,"(all:""Malagasy Sign Language"")",2026-11-02,0,0,ok
+S6_lang_Maroua_Sign_Language,arXiv,"(all:""Maroua Sign Language"")",2026-11-02,0,0,ok
+S6_lang_Mauritian_Sign_Language,arXiv,"(all:""Mauritian Sign Language"")",2026-11-02,0,0,ok
+S6_lang_Mozambican_Sign_Language,arXiv,"(all:""Mozambican Sign Language"")",2026-11-02,0,0,ok
+S6_lang_Mbour_Sign_Language,arXiv,"(all:""Mbour Sign Language"")",2026-11-02,0,0,ok
+S6_lang_Namibian_Sign_Language,arXiv,"(all:""Namibian Sign Language"")",2026-11-02,0,0,ok
+S6_lang_Nanabin_Sign_Language,arXiv,"(all:""Nanabin Sign Language"")",2026-11-02,0,0,ok
+S6_lang_Sao_Tome_and_Principe_Sign_Language,arXiv,"(all:""Sao Tome and Principe Sign Language"")",2026-11-02,0,0,ok
+S6_lang_Sierra_Leonean_Sign_Language,arXiv,"(all:""Sierra Leonean Sign Language"")",2026-11-02,0,0,ok
+S6_lang_Somali_Sign_Language,arXiv,"(all:""Somali Sign Language"")",2026-11-02,0,0,ok
+S6_lang_Tebul_Sign_Language,arXiv,"(all:""Tebul Sign Language"" OR all:""Tebul Ure Sign Language"")",2026-11-02,0,0,ok
+S6_lang_Yoruba_Sign_Language,arXiv,"(all:""Yoruba Sign Language"")",2026-11-02,0,0,ok
+S6_lang_Zambian_Sign_Language,arXiv,"(all:""Zambian Sign Language"")",2026-11-02,0,0,ok
+S6_lang_Zimbabwean_Sign_Language,arXiv,"(all:""Zimbabwean Sign Language"")",2026-11-02,0,0,ok
+ACL_local_filter,ACLAnthology,"Full dump; local filter = keywords.GROUPS (51 groups) on title+abstract, 2015-2026",2026-11-02,138796,13,ok
+HF_search,HuggingFace,sign language; sign language dataset; sign language video; sign language image; african sign language; nigerian sign language; ghanaian sign language; kenyan sign language; ethiopian sign language; egyptian sign language; south african sign language; algerian sign language; tunisian sign language; moroccan sign language; amharic sign language; fingerspelling,2026-11-06,102,5,ok
+ZEN_search,Zenodo,sign language; sign language dataset; sign language video; sign language image; African sign language; Nigerian sign language; Ghanaian sign language; Kenyan sign language; Ethiopian sign language; Egyptian sign language; Algerian sign language; Tunisian sign language; Moroccan sign language; Amharic sign language; fingerspelling,2026-11-06,0,0,ok
+KG_search,Kaggle,sign language; sign language video; sign language image; sign language dataset; african sign language; nigerian sign language; ghanaian sign language; kenyan sign language; ethiopian sign language; egyptian sign language; algerian sign language; tunisian sign language; moroccan sign language; fingerspelling,2026-11-06,155,14,ok
+KG_search,Kaggle,sign language; sign language video; sign language image; sign language dataset; african sign language; nigerian sign language; ghanaian sign language; kenyan sign language; ethiopian sign language; egyptian sign language; algerian sign language; tunisian sign language; moroccan sign language; fingerspelling,2026-11-06,155,14,ok
+ZEN_search,Zenodo,sign language; sign language dataset; sign language video; sign language image; African sign language; Nigerian sign language; Ghanaian sign language; Kenyan sign language; Ethiopian sign language; Egyptian sign language; Algerian sign language; Tunisian sign language; Moroccan sign language; Amharic sign language; fingerspelling,2026-11-06,382,9,ok
+S0_sign_africa,IEEEXplore,"(""sign language"" OR ""sign languages"" OR ""sign language recognition"" OR ""sign language translation"" OR ""continuous sign language"" OR ""isolated sign"" OR ""fingerspelling"") AND (""Africa"" OR ""African"" OR ""sub-Saharan"" OR ""Maghreb"")",2026-11-07,,0,ERROR: 502 Server Error: Bad Gateway for url: https://ieeexplore.ieee.org/gateway/ipsSearch.jsp?querytext=%28%22sign+language%22+OR+%22sign+languages%22+OR+%22sign+language+recognition%22+OR+%22sign+l
+S1_sign_data_africa,IEEEXplore,"(""sign language"" OR ""sign languages"" OR ""sign language recognition"" OR ""sign language translation"" OR ""continuous sign language"" OR ""isolated sign"" OR ""fingerspelling"") AND (""dataset"" OR ""datasets"" OR ""corpus"" OR ""corpora"" OR ""benchmark"" OR ""video"" OR ""videos"" OR ""RGB"" OR ""image dataset"" OR ""computer vision"" OR ""frames"") AND (""Africa"" OR ""African"" OR ""sub-Saharan"" OR ""Maghreb"")",2026-11-07,,0,ERROR: 502 Server Error: Bad Gateway for url: https://ieeexplore.ieee.org/gateway/ipsSearch.jsp?querytext=%28%22sign+language%22+OR+%22sign+languages%22+OR+%22sign+language+recognition%22+OR+%22sign+l
+S2_gesture_data_africa,IEEEXplore,"(""hand gesture"" OR ""hand gestures"" OR ""hand sign"" OR ""hand signs"" OR ""gesture recognition"") AND (""dataset"" OR ""datasets"" OR ""corpus"" OR ""corpora"" OR ""benchmark"" OR ""video"" OR ""videos"" OR ""RGB"" OR ""image dataset"" OR ""computer vision"" OR ""frames"") AND (""Africa"" OR ""African"" OR ""sub-Saharan"" OR ""Maghreb"")",2026-11-07,,0,ERROR: 502 Server Error: Bad Gateway for url: https://ieeexplore.ieee.org/gateway/ipsSearch.jsp?querytext=%28%22hand+gesture%22+OR+%22hand+gestures%22+OR+%22hand+sign%22+OR+%22hand+signs%22+OR+%22gest
+S3_deaf_data_africa,IEEEXplore,"(""Deaf"" OR ""hard of hearing"") AND (""dataset"" OR ""datasets"" OR ""corpus"" OR ""corpora"" OR ""benchmark"" OR ""video"" OR ""videos"" OR ""RGB"" OR ""image dataset"" OR ""computer vision"" OR ""frames"") AND (""Africa"" OR ""African"" OR ""sub-Saharan"" OR ""Maghreb"")",2026-11-07,,0,ERROR: 502 Server Error: Bad Gateway for url: https://ieeexplore.ieee.org/gateway/ipsSearch.jsp?querytext=%28%22Deaf%22+OR+%22hard+of+hearing%22%29+AND+%28%22dataset%22+OR+%22datasets%22+OR+%22corpus%
+S4_village_africa,IEEEXplore,"(""village sign language"" OR ""community sign language"" OR ""emerging sign language"" OR ""shared sign language"" OR ""village sign"" OR ""home sign"") AND (""Africa"" OR ""African"" OR ""sub-Saharan"" OR ""Maghreb"")",2026-11-07,,0,ERROR: 502 Server Error: Bad Gateway for url: https://ieeexplore.ieee.org/gateway/ipsSearch.jsp?querytext=%28%22village+sign+language%22+OR+%22community+sign+language%22+OR+%22emerging+sign+language%2
+S5_abbrev_sign,IEEEXplore,"(""NSL"" OR ""GSL"" OR ""KSL"" OR ""SASL"" OR ""EthSL"" OR ""CASL"" OR ""LSNi"") AND (""sign language"" OR ""sign languages"" OR ""sign language recognition"" OR ""sign language translation"" OR ""continuous sign language"" OR ""isolated sign"" OR ""fingerspelling"")",2026-11-07,,0,ERROR: 502 Server Error: Bad Gateway for url: https://ieeexplore.ieee.org/gateway/ipsSearch.jsp?querytext=%28%22NSL%22+OR+%22GSL%22+OR+%22KSL%22+OR+%22SASL%22+OR+%22EthSL%22+OR+%22CASL%22+OR+%22LSNi%2
+S6_lang_Nigerian_Sign_Language,IEEEXplore,"(""Nigerian Sign Language"" OR ""Nigerian SL"")",2026-11-07,,0,ERROR: 502 Server Error: Bad Gateway for url: https://ieeexplore.ieee.org/gateway/ipsSearch.jsp?querytext=%28%22Nigerian+Sign+Language%22+OR+%22Nigerian+SL%22%29&apikey=5nquswxw9dapjgcfhdv2ns4a&format
+S6_lang_Ghanaian_Sign_Language,IEEEXplore,"(""Ghanaian Sign Language"" OR ""Ghanaian SL"")",2026-11-07,,0,ERROR: 502 Server Error: Bad Gateway for url: https://ieeexplore.ieee.org/gateway/ipsSearch.jsp?querytext=%28%22Ghanaian+Sign+Language%22+OR+%22Ghanaian+SL%22%29&apikey=5nquswxw9dapjgcfhdv2ns4a&format
+S6_lang_Kenyan_Sign_Language,IEEEXplore,"(""Kenyan Sign Language"" OR ""Kenyan SL"")",2026-11-07,,0,ERROR: 502 Server Error: Bad Gateway for url: https://ieeexplore.ieee.org/gateway/ipsSearch.jsp?querytext=%28%22Kenyan+Sign+Language%22+OR+%22Kenyan+SL%22%29&apikey=5nquswxw9dapjgcfhdv2ns4a&format=jso
+S6_lang_South_African_Sign_Language,IEEEXplore,"(""South African Sign Language"" OR ""South African SL"")",2026-11-07,,0,ERROR: 502 Server Error: Bad Gateway for url: https://ieeexplore.ieee.org/gateway/ipsSearch.jsp?querytext=%28%22South+African+Sign+Language%22+OR+%22South+African+SL%22%29&apikey=5nquswxw9dapjgcfhdv2n
+S6_lang_Ethiopian_Sign_Language,IEEEXplore,"(""Ethiopian Sign Language"" OR ""Ethiopian SL"" OR ""Amharic Sign Language"")",2026-11-07,,0,ERROR: 502 Server Error: Bad Gateway for url: https://ieeexplore.ieee.org/gateway/ipsSearch.jsp?querytext=%28%22Ethiopian+Sign+Language%22+OR+%22Ethiopian+SL%22+OR+%22Amharic+Sign+Language%22%29&apike
+S6_lang_Egyptian_Sign_Language,IEEEXplore,"(""Egyptian Sign Language"" OR ""Egyptian SL"")",2026-11-07,,0,ERROR: 502 Server Error: Bad Gateway for url: https://ieeexplore.ieee.org/gateway/ipsSearch.jsp?querytext=%28%22Egyptian+Sign+Language%22+OR+%22Egyptian+SL%22%29&apikey=5nquswxw9dapjgcfhdv2ns4a&format
+S6_lang_Algerian_Sign_Language,IEEEXplore,"(""Algerian Sign Language"" OR ""Langue des Signes Algérienne"")",2026-11-07,,0,ERROR: 502 Server Error: Bad Gateway for url: https://ieeexplore.ieee.org/gateway/ipsSearch.jsp?querytext=%28%22Algerian+Sign+Language%22+OR+%22Langue+des+Signes+Alg%C3%A9rienne%22%29&apikey=5nquswxw9
+S6_lang_Moroccan_Sign_Language,IEEEXplore,"(""Moroccan Sign Language"")",2026-11-07,,0,ERROR: 502 Server Error: Bad Gateway for url: https://ieeexplore.ieee.org/gateway/ipsSearch.jsp?querytext=%28%22Moroccan+Sign+Language%22%29&apikey=5nquswxw9dapjgcfhdv2ns4a&format=json&max_records=200
+S6_lang_Tunisian_Sign_Language,IEEEXplore,"(""Tunisian Sign Language"")",2026-11-07,,0,ERROR: 502 Server Error: Bad Gateway for url: https://ieeexplore.ieee.org/gateway/ipsSearch.jsp?querytext=%28%22Tunisian+Sign+Language%22%29&apikey=5nquswxw9dapjgcfhdv2ns4a&format=json&max_records=200
+S6_lang_Libyan_Sign_Language,IEEEXplore,"(""Libyan Sign Language"")",2026-11-07,,0,ERROR: 502 Server Error: Bad Gateway for url: https://ieeexplore.ieee.org/gateway/ipsSearch.jsp?querytext=%28%22Libyan+Sign+Language%22%29&apikey=5nquswxw9dapjgcfhdv2ns4a&format=json&max_records=200&s
+S6_lang_Sudanese_Sign_Language,IEEEXplore,"(""Sudanese Sign Language"")",2026-11-07,,0,ERROR: 502 Server Error: Bad Gateway for url: https://ieeexplore.ieee.org/gateway/ipsSearch.jsp?querytext=%28%22Sudanese+Sign+Language%22%29&apikey=5nquswxw9dapjgcfhdv2ns4a&format=json&max_records=200
+S6_lang_Tanzanian_Sign_Language,IEEEXplore,"(""Tanzanian Sign Language"" OR ""Swahili Sign Language"")",2026-11-07,,0,ERROR: 502 Server Error: Bad Gateway for url: https://ieeexplore.ieee.org/gateway/ipsSearch.jsp?querytext=%28%22Tanzanian+Sign+Language%22+OR+%22Swahili+Sign+Language%22%29&apikey=5nquswxw9dapjgcfhdv2
+S6_lang_Ugandan_Sign_Language,IEEEXplore,"(""Ugandan Sign Language"")",2026-11-07,,0,ERROR: 502 Server Error: Bad Gateway for url: https://ieeexplore.ieee.org/gateway/ipsSearch.jsp?querytext=%28%22Ugandan+Sign+Language%22%29&apikey=5nquswxw9dapjgcfhdv2ns4a&format=json&max_records=200&
+S6_lang_Rwandan_Sign_Language,IEEEXplore,"(""Rwandan Sign Language"" OR ""Kinyarwanda Sign Language"")",2026-11-07,,0,ERROR: 502 Server Error: Bad Gateway for url: https://ieeexplore.ieee.org/gateway/ipsSearch.jsp?querytext=%28%22Rwandan+Sign+Language%22+OR+%22Kinyarwanda+Sign+Language%22%29&apikey=5nquswxw9dapjgcfhd
+S6_lang_Central_African_Sign_Language,IEEEXplore,"(""Central African Sign Language"")",2026-11-07,,0,ERROR: 502 Server Error: Bad Gateway for url: https://ieeexplore.ieee.org/gateway/ipsSearch.jsp?querytext=%28%22Central+African+Sign+Language%22%29&apikey=5nquswxw9dapjgcfhdv2ns4a&format=json&max_reco
+S6_lang_Niger_Sign_Language,IEEEXplore,"(""Niger Sign Language"" OR ""Hausa Sign Language"")",2026-11-07,,0,ERROR: 502 Server Error: Bad Gateway for url: https://ieeexplore.ieee.org/gateway/ipsSearch.jsp?querytext=%28%22Niger+Sign+Language%22+OR+%22Hausa+Sign+Language%22%29&apikey=5nquswxw9dapjgcfhdv2ns4a&f
+S6_lang_Adamorobe_Sign_Language,IEEEXplore,"(""Adamorobe Sign Language"")",2026-11-07,,0,ERROR: 502 Server Error: Bad Gateway for url: https://ieeexplore.ieee.org/gateway/ipsSearch.jsp?querytext=%28%22Adamorobe+Sign+Language%22%29&apikey=5nquswxw9dapjgcfhdv2ns4a&format=json&max_records=20
+S6_lang_Bamako_Sign_Language,IEEEXplore,"(""Bamako Sign Language"")",2026-11-07,,0,ERROR: 502 Server Error: Bad Gateway for url: https://ieeexplore.ieee.org/gateway/ipsSearch.jsp?querytext=%28%22Bamako+Sign+Language%22%29&apikey=5nquswxw9dapjgcfhdv2ns4a&format=json&max_records=200&s
+ZEN_search,Zenodo,sign language; sign language dataset; sign language video; sign language image; African sign language; Nigerian sign language; Ghanaian sign language; Kenyan sign language; Ethiopian sign language; Egyptian sign language; Algerian sign language; Tunisian sign language; Moroccan sign language; Amharic sign language; fingerspelling,2026-12-02,362,9,ok
+KG_search,Kaggle,sign language; sign language video; sign language image; sign language dataset; african sign language; nigerian sign language; ghanaian sign language; kenyan sign language; ethiopian sign language; egyptian sign language; algerian sign language; tunisian sign language; moroccan sign language; fingerspelling,2026-12-02,155,14,ok
+HF_search,HuggingFace,sign language; sign language dataset; sign language video; sign language image; african sign language; nigerian sign language; ghanaian sign language; kenyan sign language; ethiopian sign language; egyptian sign language; south african sign language; algerian sign language; tunisian sign language; moroccan sign language; amharic sign language; fingerspelling,2026-12-02,108,5,ok

@@ -1,0 +1,700 @@
+screen_id,title,year,sources,decision,exclusion_code,status
+SC-0001,14 Hausa Sign Language,2015,SemanticScholar,exclude,OTHER,agree
+SC-0002,21 Kenyan Sign Language,2015,SemanticScholar,exclude,DUPLICATE,agree
+SC-0003,33 Ugandan Sign Language,2015,SemanticScholar,exclude,NO_METADATA,agree
+SC-0004,8 Eritrean Sign Language,2015,SemanticScholar,exclude,,agree
+SC-0005,A STUDY OF QUALIFICATION PROCESSES AND COMPETENCIES OF SIGN LANGUAGE INTERPRETERS IN AFRICAN CONTEXT : A contribution to the process of establishing a Sign Language interpreter training programme in Ethiopia,2015,SemanticScholar,exclude,NO_METADATA,agree
+SC-0006,A comparison of machine learning techniques for hand shape recognition,2015,SemanticScholar,exclude,,agree
+SC-0007,A look at language problems experienced by children with hearing impairments—the learner's experience,2015,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0008,A mobile application for South African Sign Language (SASL) recognition,2015,SemanticScholar,exclude,NO_METADATA,agree
+SC-0009,A tool at hand - gestures and rhythm in listing events : case studies of European and African Portuguese speakers,2015,SemanticScholar,exclude,NO_METADATA,agree
+SC-0010,Accreditation Reform for South African Sign Language Interpreters : An Action Research Study,2015,SemanticScholar,exclude,NO_METADATA,agree
+SC-0011,An exploratory study into the skills necessary to provide counselling services to the d/Deaf : a mixed methods study in a South African context,2015,SemanticScholar,exclude,NO_METADATA,agree
+SC-0012,Avatar animation from SignWriting notation,2015,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0013,Cohesion: Structuring Content Through Textual Features in Kenyan Sign Language (KSL) Formal Discourse,2015,SemanticScholar,exclude,NO_METADATA,agree
+SC-0014,Comprehension of television news signed language interpreters: A South African perspective,2015,SemanticScholar,exclude,NO_METADATA,agree
+SC-0015,Contemporary perceptions of interpreting in South Africa,2015,SemanticScholar,exclude,NO_METADATA,agree
+SC-0016,Design Direction Analysis for a Health Knowledge Transfer System for Deaf People and Health Professionals in Cape Town,2015,SemanticScholar,exclude,NO_METADATA,agree
+SC-0017,"Ethiopian sign language and educational accessibility for the deaf community: A case study on Jimma, Nekemte, Addis Ababa and Hawasa towns",2015,SemanticScholar,exclude,NO_METADATA,agree
+SC-0018,Experiences of work among people with disabilities who are HIV-positive in Zambia,2015,SemanticScholar,exclude,NO_METADATA,agree
+SC-0019,Forging a morphological system out of two dimensions: Agentivity and number,2015,SemanticScholar,exclude,NO_METADATA,agree
+SC-0020,Implications of Teacher Competence and Medium of Instruction on the Implementation of Kenyan Sign Language Curriculum in Secondary Schools in Kenya: Analytical Assessment,2015,SemanticScholar,exclude,NO_METADATA,agree
+SC-0021,Introduction: Sub Saharan African signed languages ande deaf communities,2015,SemanticScholar,exclude,NO_METADATA,agree
+SC-0022,Is Kenyan Sign Language a sister language of ASL,2015,SemanticScholar,exclude,NO_METADATA,agree
+SC-0023,Management of the sign language workshop at WOCAL8: 手話分科会の運営をふりかえって,2015,SemanticScholar,exclude,NO_METADATA,agree
+SC-0024,Navigating Language Variety: ASL/English Interpreters “Giving Voice” to African American/Black Deaf Signed Language Users,2015,SemanticScholar,exclude,NO_RGB,agree
+SC-0025,New graduates’ perceptions of preparedness to provide speech-language therapy services in general and dysphagia services in particular,2015,SemanticScholar,exclude,NO_METADATA,agree
+SC-0026,Persistence of African-American/Black Signed Language Interpreters in the United States: The Importance of Culture and Capital,2015,SemanticScholar,exclude,NO_RGB,agree
+SC-0027,Primary School Deaf Childrens ’ Competence in Kenyan Sign Language in Kenya : An Investigation,2015,SemanticScholar,exclude,NO_RGB,agree
+SC-0028,Promotion of sign language research by the African Deaf community:: Cases in West and Central French-speaking Africa@@@フランス語圏西・中部アフリカの事例,2015,SemanticScholar,exclude,NO_RGB,agree
+SC-0029,Referential shift in Nicaraguan Sign Language: a transition from lexical to spatial devices,2015,SemanticScholar,exclude,NO_RGB,agree
+SC-0030,SignDIn: Designing and assessing a generisable mobile interface for Sign support,2015,SemanticScholar,exclude,NO_RGB,agree
+SC-0031,SignSupport: A Mobile Aid for Deaf People Learning Computer Literacy Skills,2015,SemanticScholar,exclude,SECONDARY,agree
+SC-0032,Supporting Deaf Adult Learners Training in Computer Literacy Classes,2015,SemanticScholar,exclude,NO_RGB,agree
+SC-0033,THE EXPERIENCE OF CAREGIVERS OF DEAF CHILDREN IN A RURAL SOUTH AFRICAN SETTING,2015,SemanticScholar,exclude,NO_RGB,agree
+SC-0034,THE TEACHING OF ENGLISH TO DEAF PUPILS IN NORWAY,2015,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0035,The Case of Kenyan Sign Language,2015,SemanticScholar,exclude,NO_METADATA,agree
+SC-0036,The History of Gallaudet University: 150 Years of a Deaf American Institution by David F. Armstrong (review),2015,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0037,The Oxford handbook of African American language,2015,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0038,The Sign Language Situation in Mali,2015,SemanticScholar,exclude,NO_RGB,agree
+SC-0039,The Sociolinguistics of Alternate Sign Languages of Arnhem Land,2015,SemanticScholar,exclude,NO_RGB,agree
+SC-0040,The intersection of African American English and Black American Sign Language,2015,SemanticScholar,exclude,NO_RGB,agree
+SC-0041,The paradox of international sign. The Importance of deaf-hearing encounters for deaf-deaf communication across sign language borders,2015,SemanticScholar,exclude,NO_RGB,agree
+SC-0042,The sign language proficiency interview : description and use with sign language of the Netherlands,2015,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0043,"Theory of Mind Without a Language Model: Effects of Social Experience, Education and Language Exposure",2015,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0044,"We speak with our hands and voices"": Iconicity in the Adamorobe Sign Language and the Akuapem Twi (Ideophones)",2015,SemanticScholar,exclude,NO_RGB,agree
+SC-0045,When Does a Word Emerge? Lexical and Phonological Variation in a Young Sign Language,2015,SemanticScholar,exclude,NO_RGB,agree
+SC-0046,Η σύνθεση και τα σύνθετα νοήματα στην ελληνική νοηματική γλώσσα,2015,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0047,한국 수어의 동기화 양상,2015,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0048,".FORMANCE OF KENYA CERTIFICATE OF P JCATION AMONG CHILDREN WITH HEARING IMPAIR] KST REGION, KENYA BY RUMBA",2016,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0049,A Place of Their Own in History,2016,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0050,"A descriptive grammar of morphosyntactic constructions in Ugandan Sign Language (UgSL): (University of Central Lancashire, 2014)",2016,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0051,Algerian Jewish Sign language: its emergence and survival,2016,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0052,An annotation system for signed language interpreting corpora,2016,SemanticScholar,exclude,NO_METADATA,agree
+SC-0053,Autonomous facial expression recognition using the facial action coding system,2016,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0054,Barriers to the Implementation of Inclusive Education in Teachers’ Colleges in Zimbabwe,2016,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0055,Computer Vision Based Hand Gesture Recognition For Speech Disabled Persons,2016,SemanticScholar,exclude,,agree
+SC-0056,Constructing and rolling out the new South African Sign Language (SASL) curriculum – Reflexive critique,2016,SemanticScholar,exclude,NO_METADATA,agree
+SC-0057,Creating Instructional Materials with Sign Language Graphics Through Technology,2016,SemanticScholar,exclude,NO_METADATA,agree
+SC-0058,Deaf or [insert ethnicity here]? The impact of South African Sign Language and Deaf community membership on the ethnic identities of three Deaf students in Cape Town,2016,SemanticScholar,exclude,NO_METADATA,agree
+SC-0059,Deaf women’s lived experiences of their constitutional rights in South Africa,2016,SemanticScholar,exclude,NO_METADATA,agree
+SC-0060,Design of a Mobile Support and Content Authoring tool to Support Deaf Adults Training in Computer Literacy Skills,2016,SemanticScholar,exclude,NO_METADATA,agree
+SC-0061,Designing and Building a Web-based Bilingual Dictionary of South African Sign Language and Afrik ans for Foundation Phase Learners at a School for the Deaf ( Software Demonstration ),2016,SemanticScholar,exclude,NO_RGB,agree
+SC-0062,"Effects of kenyan sign language on acquisition of English language: a study of Esageri school for the deaf, Mogotio, Baringo County, Kenya",2016,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0063,Exploration of Deaf People’s Health Information Sources and Techniques for Information Delivery in Cape Town: A Qualitative Study for the Design and Development of a Mobile Health App,2016,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0064,From grammar-based MT to post-processed SL representations,2016,SemanticScholar,,,conflict_needs_R3
+SC-0065,Hand Gesture Recognition of Hand Shapes in Varied Orientations using Deep Learning,2016,SemanticScholar,include,,agree
+SC-0066,INTRODUCTION TO KENYA SIGN LANGUAGE,2016,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0067,Language Use in Ethiopian Sign Language,2016,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0068,Language as a barrier to ministry of the Word with special reference to sign language in ministry: Human dignity perspective,2016,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0069,"Literacy development with deaf communities using sign language, peer tuition, and learner-generated online content: sustainable educational innovation",2016,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0070,Media integration of Kenya sign language during television newscasts in Kenya,2016,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0071,"Multimodal Accessibility for Deaf Students Using Interactive Video, Digital Repository and Hybrid Books",2016,SemanticScholar,exclude,SECONDARY,agree
+SC-0072,Of the body and the hands: patterned iconicity for semantic categories*,2016,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0073,Recursion in Nicaraguan Sign Language,2016,SemanticScholar,exclude,NO_METADATA,agree
+SC-0074,"School based factors affecting learning of Kenyan sign language in primary schools for hearing impaired in Embu and Isiolo counties, Kenya",2016,SemanticScholar,exclude,SECONDARY,agree
+SC-0075,Sentential Negation in South African Sign Language: A Case study/Sinsontkenning in Suid-Afrikaanse Gebaretaal: 'N Gevallestudie,2016,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0076,Size and shape depictions in the manual modality: A taxonomy of iconic devices in Adamorobe Sign Language,2016,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0077,The acquisition of Kenyan Sign Language (KSL) and its significance as a mother tongue and medium of instruction in schools for the deaf in Kenya,2016,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0078,The emergence of temporal language in Nicaraguan Sign Language,2016,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0079,The provision of interpreting services in isiZulu and South African Sign Language in selected courts in KwaZulu-Natal,2016,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0080,The relationship between Kenyan sign language and english literacy,2016,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0081,The sign language factor in Sub-Saharan Africa: Perspectives and challenges of sustainability.,2016,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0082,UTILIZING SIGN LANGUAGE GESTURES FOR GESTURE-BASED INTERACTION: A USABILITY EVALUATION STUDY,2016,SemanticScholar,exclude,SECONDARY,agree
+SC-0083,Ugandan Sign Language,2016,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0084,VOS Sampling Shared Sign Languages,2016,SemanticScholar,exclude,NO_METADATA,agree
+SC-0085,Zimbabwe Improving Quality Education and Children ’ s Learning Outcomes and Effective Practices in the Eastern and Southern Africa Region Country Case Study 2016,2016,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0086,한국수어 접속사 분석 - 수어뉴스를 중심으로 -,2016,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0087,(Re-)Integrating African Languages into the Zimbabwean School Curriculum,2017,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0088,A Passion that Leads to Destiny,2017,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0089,A comparison of facial feature representation methods for automatic facial expression recognition,2017,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0090,A perfect end: A study of syllable codas in South African Sign Language,2017,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0091,African Studies: Introduction,2017,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0092,An exploratory description of classifiers in South African sign language,2017,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0093,Attitudes towards Black American Sign Language,2017,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0094,Being and belonging as Deaf South Africans: Multiple identities in SASL poetry,2017,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0095,"Citizenship, Politics, Difference: Perspectives from Sub-Saharan Signed Language Communities",2017,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0096,Constructing visual images in creative sign language in solo and collaborative performance: Space and embodiment,2017,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0097,Current assessment of newborn hearing screening protocols,2017,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0098,Debra Russell: A Leader for All Occasions,2017,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0099,Efficient Image Recognition Technique Using Invariant Moments and Principle Component Analysis,2017,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0100,Emerging Linguistic Features of Sao Tome and Principe Sign Language,2017,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0101,Etude d'une langue des signes émergente de Côte d'Ivoire : l'example de la langue des signes de Bouakako (LaSiBo),2017,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0102,"Exploring the status of ‘Ethiopian Sign Language’ as Medium of Instruction for Students with Hearining Impairment. A case study from Sewhi Nigus Primary School for the Deaf, Mekelle",2017,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0103,Generalization of Tooltips: An Assistive Technology Extension,2017,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0104,Hybrid Soundscapes 1-4,2017,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0105,"INNOVATIVE STRATEGIES TO IMPROVE WORD READING, VOCABULARY AND LISTENING COMPREHENSION OF ESL READERS: A PSYCHO-LINGUISTIC PERSPECTIVE UTILISING MULTIPLE LANGUAGES",2017,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0106,"Improving Access to Communication for Adults with Aphasia using ""Aphasia-Friendly"" Accommodations",2017,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0107,Influence of Sign Language in the Examination of Reading Comprehension to Students with Hearing Impairment in Senior School Certificate Examination in Nigeria,2017,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0108,Informed consent and deafness in South Africa: Guidelines for clinicians and researchers,2017,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0109,Intelligent sign language recognition using enhanced fourier descriptor: A case of Hausa sign language,2017,SemanticScholar,include,,agree
+SC-0110,"Introducing Sign Language Literature: Folklore and Creativity by Rachel Sutton-Spence, Michiko Kaneko (review)",2017,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0111,Investigating Black ASL: A Systematic Review,2017,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0112,L2 education for foreign adults who are D/deaf: the role of Sign Language,2017,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0113,Language and culture in the Deaf community: a case study in a South African special school,2017,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0114,Level of Knowledge on HIV/AIDS and Risk Avoidance Practices Acquired by Deaf Youth in Western Region,2017,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0115,"LibGuides: Humanities: Prescribed, Recommended and Open Textbooks: South African Sign Language",2017,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0116,Língua Gestual de São Tomé e Príncipe : retrato dos primeiros gestos,2017,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0117,Mental Disorders and Traumatic Experiences in Deaf and Hard of Hearing Adult Psychiatric Outpatients,2017,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0118,Mental Disorders in Deaf and Hard of Hearing Adult Outpatients: A Comparison of Linguistic Subgroups.,2017,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0119,Mitigating the congnitive load of South African sign language interpreters on national television,2017,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0120,Multilingualism and Linguistic Capacity Building,2017,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0121,Multilingualism and the New Language Policy in South Africa: Innovation and Challenges,2017,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0122,Perspectives on the Sign Language Factor in Sub-Saharan Africa: Challenges of Sustainability,2017,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0123,Phoneme inventory size and the transition from monoplanar to dually patterned speech,2017,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0124,Publications Received,2017,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0125,Rainbow: Constructing a gay Deaf black South African identity in a SASL poem,2017,SemanticScholar,exclude,SECONDARY,agree
+SC-0126,"Repository 11-1988 Comprehension of "" Absence "" by an African Grey Parrot : Learning with Respect to Questions of Same / Different",2017,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0127,Signed renga: Exploration of collaborative forms in sign language poetry,2017,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0128,Signing and Belonging in Nepal by Erika Hoffmann-Dilloway (review),2017,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0129,South African Sign Language Hand Shape and Orientation Recognition on Mobile Devices Using Deep Learning,2017,SemanticScholar,include,,agree
+SC-0130,"Strategies Used in Teaching Written English Language to Learners with Hearing Impairment: A Case of Njia Special School in Meru County, Kenya.",2017,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0131,Subject Index,2017,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0132,THE EFFECT OF SIGN LANGUAGE BARRIERS AMONG DEAF LEARNERS: A CASE STUDY OF A SPECIAL SCHOOL IN MOTHEO DISTRICT SOUTH AFRICA,2017,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0133,The Phonology of Kenyan Sign Language (Southwestern Dialect),2017,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0134,The cost and utilisation patterns of a pilot sign language interpreter service for primary health care services in South Africa,2017,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0135,The exclusion of South African sign language speakers in the criminal justice system: a case based approach,2017,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0136,The reality of every day communication for a deaf child using sign language in a developing country,2017,SemanticScholar,exclude,NO_METADATA,agree
+SC-0137,Translation of Continuous Signs in Ethiopian Sign Language to Amharic Text,2017,SemanticScholar,exclude,SECONDARY,agree
+SC-0138,Video-Based Finger Spelling Recognition for Ethiopian Sign Language Using Center of Mass and Finite State of Automata,2017,SemanticScholar,include,,agree
+SC-0139,With Language Brings Light: Narratives by Deaf Ethiopians and their Right to Sign Language,2017,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0140,tra v 3 D Signing Avatar for Sinhala Sign,2017,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0141,“They must understand we are people”: Pregnancy and maternity service use among signing Deaf women in Cape Town,2017,SemanticScholar,exclude,SECONDARY,agree
+SC-0142,1. A survey of African languages,2018,SemanticScholar,exclude,NO_METADATA,agree
+SC-0143,A Cheremebased Sign Language Description System,2018,SemanticScholar,include,,agree
+SC-0144,A Comparison of Machine LearningTechniques for Facial ExpressionRecognition,2018,SemanticScholar,exclude,SECONDARY,agree
+SC-0145,A Rule Based Machine Translation Scheme from Greek to Greek Sign Language: Production of Different Types of Large Corporations,2018,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0146,A novel rule based machine translation scheme from Greek to Greek Sign Language: Production of different types of large corpora and Language Models evaluation,2018,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0147,A preliminary look at negative constructions in South African Sign Language: Question-Answer clauses,2018,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0148,Amharic Sign Language Recognition based on Amharic Alphabet Signs,2018,SemanticScholar,include,,agree
+SC-0149,Bridging Communication Gap Among People with Hearing Impairment: An Application of Image Processing and Artificial Neural Network,2018,SemanticScholar,include,,agree
+SC-0150,"Citizenship, Politics, Difference: Perspectives from Sub-Saharan Signed Language Communities ed. by Audrey C. Cooper and Khadijat K. Rashid (review)",2018,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0151,Creaturely Mimesis: Life After Necropolitics in Chris Abani's Song for Night,2018,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0152,"Cross-linguistic variation in space-based distance for size depiction in the lexicons of six sign
+ languages",2018,SemanticScholar,exclude,SECONDARY,agree
+SC-0153,Deaf in Nigeria: A Preliminary Survey of Isolated Deaf Communities,2018,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0154,"Deafhood, nationhood and nature: Thematic analysis of South African Sign Language poetry",2018,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0155,Different patterns of iconic inuence in the creation vs. transmission of the Nicaraguan sign language lexicon,2018,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0156,Do we see word order patterns from silent gesture studies in a new natural language,2018,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0157,Editorial,2018,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0158,Engagement of dietetic students and students with hearing loss: Experiences and perceptions of both groups,2018,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0159,Ethical and methodological responses to risks in fieldwork with deaf Ugandans,2018,SemanticScholar,exclude,NO_METADATA,agree
+SC-0160,Example Based Amharic Text to Ethiopian Sign Language Machine Translation,2018,SemanticScholar,exclude,SECONDARY,agree
+SC-0161,Factors and Criteria that Contribute to Achieving Proficiency in Greek Sign Language by Hearing Adult Learners,2018,SemanticScholar,exclude,NO_METADATA,agree
+SC-0162,"From Deaf Literacy to Deaf Multiliteracies:an ethnographic approach to learning, teaching and researching with young deaf adults in Ghana and Uganda.",2018,SemanticScholar,exclude,NO_METADATA,agree
+SC-0163,From Exclusion to Inclusion: Integration of Kenya Sign Language During Television Newscasts in Kenya,2018,SemanticScholar,exclude,SECONDARY,agree
+SC-0164,INTERMEDIATE KENYAN SIGN LANGUAGE SNE 8103C,2018,SemanticScholar,exclude,NO_METADATA,agree
+SC-0165,"Impact of Kenya sign language on written English grammar among learners who are deaf in upper primary classes in Nakuru region, Kenya",2018,SemanticScholar,exclude,NO_METADATA,agree
+SC-0166,Inclusive education on stem subjects with the arduino platform,2018,SemanticScholar,exclude,NO_METADATA,agree
+SC-0167,Intelligent Sign Language Recognition Using Image Processing Techniques: A Case of Hausa Sign Language,2018,SemanticScholar,include,,agree
+SC-0168,Kenya Sign Language (KSL) Phonology: Articulatory Properties and Phonological Processes,2018,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0169,Mobile video comparison to help Deaf people make informed choices: a South African case study with provincial data,2018,SemanticScholar,exclude,NO_METADATA,agree
+SC-0170,Multimodal Corpus Lexicography: Compiling a Corpus-based Bilingual Modern Greek—Greek Sign Language Dictionary,2018,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0171,Offline Gesture Recognition System for Yorùbá Numeral Counting,2018,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0172,Poetry in South African Sign Language: What is different?,2018,SemanticScholar,exclude,NO_METADATA,agree
+SC-0173,Privacy and confidentiality in health care access for people who are deaf: The kenyan case,2018,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0174,"Reseña de Zeshan, Ulrike; de Vos, Connie. 2012. Sign Languages in Village Communities. Anthropological and Linguistic Insights. Berlin: De Gruyter.",2018,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0175,Statistical Machine Translation for Greek to Greek Sign Language Using Parallel Corpora Produced via Rule-Based Machine Translation,2018,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0176,The Emergence and Development of English,2018,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0177,The Prominence of In-Service Training on the Performance of Special School Teachers in South Africa in the Limpopo Province,2018,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0178,The Sociolinguistics of Ethiopian Sign Language,2018,SemanticScholar,exclude,NO_METADATA,agree
+SC-0179,The power of language: functional brain network topology of deaf and hearing in relation to sign language experience,2018,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0180,Two Dimensional (2D) Convolutional Neural Network for Nepali Sign Language Recognition,2018,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0181,Validity and reliability of maternal recall of pregnancy history and service use among signing Deaf women: a cross-sectional descriptive study from South Africa,2018,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0182,Zimbabwean Sign Language,2018,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0183,한국 수어·점자의 형성과 기능 연구 - 시청각 결핍 조건에서의 언어 형성을 중심으로 -,2018,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0184,한국수어 사전에서 변이 표제어 연구,2018,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0185,한국수어에서 관용표현 개념 정립을 위한 제언,2018,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0186,한국수어의 마우스 제스처,2018,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0187,"한국수어의 수향(Orientation, 手向)에 대한 재고",2018,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0188,한국수어의 재귀 표현,2018,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0189,A Real-Time Ethiopian Sign Language to Audio Converter,2019,SemanticScholar,include,,agree
+SC-0190,A Review of Language Landscape Studies at Home and Abroad,2019,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0191,A Study on the Influence of Spoken Languages on Signed Languages : The Adaptation of Loan Words in Korean Sign Language (KSL) and Chinese Sign Language (CSL),2019,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0192,AfricaSign -- A Crowd-sourcing Platform for the Documentation of STEM Vocabulary in African Sign Languages,2019,SemanticScholar,exclude,SECONDARY,agree
+SC-0193,Animating with Kenyan Sign Language,2019,SemanticScholar,exclude,SECONDARY,agree
+SC-0194,Automatic Extraction Of Handshapes Inventory In Russian Sign Language,2019,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0195,Book Notes,2019,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0196,Burnout among sign language interpreters in Africa,2019,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0197,Deaf Education Policies in Zimbabwe,2019,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0198,Effect of Literacy in Kenyan Sign Language on Academic Performance of Pupils with Hearing Impairment in Primary Schools in Kenya,2019,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0199,"Examining the Intersectionality of Deaf Identity, Race/Ethnicity, and Diversity Through a Black Deaf Lens1,2",2019,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0200,"Eyasu Hailu Tamene, The sociolinguistics of Ethiopian Sign Language: A study of language use and attitude. Washington, DC: Gallaudet University Press, 2018. Pp. 160. Hb. $60.",2019,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0201,Features of the representation of the Kazakh sign language with the use of gestural notation: compiling the dictionary of gestures of the KSL based on the notation of L.S. Dimskis,2019,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0202,Ghanaian Sign Language Recognition Using Deep Learning,2019,SemanticScholar,include,,agree
+SC-0203,"Gunther De Vogelaer & Matthias Katerbow (eds.), Acquiring sociolinguistic variation. Amsterdam: John Benjamins, 2017. Pp. vi, 347. Hb. $158.",2019,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0204,Hearing-Impaired Learners: Are They Vulnerable to HIV Infection owing to Poor Knowledge?,2019,SemanticScholar,exclude,NO_METADATA,agree
+SC-0205,Hunting for signs: Exploring unspoken networks within the Kalahari Basin,2019,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0206,"Ian Mackenzie, Language contact and the future of English. Abingdon: Routledge, 2018. Pp. 188. Hb. £110.",2019,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0207,Impact of the Commonwealth: Need for Investigation,2019,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0208,"Influence of Pupils Interpretation of Kenyan Sign Language on Academic Performance of Pupils with Hearing Impairment in Selected Public Primary Schools, Kenya",2019,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0209,Innovative Strategies for Creating Inclusive Spaces for Hearing-Impaired and Visually Impaired Students in an Open Distance And e-Learning (ODeL) Environment: A Case Study of the University of South Africa (Unisa),2019,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0210,Internationalising Deafness & Education International,2019,SemanticScholar,exclude,NO_METADATA,agree
+SC-0211,Izihlahla Ezikhuluma Ngezandla (“Trees Who Talk with Hands”): Tree Poems in South African Sign Language,2019,SemanticScholar,exclude,NO_METADATA,agree
+SC-0212,KENYAN SIGN LANGUAGE I,2019,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0213,LANGUAGE POLICY IN EDUCATION: THE PRACTICALITY OF ITS IMPLEMENTATION AND WAY FORWARD,2019,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0214,Late acquisition of South African Sign Language of deaf children from hearing parents: a sociolinguistic perspective,2019,SemanticScholar,exclude,NO_METADATA,agree
+SC-0215,Life Stories of Saudi Deaf Individuals,2019,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0216,Linguistic Interference in Interpreting from English to South African Sign Language,2019,SemanticScholar,include,,agree
+SC-0217,Measuring literacy outcomes for the blind and for the deaf: Nationally representative results from Kenya,2019,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0218,Na nyingine kutoka nje ya Tanzania: Discussions of Tanzanian Sign Language within a demissionizing context,2019,SemanticScholar,exclude,NO_METADATA,agree
+SC-0219,Paradigm Leveling in Japanese Sign Language and Related Languages,2019,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0220,Portrait of a Deaf Mauritian Student: How I propose to use educational games to ease up struggles faced in French elementary classes,2019,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0221,Rethinking handshape,2019,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0222,Sign langauge and hate speech: The potential pitfalls of iconic signs,2019,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0223,Societal Impingement on Linguistic Human Rights of the Kenyan Deaf People: Pitfalls in Integrating the Deaf in National Development.,2019,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0224,Status and Prospects of the Research and Construction for KSL(Korean Sign Language) Corpus －Focusing on the Project in 2018,2019,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0225,The Linguistic Challenges Faced by Kenyan Sign Languages Interpreters of the Proceedings of the Kenya National Assembly The Linguistic Challenges Faced by Kenyan Sign Languages Interpreters of the Proceedings of the Kenya National Assembly,2019,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0226,The Sociolinguistics of Ethiopian Sign Language: A Study of Language Use and Attitudes by Eyasu Hailu Tamene (review),2019,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0227,The emergence of the formal category “symmetry” in a new sign language,2019,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0228,The noun-verb distinction in established and emergent sign systems,2019,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0229,UNDERSTANDING THE KENYA SIGN LANGUAGE AS A MOTHER TONGUE: THE CASE OF THE DEAF IN UASIN GISHU,2019,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0230,Validation of the Strengths and Difficulties Self-Report in Norwegian Sign Language.,2019,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0231,Word Reordering for Translation into Korean Sign Language Using Syntactically-guided Classification,2019,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0232,"‘The world is full of magic things, patiently waiting for our senses to grow sharper’ (WB Yeats): enhancing resilience among deaf young people in South Africa through photography and filmmaking",2019,SemanticScholar,exclude,NO_METADATA,agree
+SC-0233,"“Physiologically, I am hearing, but psychologically, I am Deaf.” Identity: Lived experiences of hearing children born in families with Deafness in South Africa",2019,SemanticScholar,exclude,NO_METADATA,agree
+SC-0234,"""Trousers 2, Dress 1"": Performing Intersecting Queer, Deaf, African Identities in a Signed Renga (Collaborative Poem)",2020,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0235,A Study on the Iconicity of productive signs in the Korean Sign Language(KSL) Corpus -by describing the different image-producing techniques,2020,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0236,A lexical comparison of South African sign language and potential lexifier languages,2020,SemanticScholar,exclude,NO_METADATA,agree
+SC-0237,A twelfth official language? The constitutional future of South African Sign Language,2020,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0238,Access to Health Care Services by Individuals Who Are Deaf or Hard of Hearing (Dhh) in Botswana: Francistown and Tati,2020,SemanticScholar,exclude,NO_METADATA,agree
+SC-0239,Additions in simultaneous signed interpreting,2020,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0240,Amharic Sign Language Data Sets,2020,SemanticScholar,include,,agree
+SC-0241,An Integrative Review of Current Practice Models and/or Process of Family-Centered Early Intervention for Children Who Are Deaf or Hard of Hearing,2020,SemanticScholar,exclude,NO_METADATA,agree
+SC-0242,Announcement: African Sign Languages Resource Center (ASLRC),2020,SemanticScholar,exclude,NO_METADATA,agree
+SC-0243,Are responses to the pandemic inclusive? A rapid virtual audit of COVID-19 press briefings in LMICs,2020,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0244,Argument structure and the role of the body and space in Kenyan Sign Language,2020,SemanticScholar,exclude,NO_METADATA,agree
+SC-0245,Automatic Sign Language Manual Parameter Recognition (I): Survey,2020,SemanticScholar,exclude,SECONDARY,agree
+SC-0246,Automatic sign language recognition: from video corpora to gloss sentences,2020,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0247,"Book review: Ira A Noveck, Experimental Pragmatics: The Making of a Cognitive Science",2020,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0248,CHALLENGES PARENTS FACE IN LEARNING KENYAN SIGN LANGUAGE: HEARING PARENTS OF DEAF CHILDREN’S PERSPECTIVES,2020,SemanticScholar,exclude,NO_METADATA,agree
+SC-0249,"Caravans of Gold, Fragments in Time: Art, Culture, and Exchange across Medieval Saharan Africa curated by Kathleen Bickford",2020,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0250,Community structure affects convergence on uniform word orders: Evidence from emerging sign languages,2020,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0251,Construction of deaf narrative identity in Creative South African Sign Language (SASL),2020,SemanticScholar,exclude,NO_METADATA,agree
+SC-0252,Contrastive Linguistic Study of South and North Korean Sign Language and Japanese Sign Language at the Level of Phoneme and Lexis,2020,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0253,Design and Implementation of a Virtual 3D Educational Environment to improve Deaf Education,2020,SemanticScholar|arXiv,exclude,SECONDARY,agree
+SC-0254,Developing a sentence repetition test for the evaluation of deaf children’s use of South African sign language,2020,SemanticScholar,exclude,SECONDARY,agree
+SC-0255,Digital Accessibility in the Education of the Deaf in Greece,2020,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0256,Discovering African English through corpora,2020,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0257,"EDUCATIONAL PRACTICES AND CHALLENGES OF STUDENTS WITH HEARING IMPAIRMENT IN ARBA MINCH COLLEGE OF TEACHERS EDUCATION, SOUTH ETHIOPIA",2020,SemanticScholar,exclude,NO_METADATA,agree
+SC-0258,"Effect of Kenyan Sign Language on Academic Performance of Learners with Hearing Impairment; A Case of Kedowa Special School, Kericho County, Kenya",2020,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0259,"Experiences of Health Care Workers Regarding Maintenance of Confidentiality Concerning Hearing Challenged People in Selected Public Health Facilities in eThekwini District, South Africa",2020,SemanticScholar,exclude,NO_METADATA,agree
+SC-0260,German Sign Language Translation using 3D Hand Pose Estimation and Deep Learning,2020,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0261,INFLUENCE OF KENYAN SIGN LANGUAGE ON SYNTACTICAL PATTERNS OF WRITTEN ENGLISH IN PRIMARY SCHOOLS FOR THE DEAF IN KENYA,2020,SemanticScholar,exclude,NO_METADATA,agree
+SC-0262,Improving the Amharic Sign Language (Signing and Interpreting Skills) of Special Needs and Inclusive Education Apprentices in Higher Education Institutions in Ethiopia: Debre Tabor University in Focus,2020,SemanticScholar,exclude,NO_METADATA,agree
+SC-0263,Language diversity management in higher education - introductory notes,2020,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0264,Lexical iconicity in Adamorobe Sign Language (AdaSL) and Ghanaian Sign Language (GSL),2020,SemanticScholar,exclude,NO_METADATA,agree
+SC-0265,Literacy in Emerging Sign Language Communities,2020,SemanticScholar,exclude,NO_METADATA,agree
+SC-0266,"Maartje De Melder, Joseph J. Murray & Rachel L. Mckee, The legal recognition of sign languages: Advocacy and outcomes around the world. Bristol: Multilingual Matters, 2019. Pp. 352. Pb. £35.",2020,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0267,Mission : Heartstone – creating a physical theatre performance by incorporating South African sign language,2020,SemanticScholar,exclude,NO_METADATA,agree
+SC-0268,Navigating sexual and reproductive health issues: Voices of deaf adolescents in a residential school in Ghana,2020,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0269,Negation and polar question–answer clauses in South African Sign Language,2020,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0270,Onomatopoeic Mouth Gestures in Creative Sign Language,2020,SemanticScholar,exclude,NO_METADATA,agree
+SC-0271,SL-ReDu: greek sign language recognition for educational applications. Project description and early results,2020,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0272,Shifts in signed media interpreting,2020,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0273,Sign Languages,2020,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0274,Signing as Input for a Dictionary Query: Matching Signs Based on Joint Positions of the Dominant Hand,2020,ACLAnthology|SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0275,"Structural cues for symmetry, asymmetry, and non-symmetry in Central Taurus Sign Language",2020,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0276,The Greek Sign Language (GSL) Dataset,2020,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0277,The Korean Sign Language Dataset for Action Recognition,2020,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0278,The Officialisation of South African Sign Language: Implications for Place-Name Planning,2020,SemanticScholar,exclude,NO_METADATA,agree
+SC-0279,The communicative importance of agent-backgrounding: evidence from homesign and Nicaraguan Sign Language,2020,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0280,The effect of limited sign language as barrier to teaching and learning among Deaf learners in South Africa,2020,SemanticScholar,exclude,NO_METADATA,agree
+SC-0281,The impact of cross-linguistic variation in gesture on sign language phonology and morphology,2020,SemanticScholar,exclude,NO_METADATA,agree
+SC-0282,Visual Vernacular in South African Sign Language,2020,SemanticScholar,exclude,SECONDARY,agree
+SC-0283,West African languages. Linguistic theory and communication,2020,SemanticScholar,exclude,NO_METADATA,agree
+SC-0284,"White Nation, Black Deportation, Deaf Education: The Agenda of the Founders of Sign Language Education in the United States",2020,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0285,A Comparative Study on Performance of SVM and CNN in Tanzania Sign Language Translation Using Image Recognition,2021,SemanticScholar,include,,agree
+SC-0286,A Mixed Methods Study of Hysterectomy in a U.S. Sample of Deaf Women Who Use American Sign Language,2021,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0287,A mobile survey for collecting data from Deaf people who use sign language for communication,2021,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0288,African sign languages are not American product: Indigenous African Deaf People and indigenous African Sign Languages,2021,SemanticScholar,exclude,NO_METADATA,agree
+SC-0289,An Efficient Sign Language Recognition (SLR) System Using Camshift Tracker and Hidden Markov Model (HMM),2021,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0290,Automated Sign Language Alphabet Detection,2021,SemanticScholar,exclude,NO_RGB,agree
+SC-0291,COVID-19 information gaps among disadvantaged communities: The case of the deaf and limited English proficiency communities in Zimbabwe,2021,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0292,Classification of Morphemes in Korean Sign Language(KSL),2021,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0293,Combining Forces: The South African Sign Language Bible Translation Project,2021,SemanticScholar,exclude,NO_METADATA,agree
+SC-0294,Community interactions and phonemic inventories in emerging sign languages,2021,SemanticScholar,exclude,NO_METADATA,agree
+SC-0295,Community-based co-design for accessible health information for Deaf people in a context with societal complexity,2021,SemanticScholar,exclude,NO_METADATA,agree
+SC-0296,Continuous Sign Language Recognition through a Context-Aware Generative Adversarial Network,2021,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0297,"Correlation of psychosocial support concerns and depression in Deaf adults at Nairobi and Kajiado Counties, Kenya",2021,SemanticScholar,exclude,NO_METADATA,agree
+SC-0298,Covid-19 information gaps among the disadvantaged communities: The case of the Deaf and Limited English Proficiency communities in Zimbabwe,2021,SemanticScholar,exclude,NO_METADATA,agree
+SC-0299,Deep Learning Methods for Sign Language Translation,2021,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0300,Developing Amharic Sign Language Recognition Model for Amharic Characters Using Deep Learning Approach,2021,SemanticScholar,include,,agree
+SC-0301,Disentangling Pantomime From Early Sign in a New Sign Language: Window Into Language Evolution Research,2021,SemanticScholar,include,,agree
+SC-0302,Dynamic Cross-Feature Fusion for American Sign Language Translation,2021,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0303,ESLDL: An Integrated Deep Learning Model for Egyptian Sign Language Recognition,2021,SemanticScholar,include,,agree
+SC-0304,Early language intervention in deaf children of hearing parents,2021,SemanticScholar,exclude,NO_METADATA,agree
+SC-0305,Egyptian Sign Language Recognition Using CNN and LSTM,2021,SemanticScholar|arXiv,include,,agree
+SC-0306,Example Sentences in the Korean Sign Language (KSL) Online Dictionary,2021,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0307,Ghanaian Sign Language Lexicon,2021,SemanticScholar,include,,agree
+SC-0308,Isolated Video-Based Arabic Sign Language Recognition Using Convolutional and Recursive Neural Networks,2021,SemanticScholar,include,,agree
+SC-0309,KSL-Guide: A Large-scale Korean Sign Language Dataset Including Interrogative Sentences for Guiding the Deaf and Hard-of-Hearing,2021,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0310,Language emergence can take multiple paths: Using motion capture to track axis use in Nicaraguan Sign Language,2021,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0311,Linguistic Typology,2021,SemanticScholar,exclude,NO_METADATA,agree
+SC-0312,Linguists found the weirdest languages – and English is one of them,2021,SemanticScholar,exclude,NO_METADATA,agree
+SC-0313,Multilingual identity in education,2021,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0314,Object and handling handshapes in 11 sign languages: towards a typology of the iconic use of the hands,2021,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0315,Pedagogical Interface Agent for Kenya Sign Language,2021,SemanticScholar,exclude,NO_METADATA,agree
+SC-0316,Polysemy of Ethiopian sign language,2021,SemanticScholar,exclude,NO_METADATA,agree
+SC-0317,Polysemy of Korean Sign Language: Focusing on OIL sign in KSL,2021,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0318,"Positive Influences and Challenges for the Deaf Community Navigating Access to HIV Information, Testing, and Treatment in Kampala, Uganda: A Qualitative Study",2021,SemanticScholar,exclude,NO_METADATA,agree
+SC-0319,Psychometric properties of the Inventory of Life Quality in children and adolescents in Norwegian Sign Language,2021,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0320,Recognition of Amharic sign language with Amharic alphabet signs using ANN and SVM,2021,SemanticScholar,include,,agree
+SC-0321,Responding to Difference: Enacting Inclusive Early Childhood Education Through the Social-Relations Approach,2021,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0322,Sign boundary and hand articulation feature recognition in Sign Language videos,2021,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0323,Sign-to-Speech Model for Sign Language Understanding: A Case Study of Nigerian Sign Language,2021,SemanticScholar|arXiv,include,,agree
+SC-0324,Sources of Variations in the Kenyan Sign Language and its Effects on Academic Performance of Students in Hearing Impairment Schools. A Case Study,2021,SemanticScholar,exclude,NO_METADATA,agree
+SC-0325,THE HISTORY OF GHANAIAN SIGN LANGUAGE,2021,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0326,THE PLACE OF SIGN LANGUAGE IN THE INCLUSIVE EDUCATION OF DEAF LEARNERS IN ZIMBABWE AMID CRPD (MIS)INTERPRETATION,2021,SemanticScholar,exclude,NO_METADATA,agree
+SC-0327,Teaching South African Sign Language as a second language to university students: an integrated pedagogy,2021,SemanticScholar,exclude,NO_METADATA,agree
+SC-0328,The Invention of Nicaraguan Sign Language,2021,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0329,The linguistic nature of expression of aspect in Ethiopian sign language,2021,SemanticScholar,exclude,NO_METADATA,agree
+SC-0330,Toward understanding ‘communication’ in deaf education research,2021,SemanticScholar,exclude,NO_METADATA,agree
+SC-0331,Triple jeopardy: disabled people and the COVID-19 pandemic,2021,SemanticScholar,exclude,NO_METADATA,agree
+SC-0332,Using Free Computer-Assisted Language Sample Analysis to Evaluate and Set Treatment Goals for Children Who Speak African American English.,2021,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0333,"Το μορφολογικό μαρκάρισμα του πληθυντικού των ουσιαστικών στην Ελληνική Νοηματική Γλώσσα (ΕΝΓ), μία πρώτη προσέγγιση.",2021,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0334,‘Nothing about us without us’: Assessing the Attitudes of Deaf Learners towards Inclusive Education,2021,SemanticScholar,exclude,NO_METADATA,agree
+SC-0335,3D GREEK SIGN LANGUAGE CLASSIFIERS AS A LEARNING OBJECT IN THE SL-REDU ONLINE EDUCATION PLATFORM,2022,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0336,3D gesture segmentation for word-level Arabic sign language using large-scale RGB video sequences and autoencoder convolutional networks,2022,SemanticScholar,exclude,SECONDARY,agree
+SC-0337,A Generic Approach towards Amharic Sign Language Recognition,2022,SemanticScholar,include,,agree
+SC-0338,A Moroccan Sign Language Recognition Algorithm Using a Convolution Neural Network,2022,SemanticScholar,include,,agree
+SC-0339,A Phonological Grammar of Kenyan Sign Language,2022,SemanticScholar,exclude,NO_METADATA,agree
+SC-0340,A proposed artificial intelligence-based real-time speech-to-text to sign language translator for South African official languages for the COVID-19 era and beyond: In pursuit of solutions for the hearing impaired,2022,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0341,A qualitative analysis of performance of student teachers with hearing impairments in tests and assignments at Kitwe College of Education-Zambia,2022,SemanticScholar,exclude,NO_METADATA,agree
+SC-0342,A scoping review of deaf sign language users’ perceptions and experiences of well-being in South Africa,2022,SemanticScholar,exclude,NO_METADATA,agree
+SC-0343,African American Parents' Perceptions of Early Literacy Strategies,2022,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0344,Analysis of the Benefits of Deaf Faculty Classes for University Students and the Costs of Accommodation of Deaf Faculty Members: An International Comparison,2022,SemanticScholar,exclude,NO_METADATA,agree
+SC-0345,Application of Artificial Neural Network on South African Sign Language Recognition System,2022,SemanticScholar,exclude,NO_METADATA,agree
+SC-0346,Ari Sherris and Susan D. Penfield (eds): Rejecting the marginalized status of minority languages: educational projects pushing back against language endangerment,2022,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0347,Assessing an Automated Tool to Quantify Variation in Movement and Location: A Case Study of American Sign Language and Ghanaian Sign Language,2022,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0348,Audiological profile of deaf and hard-of-hearing children under six years old in the “HI HOPES cohort” in South Africa (2006–2011),2022,SemanticScholar,exclude,NO_METADATA,agree
+SC-0349,Child language acquisition research on indigenous African sign languages: A commentary on Kidd and Garcia (2022),2022,SemanticScholar,exclude,NO_METADATA,agree
+SC-0350,Comparing Iconicity Trade-Offs in Cena and Libras during a Sign Language Production Task,2022,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0351,"Deaf People in Arusha (Tanzania): Experiences with a Multilingual Education System, Mainstream Society's Expectations, Deaf Spaces, and Identity",2022,SemanticScholar,exclude,NO_METADATA,agree
+SC-0352,Deep Learning Shape Trajectories for Isolated Word Sign Language Recognition,2022,SemanticScholar,include,,agree
+SC-0353,Democracy and World Language Education,2022,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0354,Disability and technology in Africa: introduction,2022,SemanticScholar,exclude,NO_METADATA,agree
+SC-0355,Ethiopian sign language recognition using deep convolutional neural network,2022,SemanticScholar,include,,agree
+SC-0356,Experiences of vulnerability of people with disabilities during COVID-19 in South Africa,2022,SemanticScholar,exclude,NO_METADATA,agree
+SC-0357,"Exploring Perceptions of Deaf Persons for Recommendations
+towards Effective HIV/AIDS Programming in Nairobi",2022,SemanticScholar,exclude,NO_METADATA,agree
+SC-0358,Face Validation of Learning Malaysian Sign Language Questionnaire (L-MySL-Q): Malaysian Sign Language (MySL) pro forma as a third language for adolescents,2022,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0359,Focus Group Discussion (FGD) in adopting Malaysian Sign Language (MySL) as a Third Language among Typical Children and Adolescents,2022,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0360,Greek Sign Language Recognition for the SL-ReDu Learning Platform,2022,ACLAnthology|SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0361,Intelligent Learning Systems for Inclusive Education in Ghana: Towards an Effective Engagement with Hard of Hearing Students,2022,SemanticScholar,exclude,NO_METADATA,agree
+SC-0362,Interpretive possibilities of role shift in Korean Sign Language* 1,2022,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0363,Introducing Sign Languages to a Multilingual Wordnet: Bootstrapping Corpora and Lexical Resources of Greek Sign Language and German Sign Language,2022,ACLAnthology|SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0364,KoSign Sign Language Translation Project: Introducing The NIASL2021 Dataset,2022,ACLAnthology|SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0365,Level of satisfaction and sexual and reproductive health needs of deaf persons in Ghana: a sequential explanatory mixed method study,2022,SemanticScholar,exclude,NO_METADATA,agree
+SC-0366,Linguistic inequality and access to education: curricular strategies from South Africa and the United States,2022,SemanticScholar,exclude,NO_METADATA,agree
+SC-0367,Moroccan sign language recognition based on machine learning,2022,SemanticScholar,include,,agree
+SC-0368,Perspectives of Hearing Parents of Deaf Children on Learning Kenyan Sign Language,2022,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0369,Preliminary Considerations on the Development of a Bicultural Trilingual Education Model for Deaf Children in the Tunisian Context,2022,SemanticScholar,exclude,NO_METADATA,agree
+SC-0370,Psycholinguistic errors in signed simultaneous interpreting,2022,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0371,Sign Language Production With Avatar Layering: A Critical Use Case over Rare Words,2022,ACLAnthology|SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0372,Sign language as a technology: existential and instrumental perspectives of Ugandan Sign Language,2022,SemanticScholar,exclude,NO_METADATA,agree
+SC-0373,SignNet II: A Transformer-Based Two-Way Sign Language Translation Model,2022,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0374,Signing Avatar Performance Evaluation within EASIER Project,2022,ACLAnthology|SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0375,TEORÍA GESTUAL DEL ORIGEN DEL LENGUAJE THE GESTURAL THEORY OF LANGUAGE ORIGINS,2022,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0376,Teaching Models Used and Challenges Experienced in Secondary School Classes with Special Needs Learners in Tanzania,2022,SemanticScholar,exclude,NO_METADATA,agree
+SC-0377,The Emergence of Natural Language Quantification,2022,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0378,The Officialisation of South African Sign Language—What Is There to Gain?,2022,SemanticScholar,exclude,NO_METADATA,agree
+SC-0379,The matrix of linguistic exclusions impeding career construction for D/deaf learners,2022,SemanticScholar,exclude,NO_METADATA,agree
+SC-0380,The multilingual context of the early care and support of deaf children in Ghana,2022,SemanticScholar,exclude,NO_METADATA,agree
+SC-0381,Universality in Meanings of Handshapes: Focusing on Hand-Opening Signs in Korean Sign Language,2022,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0382,What about synthetic signing? A methodology for signer involvement in the development of avatar technology with generative capacity,2022,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0383,A Dataset for recognition of Norwegian Sign Language,2023,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0384,ALGSL89: An Algerian Sign Language Dataset,2023,SemanticScholar,include,,agree
+SC-0385,AfriSign: Machine Translation for African Sign Languages,2023,SemanticScholar,include,,agree
+SC-0386,Alabib-65: A Realistic Dataset for Algerian Sign Language Recognition,2023,SemanticScholar,include,,agree
+SC-0387,An Efficient Convolutional Neural Network Classification Model for Several Sign Language Alphabets,2023,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0388,Aspects of Kenyan sign language (KSL) morphology,2023,SemanticScholar,exclude,NO_METADATA,agree
+SC-0389,Blind and Deaf Together: Cross-Disability Community at Virginia's Residential School for Black Disabled Youth,2023,SemanticScholar,exclude,NO_METADATA,agree
+SC-0390,Bridging Communication Gaps: A Comprehensive Survey on Sign Language Hand Gesture Smart Recognition Technology,2023,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0391,Collaborative Multilingual Continuous Sign Language Recognition: A Unified Framework,2023,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0392,Comparative Analysis of Image Classification Models for Norwegian Sign Language Recognition,2023,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0393,Converting South African sign language to verbal,2023,SemanticScholar,exclude,NO_METADATA,agree
+SC-0394,"Disability, Literature, Genre: Representation and Affect in Contemporary Fiction by Ria Cheyne (review)",2023,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0395,Do predictability factors towards signing avatars hold across cultures?,2023,SemanticScholar|arXiv,exclude,NO_METADATA,agree
+SC-0396,Dynamic Korean Sign Language Recognition Using Pose Estimation Based and Attention-Based Neural Network,2023,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0397,Editors’ Introduction,2023,SemanticScholar,include,,agree
+SC-0398,Efficient Deep Learning Algorithm for Egyptian Sign Language Recognition,2023,SemanticScholar,include,,agree
+SC-0399,Enhancing Gesture Recognition for Sign Language Interpretation in Challenging Environment Conditions: A Deep Learning Approach,2023,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0400,Evaluation of Surface Water Quality Indices in Mthatha River Using Multivariate Statistical Techniques,2023,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0401,Experiences of Women with Disabilities in Accessing Maternal Healthcare Services: A South African Case Study,2023,SemanticScholar,exclude,NO_METADATA,agree
+SC-0402,From Gestures to Audio: A Dataset Building Approach for Egyptian Sign Language Translation to Arabic Speech,2023,SemanticScholar,include,,agree
+SC-0403,Genetic relatedness of Tunisian Sign Language and French Sign Language,2023,SemanticScholar,exclude,NO_METADATA,agree
+SC-0404,Greek sign language recognition for an education platform,2023,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0405,IDF-Sign: Addressing Inconsistent Depth Features for Dynamic Sign Word Recognition,2023,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0406,"IMPLEMENTATION AND CHALLENGES OF REVERSE INCLUSION AT KAPSABETVOCATIONAL TRAINING SCHOOL FOR THE DEAF IN NANDI COUNTY, KENYA",2023,SemanticScholar,exclude,NO_METADATA,agree
+SC-0407,IOT Translator for Sign Language based on Glove,2023,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0408,Iconicity in the emergence of a phonological system?,2023,SemanticScholar,exclude,NO_METADATA,agree
+SC-0409,"Influence of Medium of Instructions on Academic Performance in Sciences of Deaf Students at Ngala School for the Deaf, Nakuru County, Kenya",2023,SemanticScholar,exclude,NO_METADATA,agree
+SC-0410,Introduction: Bilingualism in the Education of Deaf Learners,2023,SemanticScholar,exclude,NO_METADATA,agree
+SC-0411,Kenyan Sign Language (KSL) Dataset: Using Artificial Intelligence (AI) in Bridging Communication Barrier among the Deaf Learners,2023,SemanticScholar|arXiv,include,,agree
+SC-0412,Korean Sign Language Recognition Using Transformer-Based Deep Neural Network,2023,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0413,Leveraging Large Language Models With Vocabulary Sharing For Sign Language Translation,2023,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0414,Null Arguments in Korean Sign Language,2023,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0415,RECOGNISING SOUTH AFRICAN SIGN LANGUAGE: IMPLICATIONS FOR SOUTH AFRICAN LOCAL MUNICIPALITIES,2023,SemanticScholar,exclude,NO_METADATA,agree
+SC-0416,Representation of blind and deaf participants in the All of Us Research Program,2023,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0417,SL-REDU GSL: A Large Greek Sign Language Recognition Corpus,2023,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0418,Segregation and Desegregation of the Southern Schools for the Deaf: The Relationship between Language Policy and Dialect Development,2023,SemanticScholar,exclude,NO_METADATA,agree
+SC-0419,TLFS23 Tamil language fingerspelling dataset,2023,SemanticScholar,include,,agree
+SC-0420,Temporal-Distributed Backdoor Attack Against Video Based Action Recognition,2023,SemanticScholar|arXiv,exclude,NOT_AFRICA,agree
+SC-0421,The Experiences and Perceptions of Teachers of the Deaf Children in a South African Sign Language Class,2023,SemanticScholar,exclude,NO_METADATA,agree
+SC-0422,The Teaching and Learning of Sign Language at the University of Zimbabwe,2023,SemanticScholar,exclude,NO_METADATA,agree
+SC-0423,The interactive organization of every day “talk” of native Kenyan sign language (KSL) users: The case of cohesion,2023,SemanticScholar,exclude,NO_METADATA,agree
+SC-0424,The potential of artificial intelligence (AI) for decolonising education in South Africa through the development of indigenous languages,2023,SemanticScholar,exclude,NO_METADATA,agree
+SC-0425,Towards Kenyan Sign Language Hand Gesture Recognition Dataset,2023,SemanticScholar,include,,agree
+SC-0426,Vision Based Automatic Translation for South African Sign Language,2023,SemanticScholar,include,,agree
+SC-0427,‘Were the Fathers Available?’: An Evaulation of Fathers’ Involvement in Emergency Remote Eeducation of Learners who are Deaf/Hard of Hearing,2023,SemanticScholar,exclude,NO_METADATA,agree
+SC-0428,“Nothing About Us Without Us.” The Storied Narratives of a Researcher with Hearing Impairment,2023,SemanticScholar,exclude,NO_METADATA,agree
+SC-0429,“Visual Type? Not My Type”: A Systematic Study on the Learning Styles Neuromyth Employing Frequentist and Bayesian Statistics,2023,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0430,A Multi-modal Fusion Technique to Combine Manual and Non-Manual Cues for Amharic Sign Language Recognition: A Systematic Literature Review,2024,SemanticScholar,exclude,SECONDARY,agree
+SC-0431,A Real-time Approach for Recognizing German Sign Language,2024,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0432,A Smart Sign Language Interpreter for Medical Environments Using Deep Learning: Morocco Case Study,2024,SemanticScholar,exclude,NO_METADATA,agree
+SC-0433,"ANALYSIS OF EXPRESSIVE AND RECEPTIVE KENYAN SIGN LANGUAGE SKILLS AMONG PRIMARY DEAF CHILDREN IN WESTERN REGION, KENYA",2024,SemanticScholar,exclude,NO_METADATA,agree
+SC-0434,An Assessment of the Appropriateness of Kenyan Sign Language Examination for Hearing Students,2024,SemanticScholar,exclude,NO_METADATA,agree
+SC-0435,An evaluation of PanSALB’s progress in monitoring and managing language rights violations in South Africa,2024,SemanticScholar,exclude,NO_METADATA,agree
+SC-0436,"Analysing Strategies used by Teachers in the English Reading Instruction for Grade Three Deaf and Hard of Hearing Learners at Selected Special Needs Schools in Lusaka District, Zambia",2024,SemanticScholar,exclude,NO_METADATA,agree
+SC-0437,Analysis of Korean Sign Language Translation Strategy in Translating Legal Terms,2024,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0438,Antonymy in Ethiopian Sign Language,2024,SemanticScholar,exclude,NO_METADATA,agree
+SC-0439,Application of neural networks ensemble method for the Kazakh sign language recognition,2024,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0440,Arabic Algerian Sign Language Translation System Based on 3D Avatar Technology,2024,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0441,Artificial intelligence in clinical settings: a systematic review of its role in language translation and interpretation,2024,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0442,"Bilingualism, Trilingualism, Multilingualism, and Polylingualism: Softening Language Boundaries in South African Classrooms.",2024,SemanticScholar,exclude,NO_METADATA,agree
+SC-0443,Chromosome 16p11.2 microdeletion syndrome with microcephaly and Dandy-Walker malformation spectrum: expanding the known phenotype,2024,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0444,Communication barriers and deaf learner misbehaviour in a South African special needs school,2024,SemanticScholar,exclude,NO_METADATA,agree
+SC-0445,Convolutional Neural Network Approach for South African Sign Language Recognition and Translation,2024,SemanticScholar,include,,agree
+SC-0446,Deaf Parents Supporting Hearing Children Language and Literacy Development: A Narrative Retrospective Study,2024,SemanticScholar,exclude,NO_METADATA,agree
+SC-0447,Deep Learning Methods of Dynamic Sign Language Translation: A Rapid Umbrella Review,2024,SemanticScholar,exclude,NO_METADATA,agree
+SC-0448,Digital Story Time (DST) Year 1 Report,2024,SemanticScholar,exclude,NO_METADATA,agree
+SC-0449,Empowering Deaf Community in Healthcare Communication: 1D-CNN-Based Algerian Sign Language Recognition System,2024,SemanticScholar,include,,agree
+SC-0450,Exploring deaf student teachers’ academic experiences at a teacher training college in Rwanda,2024,SemanticScholar,exclude,NO_METADATA,agree
+SC-0451,Factors inhibiting the implementation of South African Sign Language curriculum in schools for deaf learners,2024,SemanticScholar,exclude,NO_METADATA,agree
+SC-0452,GIDSL: Indian-Gujarati Isolated Dynamic Sign Language Recognition Using Deep Learning,2024,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0453,Gesture recognition technology: a new dimension in human-computer interaction interface,2024,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0454,Hausar Kurma: Development and Evaluation of Interactive Mobile App for the English-Hausa Sign Language Alphabet,2024,SemanticScholar,exclude,NO_METADATA,agree
+SC-0455,Hear our voices: The perceptions and experiences of women who are Deaf on gender-based violence,2024,SemanticScholar,exclude,NO_METADATA,agree
+SC-0456,Ideological framing of sign languages and their users in the South African press,2024,SemanticScholar,exclude,NO_METADATA,agree
+SC-0457,Improved Indian Regional Sign Language Recognition with Extended IRKSL Dataset,2024,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0458,Influence of Curriculum Perspectives on Academic Performance in Mathematics in Schools for Deaf in Kenya.,2024,SemanticScholar,exclude,NO_METADATA,agree
+SC-0459,Isolated sign language recognition through integrating pose data and motion history images,2024,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0460,KAZAKH SIGN LANGUAGE RECOGNITION BY USING MACHINE LEARNING METHODS,2024,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0461,Korean Sign Language Alphabet Recognition Through the Integration of Handcrafted and Deep Learning-Based Two-Stream Feature Extraction Approach,2024,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0462,Kurdish Sign Language Recognition Using Convolutional Neural Network (CNN),2024,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0463,LEVERAGING ARTIFICIAL INTELLIGENCE FOR KENYAN SIGN LANGUAGE PRODUCTION TO SUPPORT DEAF LEARNERS,2024,SemanticScholar,include,,agree
+SC-0464,Linguistic Ethnography and Police Procedures: Interviewing the Deaf and Hard-of-Hearing Community during Record Construction,2024,SemanticScholar,exclude,NO_METADATA,agree
+SC-0465,"Martha Morgado, Personal experience narratives in three West African sign languages: The influence of time depth, community size and social interaction",2024,SemanticScholar,exclude,NO_METADATA,agree
+SC-0466,Multi-Stream Isolated Sign Language Recognition Based on Finger Features Derived from Pose Data,2024,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0467,Personal experience narratives in three West African sign languages,2024,SemanticScholar,exclude,NO_METADATA,agree
+SC-0468,"Preliminary Validation of Measures of Experienced, Perceived, and Internalized Stigma Among Adults Who Are d/Deaf or Hard of Hearing in the United States and Ghana",2024,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0469,"Real Time System Based Deep Learning for Recognizing
+Algerian Sign Language",2024,SemanticScholar,include,,agree
+SC-0470,Real-Time Kannada Sign Language Recognition to Speech and Text for Rural Primary Healthcare Centers,2024,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0471,Real-time sign language fingerspelling recognition using convolutional neural network,2024,SemanticScholar,include,,agree
+SC-0472,Sentence-Level Nepali Sign Language Recognition,2024,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0473,Sign Language Animator: A Platform for Multilingual Sign Language Synthesis,2024,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0474,Sign language choice and policy among the signing community in Kuwait,2024,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0475,Social adjustment of hearing learners in terms of gender in an inclusive setting in secondary schools for the deaf in Kenya,2024,SemanticScholar,exclude,NO_METADATA,agree
+SC-0476,Sociolinguistics of Nepali sign language: Orientation and movement,2024,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0477,South African Sign Language (SASL) Interpreter Portrayal on SABC 1 News Bulletin: What Do Viewers Think?,2024,SemanticScholar,exclude,NO_METADATA,agree
+SC-0478,South African indigenous languages in teaching and learning: policies and the threat of cultural genocide,2024,SemanticScholar,exclude,NO_METADATA,agree
+SC-0479,"South African parents’ views on oral, signing, and bilingual communication for Deaf or hard-of-hearing children",2024,SemanticScholar,exclude,NO_METADATA,agree
+SC-0480,Study on pose-based deep learning models for gloss-free Sign Language Translation,2024,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0481,Teachers implementing Zimbabwean sign language regulatory frameworks for deaf learners in special schools,2024,SemanticScholar,exclude,NO_METADATA,agree
+SC-0482,"Teachers’ competencies to effective support emotional intelligence development of deaf students in Secondary Schools in North Eastern, Kenya",2024,SemanticScholar,exclude,NO_METADATA,agree
+SC-0483,The Geolinguistics of State Foreign Language Education Policy Regarding Rarely Taught Languages of the Global South,2024,SemanticScholar,exclude,NO_METADATA,agree
+SC-0484,The Protection and Enforcement of Disability Rights in South Africa: Challenges and Prospects,2024,SemanticScholar,exclude,NO_METADATA,agree
+SC-0485,The reality and obstacles of teaching Saudi Arabian Sign Language (SASL) to hearing students in regular schools: Alshams Private School as a model,2024,SemanticScholar,exclude,NO_METADATA,agree
+SC-0486,Towards Automated Interpretation of Selected Nigerian Sign Language Using Multiclass Classification,2024,SemanticScholar,include,,agree
+SC-0487,Towards Ecological Tunisian Sign Language Recognition System,2024,SemanticScholar,exclude,NO_METADATA,agree
+SC-0488,TunSLR-25: A New Static Tunisian Sign Language Recognition System,2024,SemanticScholar,include,,agree
+SC-0489,Tunisian Sign Language Recognition System of Static Two-Handed Asymmetrical Signs using Deep Transfer Learning,2024,SemanticScholar,include,,agree
+SC-0490,Tunisian Sign Language Recognition and Translation Using Deep Learning,2024,SemanticScholar,include,,agree
+SC-0491,Understanding Sign Language Recognition: An Overview,2024,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0492,Urban Toponymy in South African Sign Language (SASL): Patterns and Variations,2024,SemanticScholar,include,,agree
+SC-0493,Using Deep Learning to Translate Algerian Sign Language to Spoken and Written Words,2024,SemanticScholar,include,,agree
+SC-0494,Video-based learning of sign languages: one pre-train to fit them all,2024,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0495,"We May Be Visually or Hearing Impaired, but We Need Access to Visual and Auditory Information",2024,SemanticScholar,exclude,NO_METADATA,agree
+SC-0496,"‘Deaf people are one, as they say’: Articulating ‘deaf space’ and deaf-hearing communication in a Ugandan market",2024,SemanticScholar,exclude,NO_METADATA,agree
+SC-0497,3DZSignDB: 3D avatar SigML data for Algerian sign language,2025,SemanticScholar,exclude,SECONDARY,agree
+SC-0498,A Real-Time Libyan Sign Language Recognition Using Deep Learning Method with Vocal Feedback.,2025,SemanticScholar,include,,agree
+SC-0499,A SYSTEMATIC REVIEW ON TRANSLATING KAZAKH SIGN LANGUAGE TO SPEECH USING DYNAMIC GESTURE RECOGNITION,2025,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0500,A Study on Collocation Exploration Methods for L2(Korean Sign Language) Education for L1(Korean) Speakers Based on a Parallel Corpus,2025,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0501,A Website-Based Approach to EFL Instruction for Hard-of-Hearing Students in Algeria to Teach the Visual Literacy: Utilizing Significatif and Algerian Sign Language,2025,SemanticScholar,exclude,NO_METADATA,agree
+SC-0502,A basic General Service List for Chinese Sign Language.,2025,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0503,A dataset for Moroccan sign language recognition and translation,2025,SemanticScholar,include,,agree
+SC-0504,A deep learning framework for Ethiopian sign language recognition using skeleton-based representation,2025,SemanticScholar,include,,agree
+SC-0505,A scoping review of sign language interpreter-mediated encounters within health and social work contexts in South Africa,2025,SemanticScholar,exclude,NO_METADATA,agree
+SC-0506,AI for Inclusive Communication in Karnataka - A Deep Learning Based Kannada Text-to-sign Language Conversion System,2025,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0507,Adaptation and pilot testing of the Early Learning Outcome Measure (ELOM) (4&5) Years Assessment tool in South African Sign Language,2025,SemanticScholar,exclude,NO_METADATA,agree
+SC-0508,AfriSign: African sign languages machine translation,2025,SemanticScholar,exclude,DUPLICATE,agree
+SC-0509,An Analysis of Hearing Learner Errors in South African Sign Language as a Second Language and Modality,2025,SemanticScholar,exclude,SECONDARY,agree
+SC-0510,An Intelligent Support System for Speech and Hearing-Impaired Persons Using Deep Learning for Nigerian Sign Language,2025,SemanticScholar,include,,agree
+SC-0511,Análise da implementação da disciplina de Língua de Sinais de Moçambique nos Institutos de Formação de Professores,2025,SemanticScholar,exclude,NO_METADATA,agree
+SC-0512,Artificial Intelligence for Kenyan Sign Language to Support Gender-Inclusive Education for Deaf Learners,2025,SemanticScholar,include,,agree
+SC-0513,Artificial Intelligence use in Sign Recognition: a dataset in Tunisian Sign Language,2025,SemanticScholar,include,,agree
+SC-0514,Automated Kannada Hand Gesture Using Convolution Neural Network,2025,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0515,BRAZILIAN ACADEMIC WRITING CORPUS (BRAWCORP): AN IMPLEMENTATION REPORT,2025,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0516,Bilingual resources for Moroccan Sign Language Generation and Standard Arabic Skills Improvement of Deaf Children,2025,ACLAnthology|SemanticScholar,exclude,SECONDARY,agree
+SC-0517,Bilingual-bicultural deaf education in South Africa – three case studies of the modes of communication in English literature classrooms,2025,SemanticScholar,exclude,NO_METADATA,agree
+SC-0518,"Bridging Accessibility, Innovation, and Multimodal AI for Inclusive Tourism Education",2025,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0519,CASL-W60: A word-level dataset for central African sign language recognition,2025,SemanticScholar,include,,agree
+SC-0520,Caregiver Challenges and Opportunities for Accessing Early Hearing Detection and Intervention: A Narrative Inquiry from South Africa,2025,SemanticScholar,exclude,NO_METADATA,agree
+SC-0521,Challenges faced in the implementation of sign language regulatory frameworks in special schools for the Deaf in Zimbabwe,2025,SemanticScholar,exclude,NO_METADATA,agree
+SC-0522,Community-Based Co-Design of a Deaf Education Annotation Framework (DEAF),2025,SemanticScholar,exclude,SECONDARY,agree
+SC-0523,Comparative Study of Hybrid Deep Learning Models for Kannada Sign Language Recognition,2025,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0524,Comprehensive Evaluation of Deep Learning Pipelines for Gujarati Sign Language Recognition,2025,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0525,Creating a Parallel Corpus for the Kazakh Sign Language and Learning,2025,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0526,Cross-Linguistic Phonological Similarity Analysis in Sign Languages Using HamNoSys,2025,ACLAnthology,exclude,TEXT_ONLY,agree
+SC-0527,Deaf students and South African Sign Language (SASL) in teacher training: Avoiding a Procrustean “BEd”,2025,SemanticScholar,exclude,NO_METADATA,agree
+SC-0528,Design and Implementation of a Multi-Purpose Low-Cost Hall-Effect Sensor Glove for Sign Language Recognition,2025,SemanticScholar|arXiv,exclude,NO_RGB,agree
+SC-0529,Development of a Translator for Kazakh Sign Language to Speech Using Gesture Recognition,2025,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0530,Development of a health literacy-based hypertension self-management education program using sign language for Deaf individuals,2025,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0531,Development of a hybrid CNN-RNN model for enhanced recognition of dynamic gestures in Kazakh Sign Language,2025,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0532,Digital Story Time (DST) User Experience Improvement Report,2025,SemanticScholar,exclude,SECONDARY,agree
+SC-0533,"E-readiness of Schools in Kenya. A large-scale, mixed-methods evaluation",2025,SemanticScholar,exclude,NO_METADATA,agree
+SC-0534,Efficient spatio-temporal modeling for sign language recognition using CNN and RNN architectures,2025,SemanticScholar,include,,agree
+SC-0535,End-To-End Continuous Ethiopian Sign Language Recognition,2025,SemanticScholar,include,,agree
+SC-0536,Enhancing Ghanaian Sign Language Acquisition in Nursing Students: A Web-Based Approach,2025,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0537,Enhancing Inclusive Education for Hearing Impaired Students: An Evaluation of Development Cooperation Interventions in Rwanda,2025,SemanticScholar,exclude,NO_METADATA,agree
+SC-0538,Ethical Practices for Gaining Access for Research with Deaf Communities in South Africa: A Case of South African Sign Language,2025,SemanticScholar,exclude,NO_METADATA,agree
+SC-0539,Evaluating the Impact of Deep Learning Model Architecture on Sign Language Recognition Accuracy in Low-Resource Context,2025,SemanticScholar,include,,agree
+SC-0540,Event-based motion analysis of Moroccan sign language video streams,2025,SemanticScholar,exclude,SECONDARY,agree
+SC-0541,Exploring Coreference Resolution in Glosses of German Sign Language,2025,ACLAnthology|SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0542,Exploring Digital Storytelling for Enhancing Computer Science Education: A Case Study with Deaf Students,2025,SemanticScholar,exclude,NO_METADATA,agree
+SC-0543,Exploring Gender Honorifics in Tanzanian Sign Language: Cultural and Linguistic Perspectives,2025,SemanticScholar,exclude,NO_METADATA,agree
+SC-0544,Exploring an African Perspective in Black Deaf Studies,2025,SemanticScholar,exclude,NO_METADATA,agree
+SC-0545,Exploring skills-related challenges faced by educators in the implementation of inclusive teaching and learning: A case study of the Thabo Mofutsanyana District,2025,SemanticScholar,exclude,NO_METADATA,agree
+SC-0546,Hard of hearing learners in a school for the deaf: A case study in the Eastern Cape province,2025,SemanticScholar,exclude,NO_METADATA,agree
+SC-0547,Hybrid Dual-Stream Deep Learning Approach for Real-Time Kannada Sign Language Recognition in Assistive Healthcare,2025,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0548,Imperatives of Bilingual Sign Language in Language Development of Learners with Hearing Impairment in Nigeria,2025,SemanticScholar,exclude,NO_METADATA,agree
+SC-0549,Inclusive communication in social work: A Malawi practitioner’s perspective on sign language and braille,2025,SemanticScholar,exclude,NO_METADATA,agree
+SC-0550,Increasing Participation in Education of Deaf Learners in South Africa and Zimbabwe,2025,SemanticScholar,exclude,NO_METADATA,agree
+SC-0551,Individual and community level factors influencing modern contraceptive use among women of reproductive age in South Africa: a multilevel analysis,2025,SemanticScholar,exclude,NO_METADATA,agree
+SC-0552,Intensity edge processing of Moroccan sign language video frames using Sobel edge detection and thresholding techniques,2025,SemanticScholar,include,,agree
+SC-0553,Interactive Sign Language Question Answering Framework and Dataset for Barrier-Free Exhibition Service,2025,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0554,Interpreting the Amistad Trials,2025,SemanticScholar,exclude,NO_METADATA,agree
+SC-0555,"Is South Africa a disability friendly country? A brief criminal justice system perspective and comparison to Nigeria, Kenya, and Ghana",2025,SemanticScholar,exclude,NO_METADATA,agree
+SC-0556,Japanese Sign Language (JSL) Toponym Etiology Reveals Constraints on Positional Salience in Korean Sign Language (KSL) Toponym Formation,2025,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0557,Kannada Sign Language Recognition Using Machine Learning,2025,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0558,Kenyan Sign Language Recognition Using Ensemble Method,2025,SemanticScholar,include,,agree
+SC-0559,Kenyan Sign Language Translation Using SSD MobileNet-v2 FPNlite Model,2025,SemanticScholar,include,,agree
+SC-0560,Kenyan sign language word-based pose dataset,2025,SemanticScholar,include,,agree
+SC-0561,Kuwaiti Sign Language,2025,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0562,Language and Literacy Learning Experiences of Deaf Students in Multilingual Primary Teacher Education Classrooms in Zambia: A Case Study of Kitwe College of Education,2025,SemanticScholar,exclude,NO_METADATA,agree
+SC-0563,Learning South African Sign Language as a First Language – The Results of a Sentence Repetition Task,2025,SemanticScholar,exclude,NO_METADATA,agree
+SC-0564,Lexical Variation and Schoolization in Sign Languages: The case of South African Sign Language,2025,SemanticScholar,exclude,NO_METADATA,agree
+SC-0565,Madrasati-Signs: A Hybrid Crowdsourcing Approach to Creating a Moroccan Sign Language School Dictionary for General and STEM Terms,2025,SemanticScholar,include,,agree
+SC-0566,Moroccan Sign Language Recognition with a Sensory Glove Using Artificial Neural Networks,2025,SemanticScholar,exclude,NO_RGB,agree
+SC-0567,Morphological Reduplication in Zimbabwean Sign Language,2025,SemanticScholar,include,,agree
+SC-0568,Multilingual Sign Language Translation with Unified Datasets and Pose-Based Transformers,2025,ACLAnthology,exclude,SECONDARY,agree
+SC-0569,Multimodal Approach to Sign Language Recognition and Translation Across Indian Languages,2025,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0570,Multimodal Fusion of Sign Language and Emotion for Real-Time Kazakh Sign Language Translation,2025,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0571,Multimodal inclusive narratives Of people of african descent in Chile,2025,SemanticScholar,exclude,NO_METADATA,agree
+SC-0572,Music and Zimbabwean Sign Language Pedagogy,2025,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0573,Name Signs in Bouakako Sign Language (LaSiBo),2025,SemanticScholar,exclude,SECONDARY,agree
+SC-0574,Navigating early intervention: parental decision-making for children with hearing loss in South Africa,2025,SemanticScholar,exclude,NO_METADATA,agree
+SC-0575,Nepali Sign Language Characters Recognition: Dataset Development and Deep Learning Approaches,2025,SemanticScholar|arXiv,exclude,NOT_AFRICA,agree
+SC-0576,Nepali Sign Language and Deaf Education Pedagogy in Nepal: Issues and Way Forwards,2025,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0577,Optimization of Knitted Strain Sensor Structures for a Real-Time Korean Sign Language Translation Glove System,2025,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0578,Parents’ Support of the Educational and Language Development of Children with Hearing Impairment (HI) in Eswatini,2025,SemanticScholar,exclude,NO_METADATA,agree
+SC-0579,Perception of Students with Hearing Impairment and Educators Regarding the Use of Artificial Intelligence (AI) Applications for Sign Language Interpretation in Nigeria,2025,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0580,Perceptions of Korean–Korean Sign Language Grammar among Students Majoring in Korean Sign Language Education and Implications for Korean Grammar Education,2025,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0581,Perceptions of physiotherapists regarding challenges experienced by patients with Deafness in accessing rehabilitative care,2025,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0582,Praxis to Policy: Embedding Transformative and Indigenous Paradigms in a National Literacy Campaign,2025,SemanticScholar,exclude,NO_METADATA,agree
+SC-0583,Proud to be Deaf,2025,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0584,Real-Time Kazakh Sign Language Alphabet Recognition Using SVM and YOLOv8n,2025,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0585,Real-Time Norwegian Sign Language Recognition Using MediaPipe and LSTM,2025,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0586,Real-time recognition and translation of Kinyarwanda sign language into Kinyarwanda text,2025,SemanticScholar,include,,agree
+SC-0587,Recognition of Moroccan sign language based on a weighted ensemble learning approach,2025,SemanticScholar,include,,agree
+SC-0588,Reforming the Provision of Language Services During Civil Proceedings In Ethiopia: Lessons from Comparative Experiences,2025,SemanticScholar,exclude,NO_METADATA,agree
+SC-0589,Roadmap to promoting equity and early literacy for Deaf learners through national recognition and documentation of Rwandan Sign Language (RSL),2025,SemanticScholar,exclude,NO_METADATA,agree
+SC-0590,Sign Language Recognition Using Deep Learning: Advancements and Challenges,2025,SemanticScholar,include,,agree
+SC-0591,SignCraft: Khasi Sign Language Recognition Application,2025,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0592,SignStreamNet: Streaming Sign Language Video-to-Text Translation for Accessibility,2025,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0593,Stack Transformer-Based Spatial-Temporal Attention Model for Dynamic Sign Language and Fingerspelling Recognition,2025,SemanticScholar|arXiv,exclude,NOT_AFRICA,agree
+SC-0594,Stakeholders’ concerns regarding the standard of Sign Language interpretation in Zimbabwe’s Justice System,2025,SemanticScholar,exclude,NO_METADATA,agree
+SC-0595,Strategies Used by Interpreters to Mediate Communication for Deaf Students in Tanzanian Universities,2025,SemanticScholar,exclude,NO_METADATA,agree
+SC-0596,Structure of simple declarative clauses in South African Sign Language,2025,SemanticScholar,include,,agree
+SC-0597,Support by Hearing Parents to Deaf Learners in Sign Language Acquisition,2025,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0598,Tanzanian sign language recognition system for an assistive communication glove sign tutor based on the inertial sensor fusion control algorithm,2025,SemanticScholar,exclude,NO_RGB,agree
+SC-0599,Teaching Deaf learners in multi-grade classes: Perceptions from a rural Mpumalanga special school,2025,SemanticScholar,exclude,NO_METADATA,agree
+SC-0600,The modern language politics of the South African party Freedom Front+/FF+: the pain points and the ways towards overcoming,2025,SemanticScholar,exclude,NO_METADATA,agree
+SC-0601,The phonological structure of South African Sign Language (SASL) toponyms,2025,SemanticScholar,include,,agree
+SC-0602,Toward the Creation of a Large-Scale Moroccan Sign Language Corpus,2025,SemanticScholar,include,,agree
+SC-0603,TuniSL2025: A High-Quality Benchmark Dataset for Tunisian Sign Language Alphabet and Word Recognition,2025,SemanticScholar,include,,agree
+SC-0604,Understanding Negation in Zimbabwean Sign Language:,2025,SemanticScholar,exclude,NO_METADATA,agree
+SC-0605,Unlocking the potential of Zimbabwe's sign language,2025,SemanticScholar,exclude,NO_METADATA,agree
+SC-0606,Van tegniek tot ampstaal: Die opkoms van Suid-Afrikaanse Gebaretaal as 12de amptelike taal van Suid-Afrika,2025,SemanticScholar,exclude,NO_METADATA,agree
+SC-0607,VibroCushion: Design for Inclusive Connectedness between Deaf and Hearing in Mindfulness Practice,2025,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0608,Visual prosody in Korean Sign Language: (non)manual cues for boundary and prominence,2025,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0609,Word Level Ethiopian Sign Language Recognition Using Hybrid CNN-LSTM Model,2025,SemanticScholar,include,,agree
+SC-0610,grammaticalization of a motion verb into an imperative marker in two sign languages,2025,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0611,А comparative study of sign gesture recognition models in medical context with media pipe,2025,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0612,اختلاف ثقافة مجموعات الصّمّ وتأثيره في عملية الترجمة,2025,SemanticScholar,exclude,SECONDARY,agree
+SC-0613,"A Comprehensive Review of SLR Systems: Challenges, Datasets, and Unresolved Gaps",2026,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0614,A Critical Analysis Exploring the Role of African American English and American Sign Language in Shaping Literacy Development.,2026,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0615,A Deep CNN-Based Framework for Real-Time Gujarati Sign Language Character Recognition Using Transfer Learning,2026,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0616,A Domain-Specific Ghanaian Sign Language Dataset for Healthcare Communication With Baseline Benchmarks,2026,SemanticScholar,include,,agree
+SC-0617,A Hybrid Approach to Arabic Sign Language Recognition by HSV Space and Deep Learning Classification,2026,SemanticScholar,include,,agree
+SC-0618,A Mismatch of Policy and Reality: Teachers’ and Students’ Perceptions of English as a Medium of Instruction for Deaf Learners in Tanzania,2026,SemanticScholar,exclude,NO_METADATA,agree
+SC-0619,A Study on the Development of Assessment Domains for the Korean Sign Language Proficiency Test,2026,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0620,A Vision-Based Deep Learning Framework for Egyptian Sign Language Recognition Using CNN and VGG-16,2026,SemanticScholar,include,,agree
+SC-0621,A large scale multimodal dataset for healthcare domain Ghanaian sign language translation and retrieval based synthesis,2026,SemanticScholar,include,,agree
+SC-0622,A vector-based computational framework for comparative analysis of Kenyan Sign Language and American Sign Language phonology,2026,SemanticScholar,exclude,SECONDARY,agree
+SC-0623,AI-enabled sign language interpretation in E-learning: a structural modelling of the perspectives of African sign language interpreters,2026,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0624,AN ANALYSIS OF SIGN LANGUAGE FEATURES USED BY HONG HEE-JOO IN KOREAN DRAMA 'WHEN THE PHONE RINGS',2026,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0625,Access to maternal health services for women with disabilities in sub-Saharan Africa,2026,SemanticScholar,exclude,NO_METADATA,agree
+SC-0626,Access to primary health care among persons with disabilities in three selected districts of Zambia: determinants and experiences during the COVID-19 pandemic,2026,SemanticScholar,exclude,NO_METADATA,agree
+SC-0627,Accessible Translation from Standard Arabic to Moroccan Sign Language: A Rule-Based System for Low-Resource Sign Languages,2026,ACLAnthology,include,,agree
+SC-0628,An empirical investigation of sign language plural marking in Zimbabwe Sign Language,2026,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0629,Attention-Based LSTM for Sign Language Recognition Leveraging Spatial-Temporal Keypoint,2026,SemanticScholar,include,,agree
+SC-0630,Beyond the news bulletin: Kenya sign language and deaf audience inclusion across Kenyan television genres,2026,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0631,Bidirectional Kazakh Sign Language prosody-aware translation using computer vision and speech recognition techniques,2026,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0632,Bridging the policy–practice gap: A call for urgent early intervention and early education South African policy reform for children who are deaf or hard-of-hearing,2026,SemanticScholar,exclude,NO_METADATA,agree
+SC-0633,Communication experiences of deaf and hearing-impaired competitive swimmers and their coaches in South Africa,2026,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0634,Comparative Study of Deep Learning Models on Sign Language Datasets,2026,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0635,DIGITAL LEARNING APPLICATIONS AND THEIR POTENTIAL FOR INCLUSIVE EDUCATIONOFSTUDENTSWITHHEARINGIMPAIRMENTSINNIGERIANSCHOOLS,2026,SemanticScholar,exclude,NOT_SIGN_LANGUAGE,agree
+SC-0636,"Depression and associated factors among primary school adolescents with hearing impairment in Kampala district, Uganda: A cross-sectional study",2026,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0637,Development of a Low-Cost Flex-Sensor and Machine Learning-Based Sign Language Interpreter,2026,SemanticScholar,exclude,NO_RGB,agree
+SC-0638,Development of a System for the Recognition of Isolated Signs in Text of the Niger Sign Language (LSNi) Based on Neural Networks,2026,SemanticScholar,include,,agree
+SC-0639,Development of indicators to evaluate the inclusive education of Deaf students: An institutional and organizational approach based on a literature review,2026,SemanticScholar,exclude,NO_METADATA,agree
+SC-0640,Dynamic Kannada Sign Language Recognition on Resource Constrained Devices,2026,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0641,EduSign: A Multi-Modal Deep Learning Model for Educational Sign Language Recognition,2026,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0642,Exploring the Role of African American English and American Sign Language in Shaping Literacy Development,2026,SemanticScholar,exclude,NO_METADATA,agree
+SC-0643,Family language policy and survival strategies in a Greek multilingual family with deaf and hearing members,2026,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0644,From rights to reality: a critical review of policies governing services for deaf and hard-of-hearing children in LMICs,2026,SemanticScholar,exclude,NO_METADATA,agree
+SC-0645,"Gesture, folklore, and religious memory in the “Old woman’s days” tale",2026,SemanticScholar,exclude,NO_METADATA,agree
+SC-0646,Hierarchical Temporal Modeling with Cross Stream Gating and Hybrid Neural Networks for Regional Sign Language Recognition,2026,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0647,How contextual inclusive classroom adaptations shape the academic flourishing of students with hearing impairments in State Universities in Cameroon.,2026,SemanticScholar,exclude,NO_METADATA,agree
+SC-0648,"INCLUSIVE EDUCATION PRACTICES AND ACADEMIC PERFORMANCE IN EXAMINABLE SUBJECTS AMONG LEARNERS WITH HEARING IMPAIRMENTS IN PRIMARY SCHOOLS IN KISUMU COUNTY, KENYA",2026,SemanticScholar,exclude,NO_METADATA,agree
+SC-0649,Iconicity in the Igbo Sign Language (ISL),2026,SemanticScholar,exclude,NO_METADATA,agree
+SC-0650,Identifying morphological errors in the English of Deaf learners in Lesotho,2026,SemanticScholar,,,conflict_needs_R3
+SC-0651,Inclusive instructional communication in higher education: A comparative policy analysis of South Africa and Malawi,2026,SemanticScholar,exclude,NO_METADATA,agree
+SC-0652,Interpreting from and to English as a third language for signed language interpreters,2026,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0653,Is Korean Sign Language (KSL) Place Name Initial Morpheme Skipping Triggered by Semantics or Phonology?,2026,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0654,KSL-EMO MULTIMODAL DATASET FOR EMOTION-AWARE KAZAKH SIGN LANGUAGE RECOGNITION,2026,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0655,"Kenya Institute of Special Education and the transformation of teacher education in Kenya, 1986–2019",2026,SemanticScholar,exclude,NO_METADATA,agree
+SC-0656,Kenyan Sign Language (KSL) Video Dataset,2026,SemanticScholar,include,,agree
+SC-0657,Lightweight AI-Driven Real-Time Swahili Sign Language Recognition: A Way to Empower Hearing-Impaired Individuals,2026,SemanticScholar,include,,agree
+SC-0658,Morphological description of compounds in Zimbabwean Sign Language,2026,SemanticScholar,include,,agree
+SC-0659,Onomastics in Zimbabwean Sign Language: Unpacking the Signs for City Names,2026,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0660,PRIMARY SCHOOL TEACHERS’ EXPERIENCES AND PERSPECTIVES OF TEACHING SEXUALITY EDUCATION TO LEARNERS WITH HEARING IMPAIRMENT IN KENYA,2026,SemanticScholar,exclude,NO_METADATA,agree
+SC-0661,"Perceptual Validation of 3D Pose, Guided Sign Language Synthesis",2026,ACLAnthology,include,,agree
+SC-0662,Real-Time Egyptian Sign Language Gesture Recognition: A Comparative Deep Learning Approach,2026,SemanticScholar,include,,agree
+SC-0663,Real-Time Embedded Moroccan Sign Language Word Recognition Using Dual IMU-Based Smart Gloves and Lightweight LSTM Network,2026,SemanticScholar,exclude,NO_RGB,agree
+SC-0664,Reformas e inovações: uma análise dos currículos no contexto da globalização - caso do currículo do ensino primário na perspectiva de inclusão para alunos surdos em Moçambique,2026,SemanticScholar,exclude,NO_METADATA,agree
+SC-0665,Regional Dynamic Sign Language Recognition using Multimodal Conformer Architecture,2026,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0666,Roadmap for Advancing Tunisian Sign Language Recognition: Lessons Learned from Global Sign Language Systems,2026,SemanticScholar,exclude,NO_METADATA,agree
+SC-0667,Robot-Assisted Cross-Modal Synthetic Augmentation of mmWave Datasets for Sign Language Recognition,2026,SemanticScholar,exclude,TEXT_ONLY,agree
+SC-0668,SMART: MLLM-guided Temporal Alignment for Unifying Sign Language Recognition and Spotting,2026,SemanticScholar|arXiv,exclude,NOT_AFRICA,agree
+SC-0669,"SUPPORTIVE STRUCTURES AND SERVICES AVAILABLE FOR ACADEMIC INCLUSION OF LEARNERS WITH HEARING IMPAIRMENT IN JUNIOR SECONDARY SCHOOLS AT DADAAB REFUGEE CAMP, KENYA",2026,SemanticScholar,exclude,NO_METADATA,agree
+SC-0670,Semantic Extension and Grammaticalization of SAME in Korean Sign Language (KSL) and Korean,2026,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0671,"Sexual and reproductive health services for adolescents and young people with disabilities in Sub-Saharan Africa countries, 2013–2024: a scoping review",2026,SemanticScholar,exclude,NO_METADATA,agree
+SC-0672,Sign Language As a Teaching Strategy for Teaching English as a First Additional Language in South African Special Schools,2026,SemanticScholar,exclude,NO_METADATA,agree
+SC-0673,Signguino-Real Time Sign Language Translator,2026,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0674,Smart comprehend gesture based emotions recognition system for people with hearing disability utilizing spatio temporal graph convolutional network techniques,2026,SemanticScholar,exclude,SECONDARY,agree
+SC-0675,Special Needs Education in Ethiopian Higher Education as a Discipline,2026,SemanticScholar,exclude,NO_METADATA,agree
+SC-0676,SurdoMed: A Morphology-Aware Lexical Mapping and Avatar Architecture for Kazakh Sign Language,2026,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0677,TEACHERS CHALLENGES IN MODIFICATION OF EBD IN LEARNERS WITH HEARING IMPAIRMENT TO ACHIEVE ACADEMIC PERFORMANCE IN METROPOLITAN REGION IN KENYA,2026,SemanticScholar,exclude,NO_METADATA,agree
+SC-0678,Target-Side Paraphrase Augmentation for Sign Language Translation with Large Language Models,2026,SemanticScholar|arXiv,exclude,NOT_AFRICA,agree
+SC-0679,"Teachers Perception on Verbal Speech Development of Hard of Hearing Learners in Kakamega County, Kenya",2026,SemanticScholar,exclude,NO_METADATA,agree
+SC-0680,Text-to-Korean Sign Language Pose Sequence Generation Using Non-Manual Signal Conditioning and Multi-Scale Temporal Refinement,2026,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0681,"The De-Sign Platform: An Online Psychometric Tool for Dementia Screening of Deaf Older Adults in two Sign Languages, GSL and \""OGS",2026,ACLAnthology|SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0682,The Efficiency-Relationality Paradox: Artificial Intelligence (AI) and Ubuntu Disability Theology in the African Church,2026,SemanticScholar,exclude,NO_METADATA,agree
+SC-0683,The Silent Infodemic within South African Sign Language,2026,SemanticScholar,exclude,NO_METADATA,agree
+SC-0684,"The Sociolinguistics of Ethiopian Sign Language: A Study of Language Use and Attitudes, Eyasu Hailu Tamene",2026,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0685,The dynamic interplay of metaphor and iconicity in Korean Sign Language,2026,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0686,The effect of linguistic and social factors on handshape choice in classifier verbs in Nepali Sign Language (NSL),2026,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0687,TransSLR: A Lightweight Transformer for Sign Language Recognition,2026,SemanticScholar|arXiv,exclude,SECONDARY,agree
+SC-0688,Translanguaging for civic education: translations emerging from Kenya’s #RejectFinanceBill2024 protests,2026,SemanticScholar,include,,agree
+SC-0689,Understanding contraceptive use behaviours among women with disabilities in low-resource settings in Ghana: a qualitative study,2026,SemanticScholar,exclude,NO_METADATA,agree
+SC-0690,"Unspoken, Yet Lived: Reflections on Sexual and Reproductive Health and Rights Among Youth with Disabilities in Gulu, Northern Uganda",2026,SemanticScholar,exclude,NO_METADATA,agree
+SC-0691,Unveiling the barriers to academic achievement among learners with hearing impairment in Tanzania: Experience from Njombe Viziwi Secondary School,2026,SemanticScholar,exclude,NO_METADATA,agree
+SC-0692,Using Participatory Visual Methodology as a Pedagogical Tool to Teach Sexuality Education to Learners with Hearing Impairment in Primary Schools in Kenya,2026,SemanticScholar,exclude,NO_METADATA,agree
+SC-0693,VDzSL: A synthetic video dataset for Algerian sign language using 3D avatars,2026,SemanticScholar,include,,agree
+SC-0694,Ways to implement the language policy of Ukrainian Sign Language,2026,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0695,"Word-Level Correspondence and Characteristics of Identical Sign Expressions in Korean, Japanese, and American Sign Languages",2026,SemanticScholar,exclude,NOT_AFRICA,agree
+SC-0696,“There's Pressure to Use Standard English”: Lingering Linguicism in the Work of Signed Language Interpreters,2026,SemanticScholar,exclude,NOT_AFRICA,agree

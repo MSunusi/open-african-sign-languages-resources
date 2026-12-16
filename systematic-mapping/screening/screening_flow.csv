@@ -1,0 +1,18 @@
+stage,n
+records screened (title and abstract),696
+  decided by both reviewers,696
+  pending second reviewer,0
+  conflicts resolved by third reviewer,0
+  conflicts still open,2
+records excluded,609
+    excluded: NO_METADATA,219
+    excluded: NOT_AFRICA,160
+    excluded: TEXT_ONLY,95
+    excluded: NOT_SIGN_LANGUAGE,77
+    excluded: SECONDARY,31
+    excluded: NO_RGB,21
+    excluded: no code,3
+    excluded: DUPLICATE,2
+    excluded: OTHER,1
+records still unsure,0
+studies included for full-text review,85

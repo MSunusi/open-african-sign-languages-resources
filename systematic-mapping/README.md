@@ -16,12 +16,30 @@ The rest of this repository is wider. It also lists theses, preprints, papers th
 | [`notebooks/02_figures.ipynb`](notebooks/02_figures.ipynb) | Rebuilds every figure in the paper from the extraction sheet; also saves `all_figures.pdf` and a zip for Overleaf |
 | [`search/keywords.py`](search/keywords.py) | The keyword groups used for every query |
 | [`search/search_queries_semantic_scholar.txt`](search/search_queries_semantic_scholar.txt) | The 51 Semantic Scholar queries, one per line |
+| [`search/queries_all.csv`](search/queries_all.csv) | Every query as a Boolean string, with its ID |
+| [`search/search_log.csv`](search/search_log.csv) | Each query run: database, date, number of hits reported and saved |
+| [`screening/decisions_R1.csv`](screening/decisions_R1.csv), [`screening/decisions_R2.csv`](screening/decisions_R2.csv) | The two reviewers' independent, blinded title and abstract decisions (696 records each), with exclusion codes |
+| [`screening/screening_consensus.csv`](screening/screening_consensus.csv) | Both decisions merged, with agreement status per record |
+| [`screening/conflicts_for_R3.csv`](screening/conflicts_for_R3.csv) | The two records the reviewers disagreed on, sent to the third reviewer |
+| [`screening/screening_flow.csv`](screening/screening_flow.csv) | Counts at each screening step and by exclusion code, before the third reviewer's decision |
+| [`screening/agreement.py`](screening/agreement.py) | Recomputes percent agreement and Cohen's kappa from the two decision files (needs only pandas) |
 | [`data/extraction_sheet_final.csv`](data/extraction_sheet_final.csv) / [`.xlsx`](data/extraction_sheet_final.xlsx) | The 48 included papers with every extracted field and the documentation scores (R1–R8) |
 | [`data/excluded_at_fulltext.csv`](data/excluded_at_fulltext.csv) | Papers excluded at the full-text stage after extraction began, with the reason |
 | [`data/accuracy_coded.csv`](data/accuracy_coded.csv) | Best reported accuracy and data split (`RS` random split or k-fold, `NR` not reported, `SI` signer-independent) |
 | `figures/` | All figures as PDF (for LaTeX) and PNG: [fig1_coverage_map](figures/fig1_coverage_map.png), [fig2_datasets_per_year](figures/fig2_datasets_per_year.png), [fig3_dataset_scale](figures/fig3_dataset_scale.png), [fig4_documentation](figures/fig4_documentation.png), [figA1_documentation_by_access](figures/figA1_documentation_by_access.png), [figA2_model_families](figures/figA2_model_families.png) |
 
 Reported results for every dataset are also listed in [`../tools/benchmarks.md`](../tools/benchmarks.md).
+
+## Screening agreement
+
+Two reviewers (R1, R2) screened all 696 titles and abstracts independently in a blinded interface. Running `python screening/agreement.py` gives:
+
+| | R2 include | R2 exclude |
+|---|---|---|
+| **R1 include** | 85 | 1 |
+| **R1 exclude** | 1 | 609 |
+
+Percent agreement 99.71% (694/696), Cohen's kappa 0.9867. The two disagreements (SC-0064 and SC-0650) went to a third reviewer, who excluded both, so 85 records went on to full-text review and 611 were excluded. The same calculation is in section 6b of `notebooks/01_search_and_screening.ipynb`.
 
 ## Documentation rubric
 
