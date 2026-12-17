@@ -60,7 +60,7 @@ data/        CSV source files (edit these)
 datasets/    generated dataset pages, one per country
 papers/      generated paper pages, one per country and one per topic
 scripts/     build script (Python standard library only)
-templates/   field guides for new entries
+templates/   field guides for new entries, and data-collection templates (draft)
 ```
 
 ## Scope
@@ -68,6 +68,9 @@ templates/   field guides for new entries
 This repository focuses on sign-language research and resources associated with African countries and communities. Resources should include verifiable references and appropriate documentation.
 
 ## Responsible Data Sharing
+
+If you are collecting a new dataset, the [data collection templates](templates/data-collection/README.md) (draft, under Deaf community review) give a signer sheet, a video sheet and a datasheet to publish with the data.
+
 
 Please do not upload copyrighted, private, or restricted sign-language videos or personal data without appropriate authorisation. Link to the original dataset source and respect its licence and access conditions.
 

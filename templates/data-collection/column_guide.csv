@@ -1,0 +1,29 @@
+file,column,what_to_write,why
+signers.csv,signer_id,"S001, S002 ... (never a name)",Links each video to its signer without naming anyone
+signers.csv,sign_language,The sign language the person signs in,Signers may use more than one sign language
+signers.csv,dominant_hand,right / left / both,Left-handed signers mirror many signs; models trained only on right-handed signers make errors on them
+signers.csv,age_group,under 18 / 18-25 / 26-40 / 41-60 / 60+,Shows whether the data covers all ages; ranges protect privacy. Under 18 needs a parent's consent
+signers.csv,gender,female / male / other / prefer not to say,Shows whether the data is balanced
+signers.csv,hearing_status,deaf / hard of hearing / hearing / prefer not to say,Deaf and hearing signers often sign differently
+signers.csv,age_started_signing,0-6 / 7-12 / 13-17 / 18+,When the person learned to sign; signing style differs with it
+signers.csv,region,State or town,Sign languages vary by region
+signers.csv,role,signer / interpreter / teacher / learner,Interpreted signing differs from everyday signing
+signers.csv,consent_recording,yes / no,The person agreed to be filmed
+signers.csv,consent_share_research,yes / no,Videos may be shared with other researchers
+signers.csv,consent_share_public,yes / no,Videos may be posted openly online
+signers.csv,consent_face_in_paper,yes / no,Pictures showing the face may appear in papers and slides; if no then blur
+signers.csv,payment,Amount and currency per session,Records that signers were paid fairly
+recordings.csv,file_name,The video's file name,Links the row to the video
+recordings.csv,signer_id,Same ID as in signers.csv,Lets you keep each signer in only one of train or test
+recordings.csv,content_type,letter / number / sign / sentence,What the video contains
+recordings.csv,label,The sign or sentence label (e.g. WATER),What is signed
+recordings.csv,variant,"1, 2 ...",Keeps different signs for the same word apart instead of removing them
+recordings.csv,translation,English or local-language meaning,Needed for sentences
+recordings.csv,signed_how,own sign / copied a model signer / interpreted,Copying a model signer hides how people really sign
+recordings.csv,background,plain / cluttered,Models can learn the background instead of the sign
+recordings.csv,lighting,good / dim / uneven,Same reason as background
+recordings.csv,camera_distance,close / medium / far,Affects how big the hands are in the video
+recordings.csv,device,phone / webcam / camera,Picture quality differs by device
+recordings.csv,face_blurred,yes / no,Follows the signer's consent; the face carries meaning in sign language so blur only when needed
+recordings.csv,split,train / validation / test,Put all videos of one signer in the same split
+recordings.csv,checked_by_deaf_reviewer,correct / wrong sign / regional variant / unclear / remove,A Deaf reviewer's check of the video and its label
