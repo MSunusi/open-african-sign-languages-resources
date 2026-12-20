@@ -1,0 +1,13 @@
+reviewer,hearing_status,date,question_or_item,comment,action_taken
+Reviewer 1,Deaf,2026-12-20,Hearing status reason,Deaf and hearing people sign a word the way it is signed; culture location and language cause differences in signs not hearing status,Reason for hearing status reworded
+Reviewer 1,Deaf,2026-12-20,Hearing status options,There should be no 'hearing' option; only Deaf and hard of hearing,Option 'hearing' removed
+Reviewer 1,Deaf,2026-12-20,Region,Replace 'region' with 'location',Column renamed to location
+Reviewer 1,Deaf,2026-12-20,Role,Column is irrelevant; there should be no option for interpreters; all signers including teachers should be Deaf or hard of hearing,Role column removed; interpreter questions removed from the datasheet
+Reviewer 1,Deaf,2026-12-20,Signed how,A Deaf signer is likely to sign correctly even when copying; own sign is the best option,'Interpreted' option removed; reason reworded
+Reviewer 1,Deaf,2026-12-20,Q1 Are the questions and columns clear?,Yes,
+Reviewer 1,Deaf,2026-12-20,Q2 Is any question unnecessary or uncomfortable?,Yes (see role and hearing status comments),See rows above
+Reviewer 1,Deaf,2026-12-20,Q3 Is anything important missing?,Will think more and reply,Waiting
+Reviewer 1,Deaf,2026-12-20,Q4 Are the answer options right?,Right and adequate apart from hearing status,See rows above
+Reviewer 1,Deaf,2026-12-20,Q5 Is the consent part enough?,Add a 'maybe' or 'I'm not sure' option,'not sure' added to every consent column
+Reviewer 1,Deaf,2026-12-20,Q6 Should a Deaf person check every video?,Yes,Kept
+Reviewer 1,Deaf,2026-12-20,Q7 How should contributors be credited?,Offer payment or authorship; thanks only if both are declined,credit_choice column added

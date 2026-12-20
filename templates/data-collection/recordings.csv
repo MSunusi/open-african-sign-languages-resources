@@ -1,3 +1,3 @@
 file_name,signer_id,content_type,label,variant,translation,signed_how,background,lighting,camera_distance,device,face_blurred,split,checked_by_deaf_reviewer
 S001_WATER_01.mp4,S001,sign,WATER,1,water,own sign,plain,good,medium,phone,no,train,correct
-S002_WATER_01.mp4,S002,sign,WATER,2,water,own sign,cluttered,uneven,close,webcam,yes,test,regional variant
+S002_WATER_01.mp4,S002,sign,WATER,2,water,copied a model signer,cluttered,uneven,close,webcam,yes,test,local variant

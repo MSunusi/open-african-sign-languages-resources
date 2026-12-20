@@ -16,23 +16,22 @@ Fill in one copy for each dataset and publish it with the data. Write "not recor
 
 ## 3. Language
 - Which sign language(s)?
-- Which regions are covered, and which are missing?
+- Which locations are covered, and which are missing?
 - What does it contain: letters, numbers, signs, sentences, conversation?
 - What topic area: everyday, school, health, religion, news ...?
 - Who chose the signs or sentences, and how?
 
 ## 4. Signers (summary of signers.csv)
-- How many signers? How many are deaf, hard of hearing, hearing?
+- How many signers? How many are deaf, and how many hard of hearing?
 - Age groups, gender, dominant hand.
 - When they started signing.
-- Regions they come from.
-- Were any interpreters or teachers? How many videos did they record?
+- Locations they come from.
 - How were signers found?
 
 ## 5. Recording
 - Devices used (phone, webcam, camera), resolution and frame rate.
 - Places, backgrounds and lighting.
-- Did signers use their own sign, copy a model signer, or interpret?
+- Did signers use their own sign or copy a model signer?
 - How many times was each sign recorded?
 
 ## 6. Labels
@@ -46,10 +45,10 @@ Fill in one copy for each dataset and publish it with the data. Write "not recor
 ## 7. Consent and ethics
 - Which ethics committee approved the work (reference number)?
 - Was the consent form available in sign language as well as in writing?
-- What did signers agree to: recording, sharing with researchers, public sharing, faces in papers?
+- What did signers agree to (yes, no or not sure): recording, sharing with researchers, public sharing, faces in papers?
 - Were any signers under 18? How did parents consent?
 - How can a signer ask for their videos to be removed?
-- How much were signers paid?
+- How did signers choose to be credited (payment, authorship, or both), and how much were they paid?
 - What is blurred or removed to protect privacy? Who can see the raw videos?
 
 ## 8. Sharing

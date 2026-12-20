@@ -1,3 +1,3 @@
-signer_id,sign_language,dominant_hand,age_group,gender,hearing_status,age_started_signing,region,role,consent_recording,consent_share_research,consent_share_public,consent_face_in_paper,payment
-S001,Nigerian Sign Language,right,26-40,female,deaf,0-6,Kano,signer,yes,yes,no,no,NGN 5000 per session
-S002,Nigerian Sign Language,left,18-25,male,hard of hearing,13-17,Lagos,signer,yes,yes,yes,yes,NGN 5000 per session
+signer_id,sign_language,dominant_hand,age_group,gender,hearing_status,age_started_signing,location,consent_recording,consent_share_research,consent_share_public,consent_face_in_paper,credit_choice,payment
+S001,Nigerian Sign Language,right,26-40,female,deaf,0-6,Kano,yes,yes,not sure,no,payment,NGN 5000 per session
+S002,Nigerian Sign Language,left,18-25,male,hard of hearing,13-17,Lagos,yes,yes,yes,yes,authorship,
