@@ -1,6 +1,6 @@
-# Sign language data collection templates (draft)
+# Sign language data collection templates
 
-**Status: draft, shared with Deaf community members for review. It will be updated after their comments.**
+**Version 1.0, reviewed by Deaf community members.** Their comments and the changes made are in `review_log.csv`. Further comments are welcome and will be added to later versions.
 
 Templates for people collecting sign language videos. Fill them in while you collect the data, and publish the datasheet with the dataset.
 
